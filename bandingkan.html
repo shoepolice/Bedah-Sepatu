@@ -6,7 +6,7 @@
 <title>Bandingkan Sepatu — Shoe Police</title>
 <link rel="icon" href="assets/logo/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/style.css?v=35">
+<link rel="stylesheet" href="assets/style.css?v=40">
 </head>
 <body data-hal="banding">
 <main class="wrap isi-hal">
@@ -19,7 +19,7 @@
   <div class="gulir" id="tabel"></div>
 </main>
 
-<script src="assets/app.js?v=35"></script>
+<script src="assets/app.js?v=40"></script>
 <script>
 (async () => {
   const { sepatu = [] } = await SP.muatData();
@@ -48,10 +48,9 @@
 
     $('tabel').innerHTML = `<table class="tabel-banding">
       <thead><tr><th></th>${list.map(s => `<th>
-        <div style="background:var(--abu);border-radius:10px;aspect-ratio:4/3;max-width:220px;margin:0 auto 10px;display:grid;place-items:center">${SP.foto(s)}</div>
+        <div class="bk-foto">${SP.foto(s)}<span class="bk-skor">${SP.ring(s.skor, 46)}</span></div>
         <a href="sepatu.html?id=${encodeURIComponent(s.id)}" style="font-family:var(--judul);text-transform:uppercase;font-size:1.2rem;line-height:1.05;display:block">${e(s.brand)}<br>${e(s.model)}</a>
-        <div style="display:flex;justify-content:center;margin:10px 0">${SP.ring(s.skor, 70)}</div>
-        <button class="tombol garis" style="padding:5px 10px;font-size:.78rem" data-hapus="${e(s.id)}">Hapus</button></th>`).join('')}</tr></thead>
+        <button class="tombol garis" style="padding:5px 10px;font-size:.78rem;margin-top:10px" data-hapus="${e(s.id)}">Hapus</button></th>`).join('')}</tr></thead>
       <tbody>
         ${baris('Skor akhir', s => s.skor, 1)}
         ${baris('Kategori', s => s.kategori + (s.subtipe ? ' · ' + s.subtipe : ''))}

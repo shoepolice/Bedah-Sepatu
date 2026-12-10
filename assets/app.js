@@ -498,3 +498,49 @@ SP.terapkan = function (f) {
     $('pakai-filter').onclick = () => { tutup(); SP.terapkan(f); };
   });
 })();
+
+// ---------- tombol Kembali di setiap halaman selain beranda ----------
+(function pasangKembali() {
+  const hal = document.body.dataset.hal;
+  const main = document.querySelector('main');
+  if (!main || hal === 'beranda') return;
+  const induk = /sepatu\.html$/.test(location.pathname) ? ['database.html', 'Database']
+    : /artikel\.html$/.test(location.pathname) && location.search ? ['artikel.html', 'Artikel'] : ['index.html', 'Beranda'];
+  const bar = document.createElement('div');
+  bar.className = 'wrap kembali-bar';
+  bar.innerHTML = `<button type="button" class="kembali" aria-label="Kembali ke halaman sebelumnya">
+    <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span>Kembali</span></button>`;
+  main.parentNode.insertBefore(bar, main);
+  const balik = () => {
+    let dariSitusIni = false;
+    try { dariSitusIni = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
+    if (dariSitusIni && history.length > 1) history.back();
+    else location.href = induk[0];
+  };
+  bar.querySelector('button').addEventListener('click', balik);
+  // versi melayang: muncul di pojok kanan atas saat tombol asli sudah ter-scroll lewat
+  const apung = document.createElement('button');
+  apung.type = 'button'; apung.className = 'kembali kembali-apung'; apung.setAttribute('aria-label', 'Kembali ke halaman sebelumnya');
+  apung.innerHTML = bar.querySelector('button').innerHTML;
+  apung.addEventListener('click', balik);
+  document.body.appendChild(apung);
+  const nav = document.querySelector('.nav');
+  // muncul hanya selama ada gerakan scroll; hilang lagi setelah ±1,2 detik diam
+  let jeda = null, ditahan = false;
+  const sembunyi = () => { if (!ditahan) apung.classList.remove('tampil'); };
+  const atur = () => {
+    const bawahNav = nav ? Math.max(0, nav.getBoundingClientRect().bottom) : 0;
+    apung.style.top = (bawahNav + 10) + 'px';
+    const lewat = bar.getBoundingClientRect().bottom < bawahNav + 4;
+    apung.classList.toggle('tampil', lewat);
+    clearTimeout(jeda);
+    if (lewat) jeda = setTimeout(sembunyi, 1200);
+  };
+  // jangan hilang saat jari/kursor sedang di atas tombol
+  apung.addEventListener('pointerenter', () => { ditahan = true; });
+  apung.addEventListener('pointerleave', () => { ditahan = false; jeda = setTimeout(sembunyi, 1200); });
+  apung.addEventListener('focus', () => { ditahan = true; });
+  apung.addEventListener('blur', () => { ditahan = false; sembunyi(); });
+  addEventListener('scroll', atur, { passive: true });
+})();
