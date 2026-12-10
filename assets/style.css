@@ -1068,3 +1068,73 @@ input,select,textarea{font-size:16px} /* tetap 16px supaya iPhone tidak auto-zoo
 .kembali-apung{position:fixed;left:max(12px,3vw);top:84px;z-index:45;opacity:0;transform:translateY(-8px);pointer-events:none;transition:opacity .2s,transform .2s;box-shadow:0 6px 20px rgba(41,41,41,.18)}
 .kembali-apung.tampil{opacity:1;transform:none;pointer-events:auto}
 @media (prefers-reduced-motion:reduce){.kembali-apung{transition:none}}
+
+/* ===== FINDER: cari sepatu yang cocok ===== */
+.fd{max-width:900px}
+.fd-kepala{text-align:center;margin:0 auto 26px;max-width:640px}
+.fd-kepala .lead{margin-top:10px}
+.fd-titik{list-style:none;display:flex;justify-content:center;gap:0;margin:0 auto 34px;padding:0;counter-reset:x}
+.fd-titik li{display:flex;align-items:center}
+.fd-titik li+li::before{content:"";width:34px;height:2px;background:var(--garis)}
+.fd-titik li.selesai+li::before,.fd-titik li.aktif::before{background:var(--hitam)}
+.fd-titik span{width:22px;height:22px;border-radius:50%;border:2px solid var(--hitam);background:#fff;font-size:0;display:block;transition:.2s}
+.fd-titik .aktif span{background:var(--kuning);transform:scale(1.15)}
+.fd-titik .selesai span{background:var(--hitam)}
+.fd-kuis,.fd-hasil{text-align:center}
+.fd-ke{font-size:.8rem;font-weight:700;color:var(--redup);margin-bottom:6px}
+.fd-q{font-family:var(--badan);text-transform:none;letter-spacing:0;font-weight:800;font-size:1.6rem;line-height:1.2;outline:none}
+.fd-bantu{color:var(--redup);font-size:.9rem;margin-top:6px}
+.fd-opsi{display:grid;gap:12px;margin:24px auto 0;max-width:620px}
+.fd-opsi button{display:flex;flex-direction:column;align-items:center;gap:2px;width:100%;padding:18px 20px;border:2px solid var(--hitam);border-radius:14px;background:#fff;color:var(--teks);transition:background .15s,transform .15s;min-height:64px}
+.fd-opsi button b{font-size:1.05rem}
+.fd-opsi button span{font-size:.84rem;color:var(--redup)}
+.fd-opsi button:hover{background:#fffaf0}
+.fd-opsi button.pilih{background:var(--kuning);border-color:var(--hitam)}
+.fd-opsi button.pilih span{color:#3d3420}
+.fd-opsi button:focus-visible{outline:3px solid var(--kuning);outline-offset:3px}
+.fd-nav{display:flex;justify-content:space-between;gap:12px;max-width:620px;margin:22px auto 0;flex-wrap:wrap}
+.fd-hasil .fd-nav{justify-content:center}
+.fd-top{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:24px;text-align:left}
+.fd-kartu{position:relative;display:flex;flex-direction:column;border:1px solid var(--garis);border-radius:16px;background:#fff;overflow:hidden;box-shadow:var(--bayang);transition:transform .15s}
+.fd-kartu:hover{transform:translateY(-3px)}
+.fd-kartu.utama{border:2px solid var(--hitam)}
+.fd-pita{position:absolute;top:10px;left:10px;z-index:2;background:var(--hitam);color:var(--kuning);font-size:.72rem;font-weight:800;padding:4px 10px;border-radius:999px}
+.fd-foto{position:relative;background:var(--abu);aspect-ratio:4/3;display:grid;place-items:center}
+.fd-isi{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
+.fd-brand{font-size:.78rem;font-weight:700;color:var(--redup);text-transform:uppercase;letter-spacing:.5px}
+.fd-isi h3{font-size:1.35rem}
+.fd-meta{font-size:.8rem;color:var(--redup)}
+.fd-cocok{position:relative;height:24px;background:var(--abu);border-radius:999px;margin:8px 0 6px;overflow:hidden}
+.fd-cocok i{position:absolute;inset:0 auto 0 0;background:var(--kuning);border-radius:999px}
+.fd-cocok span{position:relative;font-size:.76rem;font-weight:800;line-height:24px;padding-left:10px}
+.fd-isi ul{margin:4px 0 0 16px;font-size:.84rem;display:grid;gap:3px}
+.fd-link{margin-top:auto;padding-top:10px;font-weight:800;font-size:.86rem}
+.fd-sub{font-family:var(--badan);text-transform:none;letter-spacing:0;font-size:1.05rem;font-weight:800;margin:30px 0 10px}
+.fd-lain{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;text-align:left}
+.fd-lain a{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--garis);border-radius:12px;background:#fff;font-size:.88rem}
+.fd-lain a:hover{border-color:var(--hitam)}
+.fd-lain em{font-style:normal;font-weight:800;white-space:nowrap}
+.fd-catat{font-size:.8rem;color:var(--redup);margin-top:16px}
+@media (max-width:760px){.fd-top{grid-template-columns:1fr}.fd-kartu{flex-direction:row}.fd-foto{width:38%;aspect-ratio:auto;min-height:150px}.fd-lain{grid-template-columns:1fr}}
+@media (max-width:640px){.fd-q{font-size:1.25rem}.fd-titik li+li::before{width:22px}.fd-titik span{width:18px;height:18px}.fd-opsi button{padding:14px 16px}.fd-isi h3{font-size:1.15rem}}
+@media (prefers-reduced-motion:reduce){.fd-kartu,.fd-titik span{transition:none}}
+
+/* ===== PILIH BAHASA ===== */
+html.bahasa-muat body{visibility:hidden}
+.bahasa{position:relative;flex:none;display:flex}
+.bahasa-tombol{display:flex;align-items:center;gap:6px;height:44px;padding:0 12px;border-radius:10px;background:var(--hitam-2);border:1px solid var(--hitam-3);color:#fff;font-size:.8rem;font-weight:800;white-space:nowrap}
+.bahasa-tombol:hover,.bahasa-tombol[aria-expanded=true]{border-color:var(--kuning)}
+.bahasa-menu{position:absolute;top:calc(100% + 8px);right:0;z-index:70;background:#fff;color:var(--teks);border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.25);padding:6px;min-width:190px;display:grid}
+.bahasa-menu[hidden]{display:none}
+.bahasa-menu button{text-align:left;background:none;border:0;padding:11px 14px;border-radius:10px;font-size:.92rem;display:flex;justify-content:space-between;gap:10px;min-height:44px;align-items:center}
+.bahasa-menu button:hover{background:var(--abu)}
+.bahasa-menu button[aria-checked=true]{font-weight:800}
+.bahasa-menu button[aria-checked=true]::after{content:"✓";color:var(--hitam)}
+@media (max-width:640px){.bahasa-tombol{padding:0 10px}.bahasa-tombol b{display:none}}
+/* huruf non-Latin: judul Futura tidak punya glyph-nya, pakai huruf sistem yang tebal */
+html[data-bahasa=zh] h1,html[data-bahasa=zh] h2,html[data-bahasa=zh] h3,
+html[data-bahasa=ja] h1,html[data-bahasa=ja] h2,html[data-bahasa=ja] h3,
+html[data-bahasa=ko] h1,html[data-bahasa=ko] h2,html[data-bahasa=ko] h3,
+html[data-bahasa=th] h1,html[data-bahasa=th] h2,html[data-bahasa=th] h3,
+html[data-bahasa=hi] h1,html[data-bahasa=hi] h2,html[data-bahasa=hi] h3{font-family:var(--badan),"Noto Sans SC","PingFang SC","Hiragino Sans","Apple SD Gothic Neo","Noto Sans KR","Noto Sans Thai","Noto Sans Devanagari",sans-serif;font-weight:800;letter-spacing:0;line-height:1.2}
+html[data-bahasa=th] body,html[data-bahasa=hi] body{line-height:1.7}

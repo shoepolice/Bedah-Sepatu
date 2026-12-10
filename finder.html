@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Cari Sepatu yang Cocok — Shoe Police</title>
+<meta name="description" content="Jawab 6 pertanyaan singkat, kami cocokkan dengan sepatu yang sudah dibedah di lab Shoe Police.">
+<link rel="icon" href="assets/logo/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/style.css?v=42">
+</head>
+<body data-hal="finder">
+<main class="wrap isi-hal fd">
+  <header class="fd-kepala">
+    <h1>Cari sepatu yang cocok</h1>
+    <p class="lead">Jawab 6 pertanyaan singkat. Kami cocokkan jawabanmu dengan hasil lab semua sepatu yang sudah dibedah Shoe Police.</p>
+  </header>
+
+  <ol class="fd-titik" id="titik" aria-label="Langkah"></ol>
+
+  <section id="kuis" class="fd-kuis" aria-live="polite"></section>
+  <section id="hasil" class="fd-hasil" hidden></section>
+</main>
+
+<script src="assets/app.js?v=42"></script>
+<script src="assets/i18n.js?v=42"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const e = s => SP.esc(s);
+
+  // ---------- pertanyaan ----------
+  const SOAL = [
+    { k: 'pakai', q: 'Sepatunya mau dipakai untuk apa?', opsi: [
+      ['lari', 'Lari', 'Jogging, latihan, sampai lomba'],
+      ['harian', 'Harian & nongkrong', 'Kuliah, kerja kantoran, jalan-jalan'],
+      ['court', 'Olahraga lapangan', 'Basket, futsal, badminton'],
+      ['kerja', 'Kerja lapangan & safety', 'Proyek, pabrik, gudang'],
+      ['santai', 'Santai & outdoor', 'Sandal, naik gunung ringan, recovery'],
+      ['wanita', 'Sepatu wanita', 'Loafer, mules, flat']] },
+    { k: 'detail', q: d => d.pakai === 'lari' ? 'Paling sering lari di mana?' : 'Biasanya dipakai berapa lama sehari?',
+      opsi: d => d.pakai === 'lari' ? [
+        ['road', 'Jalan raya / track', 'Aspal, paving, GBK'],
+        ['trail', 'Trail / tanah', 'Bukit, hutan, jalur berbatu'],
+        ['race', 'Lomba & latihan cepat', 'Kejar PB, tempo run']] : [
+        ['pendek', 'Kurang dari 2 jam', 'Sesekali, jarak dekat'],
+        ['sedang', '2 sampai 6 jam', 'Setengah hari'],
+        ['lama', 'Lebih dari 6 jam', 'Seharian berdiri atau jalan']] },
+    { k: 'lebar', q: 'Bentuk telapak kakimu seperti apa?', opsi: [
+      ['lebar', 'Lebar', 'Sering terasa sempit di sepatu biasa'],
+      ['normal', 'Normal', 'Ukuran standar biasanya pas'],
+      ['ramping', 'Ramping', 'Sering terasa longgar di samping']] },
+    { k: 'arch', q: 'Lengkung telapak kakimu?', bantu: 'Basahi kaki, injak kertas, lalu lihat jejaknya.', opsi: [
+      ['datar', 'Datar (flat foot)', 'Jejak kaki hampir penuh'],
+      ['normal', 'Normal', 'Ada lekukan di tengah'],
+      ['tinggi', 'Tinggi', 'Bagian tengah jejak hampir tidak ada']] },
+    { k: 'rasa', q: 'Kamu suka pijakan yang seperti apa?', opsi: [
+      ['empuk', 'Empuk', 'Seperti menginjak bantal'],
+      ['seimbang', 'Seimbang', 'Empuk tapi tetap mantap'],
+      ['mantap', 'Mantap & responsif', 'Terasa memantul dan stabil']] },
+    { k: 'berat', q: 'Berapa berat badanmu?', bantu: 'Dipakai untuk menyesuaikan kekerasan midsole.', opsi: [
+      ['ringan', 'Di bawah 60 kg', ''],
+      ['sedang', '60 sampai 80 kg', ''],
+      ['berat', 'Di atas 80 kg', '']] }
+  ];
+
+  const KAT = { lari: ['Running'], harian: ['Sneakers'], court: ['Court'], kerja: ['Safety Shoe'], santai: ['Sandal'], wanita: ['Women'] };
+  let jawab = {}, langkah = 0, semua = [], detail = {};
+
+  const titik = () => {
+    $('titik').innerHTML = SOAL.map((_, i) => `<li class="${i < langkah ? 'selesai' : i === langkah ? 'aktif' : ''}"><span>${i + 1}</span></li>`).join('');
+  };
+
+  function tampilSoal() {
+    const s = SOAL[langkah];
+    const q = typeof s.q === 'function' ? s.q(jawab) : s.q;
+    const opsi = typeof s.opsi === 'function' ? s.opsi(jawab) : s.opsi;
+    $('hasil').hidden = true; $('kuis').hidden = false; titik();
+    $('kuis').innerHTML = `
+      <p class="fd-ke">Pertanyaan ${langkah + 1} dari ${SOAL.length}</p>
+      <h2 class="fd-q">${q}</h2>
+      ${s.bantu ? `<p class="fd-bantu">${s.bantu}</p>` : ''}
+      <div class="fd-opsi" role="radiogroup">
+        ${opsi.map(([v, t, d]) => `<button type="button" role="radio" aria-checked="${jawab[s.k] === v}" class="${jawab[s.k] === v ? 'pilih' : ''}" data-v="${v}">
+          <b>${t}</b>${d ? `<span>${d}</span>` : ''}</button>`).join('')}
+      </div>
+      <div class="fd-nav">
+        ${langkah ? '<button type="button" class="tombol garis" id="mundur">‹ Sebelumnya</button>' : '<span></span>'}
+        <button type="button" class="tombol" id="maju" ${jawab[s.k] ? '' : 'disabled'}>${langkah === SOAL.length - 1 ? 'Lihat hasil' : 'Lanjut ›'}</button>
+      </div>`;
+    $('kuis').querySelectorAll('.fd-opsi button').forEach(b => b.onclick = () => {
+      jawab[s.k] = b.dataset.v;
+      if (s.k === 'pakai') delete jawab.detail;
+      setTimeout(maju, 180);
+      $('kuis').querySelectorAll('.fd-opsi button').forEach(x => { x.classList.toggle('pilih', x === b); x.setAttribute('aria-checked', x === b); });
+    });
+    $('maju').onclick = maju;
+    if ($('mundur')) $('mundur').onclick = () => { langkah--; tampilSoal(); };
+    $('kuis').querySelector('.fd-q').focus?.();
+  }
+  function maju() {
+    if (!jawab[SOAL[langkah].k]) return;
+    if (langkah < SOAL.length - 1) { langkah++; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); }
+    else hitung();
+  }
+
+  // ---------- pencocokan ----------
+  const teksWear = id => ((detail[id]?.wear || []).concat(detail[id]?.tangan || [])).map(x => `${x.label}: ${x.hasil}`).join(' | ').toLowerCase();
+  const nilaiLayer = (s, re) => (s.layer || []).find(l => re.test(l.nama))?.skor;
+
+  function skor(s) {
+    const a = s.angka || {}, w = teksWear(s.id), why = [];
+    let p = (s.skor || 6) * 8; // kualitas dasar (0–80)
+    const ha = a.midsoleHeel ?? a.midsoleForefoot;
+    // detail pemakaian
+    const sub = (s.subtipe || '').toLowerCase();
+    if (jawab.pakai === 'lari') {
+      const cocok = { road: /daily|tempo|max|^$/, trail: /trail/, race: /race|tempo/ }[jawab.detail];
+      if (cocok?.test(sub)) { p += 14; if (sub) why.push(`Tipe ${s.subtipe.toLowerCase()}, pas untuk ${jawab.detail === 'trail' ? 'trail' : jawab.detail === 'race' ? 'lari cepat' : 'jalan raya'}`); }
+      else p -= 6;
+    } else if (jawab.detail === 'lama') {
+      if (ha != null && ha <= 16) { p += 8; why.push(`Midsole empuk (${SP.fmt(ha)} HA), nyaman dipakai lama`); }
+      const kom = nilaiLayer(s, /nyaman|comfort|jalan/i); if (kom >= 8) { p += 6; why.push(`Skor kenyamanan jalan tinggi (${SP.fmt(kom)})`); }
+    } else if (jawab.detail === 'pendek' && a.berat && a.berat < 330) { p += 4; }
+    // lebar kaki
+    const lega = /lega|lebar|spacious|longgar|roomy|wide/.test(w), sempit = /sempit|tight|narrow|menekan/.test(w);
+    if (jawab.lebar === 'lebar') { if (lega) { p += 10; why.push('Toe box terasa lega saat wear test'); } if (sempit) p -= 10; if (/kebesaran/i.test(a.sizing || '')) p += 3; }
+    if (jawab.lebar === 'ramping') { if (sempit || /pas|snug|lock/.test(w)) { p += 8; why.push('Fit cenderung pas dan mengunci'); } if (lega) p -= 5; }
+    // lengkung
+    const stabil = nilaiLayer(s, /stabil|fit/i);
+    if (jawab.arch === 'datar') {
+      if (ha != null && ha >= 15) { p += 6; why.push(`Midsole cukup padat (${SP.fmt(ha)} HA), menahan kaki datar`); }
+      if (stabil >= 8 || /stabil(?!itas: (kurang|tidak))/.test(w)) { p += 6; why.push('Stabil di tes pemakaian'); }
+    }
+    if (jawab.arch === 'tinggi' && ha != null && ha <= 14) { p += 8; why.push(`Bantalan empuk (${SP.fmt(ha)} HA) meredam benturan`); }
+    // rasa pijakan
+    if (ha != null) {
+      const target = { empuk: [0, 13], seimbang: [13, 18.5], mantap: [18, 40] }[jawab.rasa];
+      if (ha >= target[0] && ha <= target[1]) { p += 12; if (!why.some(x => x.includes('HA'))) why.push(`Kekerasan midsole ${SP.fmt(ha)} HA sesuai selera ${jawab.rasa}`); }
+      else p -= Math.min(10, Math.abs(ha - (target[0] + target[1]) / 2) * 0.8);
+    }
+    if (jawab.rasa === 'mantap' && a.reboundHeel >= 50) { p += 5; why.push(`Rebound ${SP.fmt(a.reboundHeel)}%, terasa memantul`); }
+    // berat badan
+    if (ha != null) {
+      if (jawab.berat === 'berat') { if (ha >= 15) p += 6; else p -= 5; if (a.stackHeel >= 30) { p += 3; why.push(`Stack heel tebal (${SP.fmt(a.stackHeel)} mm)`); } }
+      if (jawab.berat === 'ringan' && ha <= 16) p += 5;
+    }
+    if (jawab.berat === 'ringan' && a.berat && a.berat < 280) { p += 3; why.push(`Ringan, cuma ${SP.fmt(a.berat)} g`); }
+    if (s.lengkap === false) p -= 4;
+    if (!why.length) why.push(`Skor lab ${SP.fmt(s.skor)} dari 10`);
+    return { s, p, why: [...new Set(why)].slice(0, 3) };
+  }
+
+  function hitung() {
+    langkah = SOAL.length; titik();
+    let calon = semua.filter(s => (KAT[jawab.pakai] || []).includes(s.kategori));
+    if (calon.length < 3) calon = semua;
+    const hasil = calon.map(skor).sort((a, b) => b.p - a.p);
+    const max = hasil[0]?.p || 1;
+    const cocokPersen = p => Math.max(40, Math.min(98, Math.round(p / max * 96)));
+    const top = hasil.slice(0, 3), sisa = hasil.slice(3, 9);
+    $('kuis').hidden = true; $('hasil').hidden = false;
+    $('hasil').innerHTML = `
+      <p class="fd-ke">Hasil pencocokan</p>
+      <h2 class="fd-q">3 sepatu paling cocok untukmu</h2>
+      <p class="fd-bantu">Diurutkan dari data lab: kekerasan midsole, rebound, berat, stack, skor layer, dan catatan wear test.</p>
+      <div class="fd-top">
+        ${top.map((r, i) => `<a class="fd-kartu ${i === 0 ? 'utama' : ''}" href="sepatu.html?id=${encodeURIComponent(r.s.id)}">
+          ${i === 0 ? '<span class="fd-pita">Paling cocok</span>' : ''}
+          <div class="fd-foto">${SP.foto(r.s)}<span class="bk-skor">${SP.ring(r.s.skor, 46)}</span></div>
+          <div class="fd-isi">
+            <p class="fd-brand">${e(r.s.brand)}</p>
+            <h3>${e(r.s.model)}</h3>
+            <p class="fd-meta">${e([r.s.kategori, r.s.subtipe].filter(Boolean).join(' · '))}</p>
+            <div class="fd-cocok"><i style="width:${cocokPersen(r.p)}%"></i><span>${cocokPersen(r.p)}% cocok</span></div>
+            <ul>${r.why.map(w => `<li>${e(w)}</li>`).join('')}</ul>
+            <span class="fd-link">Lihat hasil lab ›</span>
+          </div></a>`).join('')}
+      </div>
+      ${sisa.length ? `<h3 class="fd-sub">Pilihan lain yang juga cocok</h3>
+      <div class="fd-lain">${sisa.map(r => `<a href="sepatu.html?id=${encodeURIComponent(r.s.id)}"><span>${e(r.s.brand)} <b>${e(r.s.model)}</b></span><em>${cocokPersen(r.p)}%</em></a>`).join('')}</div>` : ''}
+      <div class="fd-nav"><button type="button" class="tombol garis" id="ulang">Ulangi dari awal</button><a class="tombol" href="database.html">Lihat semua sepatu</a></div>
+      <p class="fd-catat">Hasil ini panduan awal. Ukuran tiap brand bisa beda, jadi tetap cek bagian sizing di halaman sepatunya.</p>`;
+    $('ulang').onclick = () => { jawab = {}; langkah = 0; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); };
+    scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  // tombol Kembali: mundur satu pertanyaan dulu, baru keluar halaman kalau sudah di pertanyaan pertama
+  window.SPKembali = () => {
+    if (!$('hasil').hidden) { langkah = SOAL.length - 1; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); return true; }
+    if (langkah > 0) { langkah--; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); return true; }
+    return false;
+  };
+
+  (async () => {
+    const d = await SP.muatData();
+    semua = (d.sepatu || []).filter(s => s.skor != null);
+    try { detail = await (await fetch('data/detail.json', { cache: 'no-cache' })).json(); } catch (err) {}
+    tampilSoal();
+  })();
+}
+</script>
+</body>
+</html>

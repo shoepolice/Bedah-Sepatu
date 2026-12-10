@@ -310,6 +310,7 @@ SP.terapkan = function (f) {
   const menu = [
     ['index.html', 'Beranda', 'beranda', 'Halaman utama'],
     ['database.html', 'Database', 'database', 'Semua sepatu yang sudah dibedah'],
+    ['finder.html', 'Cari Sepatu Cocok', 'finder', 'Jawab 6 pertanyaan, dapat 3 rekomendasi'],
     ['bandingkan.html', 'Bandingkan Sepatu', 'banding', 'Hasil lab berdampingan'],
     ['artikel.html', 'Artikel', 'artikel', 'Hasil lab, panduan & cerita sepatu'],
     ['metode.html', 'Metode Tes', 'metode', 'Cara kami membedah sepatu'],
@@ -500,12 +501,33 @@ SP.terapkan = function (f) {
 })();
 
 // ---------- tombol Kembali di setiap halaman selain beranda ----------
+// jejak halaman yang dibuka (per tab), supaya Kembali selalu mundur satu langkah, bukan langsung ke beranda
+const JEJAK = {
+  kunci: 'sp-jejak',
+  baca() { try { return JSON.parse(sessionStorage.getItem(this.kunci)) || []; } catch (e) { return this._mem || []; } },
+  simpan(j) { j = j.slice(-60); this._mem = j; try { sessionStorage.setItem(this.kunci, JSON.stringify(j)); } catch (e) {} },
+  kini: () => location.pathname + location.search,
+  catat() {
+    const j = this.baca(), c = this.kini();
+    if (j[j.length - 1] === c) return;
+    if (j[j.length - 2] === c) j.pop(); else j.push(c); // mundur lewat tombol back browser
+    this.simpan(j);
+  }
+};
+JEJAK.catat();
+window.addEventListener('sp-filter', () => JEJAK.catat()); // tiap pilihan filter di database = satu langkah
+window.addEventListener('pageshow', () => JEJAK.catat());
+
 (function pasangKembali() {
   const hal = document.body.dataset.hal;
   const main = document.querySelector('main');
   if (!main || hal === 'beranda') return;
-  const induk = /sepatu\.html$/.test(location.pathname) ? ['database.html', 'Database']
-    : /artikel\.html$/.test(location.pathname) && location.search ? ['artikel.html', 'Artikel'] : ['index.html', 'Beranda'];
+  // kalau tidak ada riwayat (dibuka langsung dari link luar): ke halaman induknya
+  const induk = () => {
+    if (/sepatu\.html$/.test(location.pathname)) return 'database.html';
+    if (/(database|artikel)\.html$/.test(location.pathname) && location.search) return location.pathname.split('/').pop();
+    return 'index.html';
+  };
   const bar = document.createElement('div');
   bar.className = 'wrap kembali-bar';
   bar.innerHTML = `<button type="button" class="kembali" aria-label="Kembali ke halaman sebelumnya">
@@ -513,10 +535,13 @@ SP.terapkan = function (f) {
     <span>Kembali</span></button>`;
   main.parentNode.insertBefore(bar, main);
   const balik = () => {
-    let dariSitusIni = false;
-    try { dariSitusIni = !!document.referrer && new URL(document.referrer).origin === location.origin; } catch (e) {}
-    if (dariSitusIni && history.length > 1) history.back();
-    else location.href = induk[0];
+    // halaman boleh menangani langkahnya sendiri dulu (mis. finder: mundur satu pertanyaan)
+    if (typeof window.SPKembali === 'function' && window.SPKembali()) return;
+    const j = JEJAK.baca();
+    if (j[j.length - 1] === JEJAK.kini()) j.pop();
+    const ke = j[j.length - 1];
+    JEJAK.simpan(j);
+    location.href = ke || induk();
   };
   bar.querySelector('button').addEventListener('click', balik);
   // versi melayang: muncul di pojok kanan atas saat tombol asli sudah ter-scroll lewat
