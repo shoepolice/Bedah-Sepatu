@@ -331,10 +331,31 @@ SP.terapkan = function (f) {
         <button aria-label="Cari">${ikonCari}</button>
         <div class="saran" id="saran"></div>
       </form>
+      <button class="tbl-filter tbl-tema" id="tbl-tema" type="button" aria-label="Mode gelap" title="Mode gelap"><svg class="ikon-bulan" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="currentColor" d="M20.5 14.6A8.5 8.5 0 0 1 9.4 3.5a8.5 8.5 0 1 0 11.1 11.1z"/></svg><svg class="ikon-matahari" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="4.4" fill="currentColor"/><path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M12 2v2.4M12 19.6V22M2 12h2.4M19.6 12H22M4.9 4.9l1.7 1.7M17.4 17.4l1.7 1.7M4.9 19.1l1.7-1.7M17.4 6.6l1.7-1.7"/></svg></button>
       <button class="tbl-filter tbl-cari" id="buka-cari" aria-label="Cari" title="Cari">${ikonCari}</button>
       <button class="tbl-filter" id="buka-filter" aria-label="Filter" title="Filter"><svg viewBox="0 0 24 24" width="18" height="18"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M3 6h18M6 12h12M10 18h4"/></svg><i id="jml-filter"></i></button>
     </div></div>`;
   document.body.prepend(nav);
+  // Mode gelap / terang — tersimpan di perangkat, default ikut setelan HP/laptop
+  const tblTema = nav.querySelector('#tbl-tema');
+  const pasangTema = (t, simpan) => {
+    document.documentElement.dataset.tema = t;
+    const gelap = t === 'gelap', label = gelap ? 'Mode terang' : 'Mode gelap';
+    tblTema.setAttribute('aria-label', label); tblTema.title = label; tblTema.setAttribute('aria-pressed', gelap);
+    const mt = document.querySelector('meta[name=theme-color]'); if (mt) mt.content = gelap ? '#131313' : '#efefef';
+    if (simpan) { try { localStorage.setItem('sp-tema', t); } catch (e) {} }
+  };
+  pasangTema(document.documentElement.dataset.tema === 'gelap' ? 'gelap' : 'terang');
+  tblTema.addEventListener('click', () => {
+    document.documentElement.classList.add('tema-ganti');
+    pasangTema(document.documentElement.dataset.tema === 'gelap' ? 'terang' : 'gelap', true);
+    setTimeout(() => document.documentElement.classList.remove('tema-ganti'), 350);
+  });
+  try {
+    matchMedia('(prefers-color-scheme: dark)').addEventListener('change', e => {
+      if (!localStorage.getItem('sp-tema')) pasangTema(e.matches ? 'gelap' : 'terang');
+    });
+  } catch (e) {}
   // Header hilang saat scroll ke bawah (layar penuh), muncul lagi saat mentok di atas
   let yLalu = 0, jalan = false;
   const cekScroll = () => {
