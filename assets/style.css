@@ -1191,3 +1191,15 @@ html[data-tema=gelap] .nav .cari-box input{color:#fff}
 /* teks di atas sorotan kuning tetap gelap */
 html[data-tema=gelap] .tt-judul em,html[data-tema=gelap] .tt-judul em *,html[data-tema=gelap] .hero h1 em{color:#1a1a1a}
 html[data-tema=gelap] .hero h1 em{color:var(--teks)}
+
+/* ===== Home: tombol filter diganti tombol mode gelap/terang ===== */
+body[data-hal=beranda] #buka-filter{display:none}
+body[data-hal=beranda] .tbl-tema{order:9}
+
+/* ===== Home: rincian angka hero pindah ke bawah tombol, lebih ringkas (nggak nabrak tombol) ===== */
+.m-stat{position:relative;right:auto;bottom:auto;margin-top:26px;align-self:start;justify-self:start;width:max-content;max-width:100%;border-radius:18px}
+.m-stat>div{padding:10px 18px}
+.m-stat b{font-size:1.75rem}
+.m-stat span{font-size:.72rem}
+@media(max-width:640px){.m-stat{width:100%}.m-stat b{font-size:1.6rem}}
+@media(max-width:640px){.m-stat>div:nth-last-child(-n+2){border-bottom:0}}
