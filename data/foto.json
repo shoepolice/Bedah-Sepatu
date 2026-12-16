@@ -1,0 +1,18 @@
+{
+  "_catatan": "Foto sepatu per id. utama = foto kartu & halaman detail. galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau ruang foto dremel: upper-sebelum, upper-setelah, outsole-sebelum, outsole-setelah (kosong = tampil kotak 'Foto menyusul').",
+  "running-asics-novablast-5-12": {
+    "utama": "assets/foto/running-asics-novablast-5-12/utama.webp",
+    "galeri": [
+      {
+        "src": "assets/foto/running-asics-novablast-5-12/pemakaian.webp",
+        "bagian": "pemakaian",
+        "ket": "Toe box dipotong untuk melihat ruang jari saat dipakai"
+      },
+      {
+        "src": "assets/foto/running-asics-novablast-5-12/bedah.webp",
+        "bagian": "midsole",
+        "ket": "Upper dibuka dan midsole FF BLAST MAX ditekuk untuk cek fleksibilitas"
+      }
+    ]
+  }
+}

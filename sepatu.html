@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=44">
+<link rel="stylesheet" href="assets/style.css?v=48">
 </head>
 <body data-hal="database">
 <main class="wrap" id="isi"><p class="kosong-info">Memuat…</p></main>
 
-<script src="assets/app.js?v=44"></script>
-<script src="assets/i18n.js?v=44"></script>
+<script src="assets/app.js?v=48"></script>
+<script src="assets/i18n.js?v=48"></script>
 <script>
 (async () => {
   const id = new URLSearchParams(location.search).get('id');
@@ -51,10 +51,24 @@
     ['Grip kering / basah', (a.gripKering || a.gripBasah) && `${a.gripKering || '–'} / ${a.gripBasah || '–'}`], ['Sizing', a.sizing]]
     .filter(x => x[1]).map(([k, v]) => `<tr><td>${k}</td><td>${e(v)}</td></tr>`).join('');
 
-  const layer = (s.layer || []).map(l => `<div class="k">${SP.ring(l.skor, 70)}<b>${e(l.nama)}</b><span>${e(l.kelas)} · bobot ${e(l.bobot)}</span></div>`).join('');
+  const layer = (s.layer || []).map(l => `<div class="k">${SP.ring(l.skor, 70)}<b>${e(l.nama)}</b><span>${l.kelas ? e(l.kelas) + ' · ' : ''}bobot ${e(l.bobot)}</span></div>`).join('');
   const mirip = grup.filter(x => x.id !== s.id).sort((x, y) => Math.abs((x.skor ?? 0) - (s.skor ?? 0)) - Math.abs((y.skor ?? 0) - (s.skor ?? 0))).slice(0, 4)
     .map(x => `<a class="mini" href="sepatu.html?id=${encodeURIComponent(x.id)}">${SP.ring(x.skor, 48)}<div><b>${e(x.brand)} ${e(x.model)}</b><span>${e(x.subtipe || x.kategori)}</span></div></a>`).join('');
   const yt = SP.ytId(s.video);
+  // VIDEO: video bedah sepatu ini + video bedah lain (link langsung ke YouTube)
+  const kanal = SP.config?.youtube || 'https://www.youtube.com/@shoepolice';
+  const urlYt = id => `https://www.youtube.com/watch?v=${id}`;
+  const lainVid = sepatu.filter(x => x.id !== s.id && SP.ytId(x.video))
+    .map(x => ({ x, n: (x.brand === s.brand ? 0 : 2) + (x.kategori === s.kategori ? 0 : 1) }))
+    .sort((p, q) => p.n - q.n || (p.x._urut ?? 0) - (q.x._urut ?? 0)).slice(0, 6).map(o => o.x);
+  const kartuVid = x => { const id = SP.ytId(x.video); return `<a class="v-kartu" href="${urlYt(id)}" target="_blank" rel="noopener">
+      <div class="v-thumb"><img src="https://i.ytimg.com/vi/${id}/hqdefault.jpg" alt="" loading="lazy"><span class="v-play" aria-hidden="true"></span></div>
+      <b>Bedah ${e(x.brand)} ${e(x.model)}</b><span>${e(x.subtipe || x.kategori)} · YouTube ↗</span></a>`; };
+  const htmlVideo = (yt || lainVid.length) ? `
+    ${yt ? `<iframe class="video" src="https://www.youtube-nocookie.com/embed/${yt}" title="Video bedah ${e(s.brand)} ${e(s.model)}" allowfullscreen loading="lazy"></iframe>
+      <div class="v-aksi"><a class="tombol" href="${urlYt(yt)}" target="_blank" rel="noopener">▶ Tonton di YouTube</a><a class="tombol garis" href="${e(kanal)}" target="_blank" rel="noopener">Kunjungi channel Shoe Police ↗</a></div>`
+      : `<div class="v-kosong"><p>Video bedah ${e(s.brand)} ${e(s.model)} belum tayang. Tonton dulu bedah sepatu lain di bawah, atau cek channel kami.</p><a class="tombol" href="${e(kanal)}" target="_blank" rel="noopener">▶ Buka channel YouTube Shoe Police</a></div>`}
+    ${lainVid.length ? `<h3 class="v-sub">Video bedah lainnya</h3><div class="v-grid">${lainVid.map(kartuVid).join('')}</div>` : ''}` : '';
   const TOKO = [['website', 'Website resmi'], ['tokopedia', 'Tokopedia'], ['shopee', 'Shopee'], ['blibli', 'Blibli']];
   const beli = TOKO.filter(([k]) => /^https:\/\//.test(s.beli?.[k] || '')).map(([k, n]) => {
     const cari = /\/product\?q=|\/search\?/.test(s.beli[k]) || (s.beli.cari || []).includes(k);
@@ -83,6 +97,13 @@
   const tabelDremel = (items, cols) => items.length ? `<div class="tbl-wrap"><table class="tbl-tes"><thead><tr>${cols.map(c => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${items.map(x => `<tr>${cols.map(c => `<td>${c[1](x)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>` : '';
   const mm = v => ada(v) ? f(v) + ' mm' : '–';
 
+  // RUANG FOTO sebelum / setelah dremel — isi lewat data/foto.json, bagian: upper-sebelum, upper-setelah, outsole-sebelum, outsole-setelah
+  const slotFoto = (pref, judul) => `<div class="d-slot"><h4>Foto dremel ${judul}</h4><div class="slot-grid">${[['sebelum', 'Sebelum dremel'], ['setelah', 'Setelah dremel']].map(([k, l]) => {
+    const g = (s.galeri || []).find(x => x.bagian === pref + '-' + k);
+    return g ? `<figure class="d-gbr"><a href="${e(g.src)}" target="_blank" rel="noopener"><img src="${e(g.src)}" alt="${e(l)}" loading="lazy"></a><figcaption><b>${l}</b>${e(g.ket || '')}</figcaption></figure>`
+      : `<figure class="d-gbr slot-kosong"><div class="slot-isi"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg><span>Foto menyusul</span></div><figcaption><b>${l}</b></figcaption></figure>`;
+  }).join('')}</div></div>`;
+
   // UPPER
   const U = D.upper || {};
   const daftarQA = (judul, arr) => arr?.length ? `<div class="qa"><h4>${judul}</h4><dl>${arr.map(x => `<div><dt>${e(x.label.replace(/\s*\(.*?\)\s*/g, ' ').trim())}</dt><dd>${e(x.hasil)}</dd></div>`).join('')}</dl></div>` : '';
@@ -93,6 +114,7 @@
     ${U.uji?.length ? `<h3 class="sub">Tes upper tanpa dremel</h3><div class="qa-grid">${daftarQA('Finishing & ketahanan', U.uji)}</div>` : ''}
     ${U.dremel?.length ? `<h3 class="sub">${U.dremel.some(x => ada(x.sebelum)) ? 'Tebal upper sebelum & setelah dremel' : 'Hasil dremel upper'}</h3><p class="ket-h">Dremel grit 120, 15.500 rpm, maksimal 10 detik per material.</p>
       ${grafikTebal(U.dremel, x => [x.bagian, x.material].filter(Boolean).join(' · '))}
+      ${slotFoto('upper', 'upper')}
       ${tabelDremel(U.dremel, [['Bagian', x => e(x.bagian || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Terkikis', x => mm(x.terkikis)], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}` : ''}` : '';
 
   // MIDSOLE: dropball + durometer
@@ -142,6 +164,7 @@
     ${O.dremel?.some(x => !ada(x.sebelum) && (x.hasil || x.kualitas)) && !O.dremel?.some(x => ada(x.sebelum)) ? `<h3 class="sub">Hasil dremel outsole</h3>${tabelDremel(O.dremel, [['Material', x => e(x.material || '–')], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) || '–']])}` : ''}
     ${O.dremel?.some(x => ada(x.sebelum)) ? `<h3 class="sub">Tebal outsole sebelum & setelah dremel</h3><p class="ket-h">Dremel grit 80, 15.500 rpm, maksimal 20 detik dengan tekanan tetap.</p>
       ${grafikTebal(O.dremel, x => [x.area, x.material].filter(Boolean).join(' · '))}
+      ${slotFoto('outsole', 'outsole')}
       ${tabelDremel(O.dremel, [['Area', x => e(x.area || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Aus', x => mm(x.aus)], ['Sisa', x => ada(x.sisa) ? f(x.sisa) + '%' : '–'], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}` : ''}
     ${O.shore?.length ? `<h3 class="sub">Durometer outsole</h3>${grafikShore(O.shore.map((v, i) => [(O.dremel?.[i]?.material || 'Material ' + (i + 1)), v]), 100, false)}` : ''}` : '';
 
@@ -156,9 +179,19 @@
   // PEMAKAIAN & KONSTRUKSI
   const htmlPakai = (D.wear?.length || D.tangan?.length || D.bonding?.length || D.hak?.length) ? `${D.catatan?.insight && !/^migrasi|^\[tipe/i.test(D.catatan.insight) ? `<blockquote class="insight">${e(D.catatan.insight.replace(/^(\s*\[[^\]]*\])+\s*/, ''))}</blockquote>` : ''}<div class="qa-grid">${daftarQA('Tes pemakaian', D.wear)}${daftarQA('Tes tangan & konstruksi', D.tangan)}${daftarQA('Hak & heel tip', D.hak)}${daftarQA('Tes bonding', D.bonding)}${daftarQA('Ukuran & geometri', D.ukur)}</div>` : '';
 
+  // FOTO: tampil di bagiannya; kalau bagian itu belum ada datanya → masuk panel "Foto bedah"
+  const galeri = s.galeri || [];
+  const adaSek = { upper: htmlUpper, midsole: htmlMidsole, outsole: htmlOutsole, traksi: htmlTraksi, pemakaian: htmlPakai };
+  const NAMA_BGN = { upper: 'Upper', midsole: 'Midsole', outsole: 'Outsole', traksi: 'Traksi', pemakaian: 'Pemakaian', bedah: 'Bedah' };
+  const fig = (g, label) => `<figure class="d-gbr"><a href="${e(g.src)}" target="_blank" rel="noopener"><img src="${e(g.src)}" alt="${e(g.ket || '')}" loading="lazy"></a>${g.ket || label ? `<figcaption>${label ? `<b>${e(label)}</b>` : ''}${e(g.ket || '')}</figcaption>` : ''}</figure>`;
+  const gbrDi = k => { const x = galeri.filter(g => g.bagian === k && adaSek[k]); return x.length ? `<div class="d-galeri">${x.map(g => fig(g)).join('')}</div>` : ''; };
+  const sisaFoto = galeri.filter(g => !adaSek[g.bagian] && !/-(sebelum|setelah)$/.test(g.bagian));
+  const htmlFoto = sisaFoto.length ? `<div class="d-galeri">${sisaFoto.map(g => fig(g, NAMA_BGN[g.bagian] || '')).join('')}</div>` : '';
+
   const bagian = [
     ['ringkasan', 'Ringkasan', plus.length || minus.length],
     ['skor', 'Skor per layer', layer],
+    ['foto', 'Foto bedah', htmlFoto],
     ['lab', 'Hasil tes lab', barisUji],
     ['upper', 'Upper', htmlUpper],
     ['midsole', 'Midsole', htmlMidsole],
@@ -166,7 +199,7 @@
     ['traksi', 'Tes traksi', htmlTraksi],
     ['pemakaian', 'Tes pemakaian', htmlPakai],
     ['klaim', 'Klaim brand', s.klaim || s.masalah],
-    ['video', 'Video bedah', yt],
+    ['video', 'Video bedah', htmlVideo],
     ['mirip', 'Sepatu sejenis', mirip]
   ].filter(x => x[2]);
 
@@ -199,24 +232,26 @@
 
       ${layer ? `<section class="panel" id="skor"><h2>Skor per layer</h2><p class="ket-h">Bobot tiap layer menyesuaikan tipe sepatu.</p><div class="lyr">${layer}</div></section>` : ''}
 
+      ${htmlFoto ? `<section class="panel" id="foto"><h2>Foto bedah</h2><p class="ket-h">Ketuk foto untuk lihat ukuran penuh.</p>${htmlFoto}</section>` : ''}
+
       ${barisUji ? `<section class="panel" id="lab"><h2>Hasil tes lab</h2><p class="ket-h">Garis kuning = posisi sepatu ini di antara ${namaGrup} yang sudah kami bedah · garis hitam = rata-rata.</p>${barisUji}</section>` : ''}
 
-      ${htmlUpper ? `<section class="panel" id="upper"><h2>Upper</h2><p class="ket-h">Material penyusun upper dan ketahanannya terhadap gesekan.</p>${htmlUpper}</section>` : ''}
+      ${htmlUpper ? `<section class="panel" id="upper"><h2>Upper</h2><p class="ket-h">Material penyusun upper dan ketahanannya terhadap gesekan.</p>${gbrDi('upper')}${htmlUpper}</section>` : ''}
 
-      ${htmlMidsole ? `<section class="panel" id="midsole"><h2>Midsole</h2><p class="ket-h">Bahan bantalan, pantulan energi, dan kekerasannya.</p>${htmlMidsole}</section>` : ''}
+      ${htmlMidsole ? `<section class="panel" id="midsole"><h2>Midsole</h2><p class="ket-h">Bahan bantalan, pantulan energi, dan kekerasannya.</p>${gbrDi('midsole')}${htmlMidsole}</section>` : ''}
 
-      ${htmlOutsole ? `<section class="panel" id="outsole"><h2>Outsole</h2><p class="ket-h">Bahan sol bawah dan seberapa cepat ia aus.</p>${htmlOutsole}</section>` : ''}
+      ${htmlOutsole ? `<section class="panel" id="outsole"><h2>Outsole</h2><p class="ket-h">Bahan sol bawah dan seberapa cepat ia aus.</p>${gbrDi('outsole')}${htmlOutsole}</section>` : ''}
 
-      ${htmlTraksi ? `<section class="panel" id="traksi"><h2>Tes traksi</h2><p class="ket-h">Sepatu diinjak dan digeser di keramik yang sama, kering lalu basah, sebelum dan setelah outsole di-dremel.</p>${htmlTraksi}</section>` : ''}
+      ${htmlTraksi ? `<section class="panel" id="traksi"><h2>Tes traksi</h2><p class="ket-h">Sepatu diinjak dan digeser di keramik yang sama, kering lalu basah, sebelum dan setelah outsole di-dremel.</p>${gbrDi('traksi')}${htmlTraksi}</section>` : ''}
 
-      ${htmlPakai ? `<section class="panel" id="pemakaian"><h2>Tes pemakaian</h2><p class="ket-h">Hasil wear test oleh tester, cek tangan, dan tarik bonding.</p>${htmlPakai}</section>` : ''}
+      ${htmlPakai ? `<section class="panel" id="pemakaian"><h2>Tes pemakaian</h2><p class="ket-h">Hasil wear test oleh tester, cek tangan, dan tarik bonding.</p>${gbrDi('pemakaian')}${htmlPakai}</section>` : ''}
 
       ${s.klaim || s.masalah ? `<section class="panel" id="klaim"><h2>Klaim brand vs hasil</h2><p class="ket-h">Apa kata brand, dan apa yang kami temukan.</p><div class="klaim">
         ${s.klaim ? `<p><b>Klaim brand:</b> ${e(s.klaim)}</p>` : ''}
         ${s.masalah ? `<p><b>Temuan kami:</b> ${e(s.masalah)}</p>` : ''}
         ${s.klaimHasil ? `<span class="stempel">${e(s.klaimHasil)}</span>` : ''}</div></section>` : ''}
 
-      ${yt ? `<section class="panel" id="video"><h2>Video bedah</h2><p class="ket-h">Proses pengujian lengkap di YouTube Shoe Police.</p><iframe class="video" src="https://www.youtube-nocookie.com/embed/${yt}" allowfullscreen loading="lazy"></iframe></section>` : ''}
+      ${htmlVideo ? `<section class="panel" id="video"><h2>Video bedah</h2><p class="ket-h">${yt ? 'Proses pengujian lengkap di YouTube Shoe Police.' : 'Semua video membuka langsung di YouTube Shoe Police.'}</p>${htmlVideo}</section>` : ''}
 
       ${mirip ? `<section class="panel" id="mirip"><h2>Sepatu sejenis</h2><p class="ket-h">Skor paling dekat di kategori yang sama.</p><div class="mirip">${mirip}</div></section>` : ''}
     </div>
