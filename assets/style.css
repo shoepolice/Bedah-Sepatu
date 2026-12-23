@@ -1246,3 +1246,9 @@ img.foto-asli{width:100%;height:100%;object-fit:cover;display:block}
 .slot-kosong .slot-isi span{font-size:.78rem;font-weight:600}
 @media(max-width:640px){.slot-grid{gap:10px}.slot-kosong svg{width:24px;height:24px}}
 .slot-grid{max-width:720px}
+.d-foto:has(img.foto-asli){align-self:start}.d-foto img.foto-asli{height:auto;min-height:0;aspect-ratio:3/2}
+/* ruang foto dremel: satu foto "setelah dremel", format potret */
+.slot-grid{grid-template-columns:minmax(0,340px);max-width:340px}
+.d-slot .d-gbr img{aspect-ratio:2/3}
+.slot-kosong .slot-isi{aspect-ratio:2/3}
+@media(max-width:640px){.slot-grid{grid-template-columns:minmax(0,260px)}}

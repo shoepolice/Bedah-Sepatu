@@ -1,5 +1,5 @@
 {
-  "_catatan": "Foto sepatu per id. utama = foto kartu & halaman detail. galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau ruang foto dremel: upper-sebelum, upper-setelah, outsole-sebelum, outsole-setelah (kosong = tampil kotak 'Foto menyusul').",
+  "_catatan": "Foto sepatu per id. utama = foto kartu & halaman detail. galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau ruang foto dremel: upper-setelah, outsole-setelah (kosong = tampil kotak 'Foto menyusul').",
   "running-asics-novablast-5-12": {
     "utama": "assets/foto/running-asics-novablast-5-12/utama.webp",
     "galeri": [
@@ -12,6 +12,21 @@
         "src": "assets/foto/running-asics-novablast-5-12/bedah.webp",
         "bagian": "midsole",
         "ket": "Upper dibuka dan midsole FF BLAST MAX ditekuk untuk cek fleksibilitas"
+      }
+    ]
+  },
+  "sneakers-ardiles-evolve-2-0-4": {
+    "utama": "assets/foto/sneakers-ardiles-evolve-2-0-4/utama.webp",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/upper-setelah.webp",
+        "bagian": "upper-setelah",
+        "ket": "Mesh toe box setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/outsole-setelah.webp",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole setelah didremel"
       }
     ]
   }

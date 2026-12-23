@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=48">
+<link rel="stylesheet" href="assets/style.css?v=50">
 </head>
 <body data-hal="database">
 <main class="wrap" id="isi"><p class="kosong-info">Memuat…</p></main>
 
-<script src="assets/app.js?v=48"></script>
-<script src="assets/i18n.js?v=48"></script>
+<script src="assets/app.js?v=50"></script>
+<script src="assets/i18n.js?v=50"></script>
 <script>
 (async () => {
   const id = new URLSearchParams(location.search).get('id');
@@ -46,7 +46,7 @@
   }).join('') + (metrikAda.some(m => !adaBanding(m)) ? `<div class="angka-grid">${metrikAda.filter(m => !adaBanding(m)).map(m =>
     `<div><span>${m.lbl}</span><b>${f(a[m.k])}<i>${m.sat}</i></b></div>`).join('')}</div>` : '');
 
-  const fakta = [['Kategori', s.kategori + (s.subtipe ? ' · ' + s.subtipe : '')], ['Harga retail', s.harga], ['Size yang dites', s.size && 'EU ' + s.size],
+  const fakta = [['Kategori', s.kategori + (s.subtipe ? ' · ' + s.subtipe : '')], ['Harga retail', s.harga], ['Size yang dites', s.size && !/^(none|-|–|n\/a)$/i.test(String(s.size).trim()) && 'EU ' + s.size],
     ['Tester', s.tester], ['Tanggal tes', s.tanggal], ['Midsole', a.materialMidsole], ['Outsole', a.outsoleMaterial],
     ['Grip kering / basah', (a.gripKering || a.gripBasah) && `${a.gripKering || '–'} / ${a.gripBasah || '–'}`], ['Sizing', a.sizing]]
     .filter(x => x[1]).map(([k, v]) => `<tr><td>${k}</td><td>${e(v)}</td></tr>`).join('');
@@ -98,7 +98,7 @@
   const mm = v => ada(v) ? f(v) + ' mm' : '–';
 
   // RUANG FOTO sebelum / setelah dremel — isi lewat data/foto.json, bagian: upper-sebelum, upper-setelah, outsole-sebelum, outsole-setelah
-  const slotFoto = (pref, judul) => `<div class="d-slot"><h4>Foto dremel ${judul}</h4><div class="slot-grid">${[['sebelum', 'Sebelum dremel'], ['setelah', 'Setelah dremel']].map(([k, l]) => {
+  const slotFoto = (pref, judul) => `<div class="d-slot"><h4>Foto setelah dremel ${judul}</h4><div class="slot-grid">${[['setelah', 'Setelah dremel']].map(([k, l]) => {
     const g = (s.galeri || []).find(x => x.bagian === pref + '-' + k);
     return g ? `<figure class="d-gbr"><a href="${e(g.src)}" target="_blank" rel="noopener"><img src="${e(g.src)}" alt="${e(l)}" loading="lazy"></a><figcaption><b>${l}</b>${e(g.ket || '')}</figcaption></figure>`
       : `<figure class="d-gbr slot-kosong"><div class="slot-isi"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path fill="currentColor" d="M9 3 7.2 5H4a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-3.2L15 3H9zm3 5a4.5 4.5 0 1 1 0 9 4.5 4.5 0 0 1 0-9zm0 2a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5z"/></svg><span>Foto menyusul</span></div><figcaption><b>${l}</b></figcaption></figure>`;
