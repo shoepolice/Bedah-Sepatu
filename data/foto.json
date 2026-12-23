@@ -1,5 +1,5 @@
 {
-  "_catatan": "Foto sepatu per id. utama = foto kartu & halaman detail. galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau ruang foto dremel: upper-setelah, outsole-setelah (kosong = tampil kotak 'Foto menyusul').",
+  "_catatan": "Foto sepatu per id. utama = foto kartu; latar = warna latar foto (diisi kalau foto jangan dicrop, mis. #000); slide = foto-foto slideshow di halaman detail; lab = foto per tes (berat, stackHeel, stackToe, duroHeel, duroForefoot); galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau foto dremel: upper-setelah, outsole-setelah. sizing = foto ukur lebar [{src,label,nilai mm}]; lining-setelah = foto dremel lining.",
   "running-asics-novablast-5-12": {
     "utama": "assets/foto/running-asics-novablast-5-12/utama.webp",
     "galeri": [
@@ -16,17 +16,54 @@
     ]
   },
   "sneakers-ardiles-evolve-2-0-4": {
-    "utama": "assets/foto/sneakers-ardiles-evolve-2-0-4/utama.webp",
+    "utama": "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp",
     "galeri": [
       {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/upper-setelah.webp",
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/07.webp",
         "bagian": "upper-setelah",
         "ket": "Mesh toe box setelah didremel"
       },
       {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/outsole-setelah.webp",
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/09.webp",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/08.webp",
         "bagian": "outsole-setelah",
-        "ket": "Outsole setelah didremel"
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/02.webp",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/03.webp",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/04.webp",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/05.webp"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-ardiles-evolve-2-0-4/06.webp",
+      "stackHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/12.webp",
+      "stackToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/13.webp",
+      "duroHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/10.webp",
+      "duroForefoot": "assets/foto/sneakers-ardiles-evolve-2-0-4/11.webp"
+    },
+    "sizing": [
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/15.webp",
+        "label": "Width at ball",
+        "nilai": 97.7
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/16.webp",
+        "label": "Width at toe box",
+        "nilai": 87.9
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp",
+        "label": "Platform width",
+        "nilai": 118.4
       }
     ]
   }

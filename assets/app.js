@@ -27,7 +27,8 @@ const SP = {
     // foto sepatu dari data/foto.json (foto utama + foto per bagian)
     try { const f = await (await fetch('data/foto.json', { cache: 'no-cache' })).json();
       (this.data.sepatu || []).forEach(s => { const x = f[s.id] || f[s.tab]; if (!x) return;
-        if (!s.foto && x.utama) s.foto = x.utama; if (!s.galeri && x.galeri) s.galeri = x.galeri; }); } catch (e) {}
+        if (!s.foto && x.utama) s.foto = x.utama; if (!s.galeri && x.galeri) s.galeri = x.galeri;
+        if (x.latar) s.fotoLatar = x.latar; if (x.slide) s.slide = x.slide; if (x.lab) s.fotoLab = x.lab; if (x.sizing) s.fotoSizing = x.sizing; }); } catch (e) {}
     (this.data.sepatu || []).forEach((s, i) => { s._urut = s._urut ?? i; s.tag = s.tag || []; });
     // buang sepatu di daftar banding yang sudah tidak ada di database (misal id berubah setelah data diperbarui)
     const ada = new Set((this.data.sepatu || []).map(s => s.id));
@@ -124,7 +125,7 @@ const SP = {
   ytId(url) { const m = String(url || '').match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/); return m ? m[1] : null; },
 
   foto(s) {
-    return s.foto ? `<img class="foto-asli" src="${this.esc(s.foto)}" alt="${this.esc(s.brand + ' ' + s.model)}" loading="lazy">` : this.siluet();
+    return s.foto ? `<img class="foto-asli${s.fotoLatar ? ' foto-pas' : ''}"${s.fotoLatar ? ` style="background:${this.esc(s.fotoLatar)}"` : ''} src="${this.esc(s.foto)}" alt="${this.esc(s.brand + ' ' + s.model)}" loading="lazy">` : this.siluet();
   },
   siluet() {
     return `<svg viewBox="0 0 200 110" width="70%" aria-hidden="true"><path fill="#d6d6cf" d="M12 72c0-9 6-14 14-15l40-6c10-2 18-9 24-18l8-12c3-4 8-5 12-2l12 9c4 3 9 4 14 3l14-3c5-1 9 2 10 7l3 14c2 8 9 13 17 14l4 1c7 1 12 7 12 14v8H12z"/><rect x="8" y="80" width="186" height="14" rx="7" fill="#c4c4bc"/></svg>`;

@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=50">
+<link rel="stylesheet" href="assets/style.css?v=52">
 </head>
 <body data-hal="database">
 <main class="wrap" id="isi"><p class="kosong-info">Memuat…</p></main>
 
-<script src="assets/app.js?v=50"></script>
-<script src="assets/i18n.js?v=50"></script>
+<script src="assets/app.js?v=52"></script>
+<script src="assets/i18n.js?v=52"></script>
 <script>
 (async () => {
   const id = new URLSearchParams(location.search).get('id');
@@ -39,10 +39,11 @@
     const ket = m.arah === 0
       ? `${x > stt.avg ? 'Di atas' : 'Di bawah'} rata-rata ${namaGrup} (<b>${f(stt.avg)} ${m.sat}</b>)`
       : `${p >= 50 ? (m.arah === -1 ? 'Lebih ringan' : 'Lebih tinggi') : (m.arah === -1 ? 'Lebih berat' : 'Lebih rendah')} dari <b>${p >= 50 ? p : 100 - p}%</b> ${namaGrup} · rata-rata ${f(stt.avg)} ${m.sat}`;
-    return `<div class="uji"><div><div class="lbl">${m.lbl}<small>${m.desc}</small></div><div class="nilai">${f(x)}<i>${m.sat}</i></div></div><div>
+    const fl = s.fotoLab?.[m.k];
+    return `<div class="uji${fl ? ' uji-foto' : ''}">${fl ? `<a class="uji-gbr" href="${e(fl)}" target="_blank" rel="noopener"><img src="${e(fl)}" alt="${e(m.lbl)}" loading="lazy"></a><div class="uji-isi">` : ''}<div><div class="lbl">${m.lbl}<small>${m.desc}</small></div><div class="nilai">${f(x)}<i>${m.sat}</i></div></div><div>
       ${SP.tick(Math.max(3, pos(x)), pos(stt.avg), 40)}
       <div class="skala-lbl"><span>${f(stt.min)} ${m.sat}</span><span>▮ rata-rata ${f(stt.avg)} ${m.sat}</span><span>${f(stt.max)} ${m.sat}</span></div>
-      <div class="skala-ket">${ket}</div></div></div>`;
+      <div class="skala-ket">${ket}</div></div>${fl ? '</div>' : ''}</div>`;
   }).join('') + (metrikAda.some(m => !adaBanding(m)) ? `<div class="angka-grid">${metrikAda.filter(m => !adaBanding(m)).map(m =>
     `<div><span>${m.lbl}</span><b>${f(a[m.k])}<i>${m.sat}</i></b></div>`).join('')}</div>` : '');
 
@@ -105,18 +106,22 @@
   }).join('')}</div></div>`;
 
   // UPPER
+  const adaFotoLining = (s.galeri || []).some(g => g.bagian === 'lining-setelah');
   const U = D.upper || {};
   const daftarQA = (judul, arr) => arr?.length ? `<div class="qa"><h4>${judul}</h4><dl>${arr.map(x => `<div><dt>${e(x.label.replace(/\s*\(.*?\)\s*/g, ' ').trim())}</dt><dd>${e(x.hasil)}</dd></div>`).join('')}</dl></div>` : '';
   const htmlUpper = (U.bagian?.length || U.dremel?.length || U.lining || U.uji?.length) ? `
     ${U.bagian?.length ? `<h3 class="sub">Material per bagian</h3><div class="tbl-wrap"><table class="tbl-tes"><thead><tr><th>Bagian upper</th><th>Material</th></tr></thead><tbody>
       ${U.bagian.map(b => `<tr><td>${e(b.bagian)}</td><td>${e(b.material)}</td></tr>`).join('')}</tbody></table></div>` : ''}
-    ${kv([['Panel penguat (overlay)', U.panel && U.panel + (U.panelMaterial ? ' · ' + U.panelMaterial : '')], ['Lining', !U.bagian?.some(b => /lining/i.test(b.bagian)) && U.lining?.material], ['Hasil dremel lining', U.lining?.hasil], ['Proteksi air', U.air?.proteksi], ['Membran', U.air?.membran], ['Burn test', U.burn]])}
+    ${kv([['Panel penguat (overlay)', U.panel && U.panel + (U.panelMaterial ? ' · ' + U.panelMaterial : '')], ['Lining', !adaFotoLining && !U.bagian?.some(b => /lining/i.test(b.bagian)) && U.lining?.material], ['Hasil dremel lining', !adaFotoLining && U.lining?.hasil], ['Proteksi air', U.air?.proteksi], ['Membran', U.air?.membran], ['Burn test', U.burn]])}
     ${U.uji?.length ? `<h3 class="sub">Tes upper tanpa dremel</h3><div class="qa-grid">${daftarQA('Finishing & ketahanan', U.uji)}</div>` : ''}
     ${U.dremel?.length ? `<h3 class="sub">${U.dremel.some(x => ada(x.sebelum)) ? 'Tebal upper sebelum & setelah dremel' : 'Hasil dremel upper'}</h3><p class="ket-h">Dremel grit 120, 15.500 rpm, maksimal 10 detik per material.</p>
       ${grafikTebal(U.dremel, x => [x.bagian, x.material].filter(Boolean).join(' · '))}
-      ${slotFoto('upper', 'upper')}
-      ${tabelDremel(U.dremel, [['Bagian', x => e(x.bagian || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Terkikis', x => mm(x.terkikis)], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}` : ''}` : '';
+      <div class="dr-duo">${slotFoto('upper', 'upper')}<div class="dr-isi">
+      ${tabelDremel(U.dremel, [['Bagian', x => e(x.bagian || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Terkikis', x => mm(x.terkikis)], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}</div></div>` : ''}` : '';
 
+  const U_ = D.upper || {};
+  const htmlLining = adaFotoLining ? `<h3 class="sub">Dremel lining</h3><p class="ket-h">Dremel grit 120, 15.500 rpm, maksimal 10 detik.</p>
+    <div class="dr-duo">${slotFoto('lining', 'lining')}<div class="dr-isi">${kv([['Material lining', U_.lining?.material || U_.bagian?.find(b => /lining/i.test(b.bagian))?.material], ['Hasil dremel lining', U_.lining?.hasil]])}</div></div>` : '';
   // MIDSOLE: dropball + durometer
   const M = D.midsole || {};
   const grafikDrop = (d, nama) => {
@@ -153,6 +158,8 @@
     ${dh || dtoe ? `<h3 class="sub">Tes dropball (5x)</h3><p class="ket-h">Bola yang sama dijatuhkan 5 kali di tiap titik, direkam slow-motion. Makin tinggi pantulan, makin besar energi yang dikembalikan midsole.</p>
       <div class="drop-grid">${grafikDrop(dh, 'heel')}${grafikDrop(dtoe, (D.dropToeLabel || 'toe').toLowerCase())}</div>` : ''}
     ${ada(M.heel) || ada(M.forefoot) ? `<h3 class="sub">Durometer midsole</h3><p class="ket-h">Durometer Shore A, rata-rata 3 titik per area. Di bawah 15 HA = sangat empuk, 15–18 empuk, 18–22 seimbang, di atas 22 keras.</p>
+      ${s.fotoLab?.duroHeel || s.fotoLab?.duroForefoot ? `<div class="duo-foto">${[['duroHeel', 'Kekerasan heel', M.heel], ['duroForefoot', 'Kekerasan forefoot', M.forefoot]].filter(([k]) => s.fotoLab[k]).map(([k, l, v]) =>
+        `<figure class="d-gbr"><a href="${e(s.fotoLab[k])}" target="_blank" rel="noopener"><img src="${e(s.fotoLab[k])}" alt="${l}" loading="lazy"></a><figcaption><b>${l}</b>${ada(v) ? f(v) + ' HA · durometer Shore A' : 'Durometer Shore A'}</figcaption></figure>`).join('')}</div>` : ''}
       ${grafikShore([['Heel' + (M.material?.[1] ? ' · ' + M.material[0] : ''), M.heel], ['Forefoot' + (M.material?.[1] ? ' · ' + M.material[0] : ''), M.forefoot],
         ['Heel · ' + (M.material?.[1] || 'material 2'), M.heel2], ['Forefoot · ' + (M.material?.[1] || 'material 2'), M.forefoot2], ...(M.lain || []).map((v, i) => ['Material lain ' + (i + 1), v])])}` : ''}` : '';
 
@@ -164,8 +171,8 @@
     ${O.dremel?.some(x => !ada(x.sebelum) && (x.hasil || x.kualitas)) && !O.dremel?.some(x => ada(x.sebelum)) ? `<h3 class="sub">Hasil dremel outsole</h3>${tabelDremel(O.dremel, [['Material', x => e(x.material || '–')], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) || '–']])}` : ''}
     ${O.dremel?.some(x => ada(x.sebelum)) ? `<h3 class="sub">Tebal outsole sebelum & setelah dremel</h3><p class="ket-h">Dremel grit 80, 15.500 rpm, maksimal 20 detik dengan tekanan tetap.</p>
       ${grafikTebal(O.dremel, x => [x.area, x.material].filter(Boolean).join(' · '))}
-      ${slotFoto('outsole', 'outsole')}
-      ${tabelDremel(O.dremel, [['Area', x => e(x.area || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Aus', x => mm(x.aus)], ['Sisa', x => ada(x.sisa) ? f(x.sisa) + '%' : '–'], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}` : ''}
+      <div class="dr-duo">${slotFoto('outsole', 'outsole')}<div class="dr-isi">
+      ${tabelDremel(O.dremel, [['Area', x => e(x.area || '–')], ['Material', x => e(x.material || '–')], ['Sebelum', x => mm(x.sebelum)], ['Setelah', x => mm(x.setelah)], ['Aus', x => mm(x.aus)], ['Sisa', x => ada(x.sisa) ? f(x.sisa) + '%' : '–'], ['Hasil', x => e(x.hasil || '–')], ['Kualitas', x => kualitas(x.kualitas) + (ada(x.skor) ? ` <small>${f(x.skor)}</small>` : '') || '–']])}</div></div>` : ''}
     ${O.shore?.length ? `<h3 class="sub">Durometer outsole</h3>${grafikShore(O.shore.map((v, i) => [(O.dremel?.[i]?.material || 'Material ' + (i + 1)), v]), 100, false)}` : ''}` : '';
 
   // TRAKSI: sebelum vs setelah dremel
@@ -178,6 +185,12 @@
 
   // PEMAKAIAN & KONSTRUKSI
   const htmlPakai = (D.wear?.length || D.tangan?.length || D.bonding?.length || D.hak?.length) ? `${D.catatan?.insight && !/^migrasi|^\[tipe/i.test(D.catatan.insight) ? `<blockquote class="insight">${e(D.catatan.insight.replace(/^(\s*\[[^\]]*\])+\s*/, ''))}</blockquote>` : ''}<div class="qa-grid">${daftarQA('Tes pemakaian', D.wear)}${daftarQA('Tes tangan & konstruksi', D.tangan)}${daftarQA('Hak & heel tip', D.hak)}${daftarQA('Tes bonding', D.bonding)}${daftarQA('Ukuran & geometri', D.ukur)}</div>` : '';
+
+  // SIZING: foto ukur lebar + jawaban fit dari tes pemakaian
+  const fitWear = (D.wear || []).filter(w => /fit toe box|instep|ruang jari|^sizing/i.test(w.label));
+  const htmlSizing = s.fotoSizing?.length ? `<div class="siz-grid">${s.fotoSizing.map(x => `<figure class="d-gbr"><a href="${e(x.src)}" target="_blank" rel="noopener"><img src="${e(x.src)}" alt="${e(x.label)}" loading="lazy"></a>
+      <figcaption><b>${e(x.label)}</b>${ada(x.nilai) ? `<span class="siz-nilai">${f(x.nilai)}<i>mm</i></span>` : ''}</figcaption></figure>`).join('')}</div>
+    ${a.sizing || fitWear.length ? kv([['Sizing', a.sizing], ...fitWear.filter(w => !/^sizing/i.test(w.label)).map(w => [w.label, w.hasil])]) : ''}` : '';
 
   // FOTO: tampil di bagiannya; kalau bagian itu belum ada datanya → masuk panel "Foto bedah"
   const galeri = s.galeri || [];
@@ -193,6 +206,7 @@
     ['skor', 'Skor per layer', layer],
     ['foto', 'Foto bedah', htmlFoto],
     ['lab', 'Hasil tes lab', barisUji],
+    ['sizing', 'Ukuran & lebar', htmlSizing],
     ['upper', 'Upper', htmlUpper],
     ['midsole', 'Midsole', htmlMidsole],
     ['outsole', 'Outsole', htmlOutsole],
@@ -203,10 +217,36 @@
     ['mirip', 'Sepatu sejenis', mirip]
   ].filter(x => x[2]);
 
+  // slideshow foto utama
+  if (s.slide?.length > 1) {
+    let ke = 0;
+    const tampil = i => {
+      ke = (i + s.slide.length) % s.slide.length;
+      const img = document.getElementById('sl-img'); if (!img) return;
+      img.src = s.slide[ke]; document.getElementById('sl-no').textContent = ke + 1;
+      document.querySelectorAll('.sl-thumb button').forEach((b, j) => b.classList.toggle('aktif', j === ke));
+      document.querySelector('.sl-thumb button.aktif')?.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+    };
+    el.addEventListener('click', ev => {
+      const b = ev.target.closest('.sl-thumb button'); if (b) return tampil(+b.dataset.i);
+      if (ev.target.closest('.sl-kiri')) return tampil(ke - 1);
+      if (ev.target.closest('.sl-kanan')) return tampil(ke + 1);
+    });
+    let x0 = null;
+    el.addEventListener('touchstart', ev => { if (ev.target.closest('.sl-utama')) x0 = ev.touches[0].clientX; }, { passive: true });
+    el.addEventListener('touchend', ev => { if (x0 === null) return; const dx = ev.changedTouches[0].clientX - x0; x0 = null; if (Math.abs(dx) > 40) tampil(ke + (dx < 0 ? 1 : -1)); });
+    s.slide.slice(1).forEach(u => { const i = new Image(); i.src = u; });
+  }
+
   el.innerHTML = `
   <div class="remah"><a href="database.html">Database</a> › <a href="database.html?kategori=${encodeURIComponent(s.kategori)}">${e(s.kategori)}</a> › ${e(s.brand)} ${e(s.model)}</div>
   <section class="d-hero">
-    <div class="d-foto">${SP.foto(s)}</div>
+    ${s.slide?.length > 1 ? `<div class="d-foto d-slide" style="--latar:${e(s.fotoLatar || '#000')}">
+      <div class="sl-utama"><img id="sl-img" src="${e(s.slide[0])}" alt="${e(s.brand + ' ' + s.model)}">
+        <button class="sl-nav sl-kiri" type="button" aria-label="Foto sebelumnya">‹</button><button class="sl-nav sl-kanan" type="button" aria-label="Foto berikutnya">›</button>
+        <span class="sl-no"><b id="sl-no">1</b> / ${s.slide.length}</span></div>
+      <div class="sl-thumb">${s.slide.map((u, i) => `<button type="button" data-i="${i}" class="${i ? '' : 'aktif'}" aria-label="Foto ${i + 1}"><img src="${e(u)}" alt="" loading="lazy"></button>`).join('')}</div>
+    </div>` : `<div class="d-foto">${SP.foto(s)}</div>`}
     <div class="d-info">
       ${s.lengkap === false ? '<div class="info-kurang">Sebagian tes untuk sepatu ini belum tercatat, jadi skor akhirnya dihitung dari data yang ada. Angka bisa berubah setelah tes dilengkapi.</div>' : ''}
       <div class="brand">${e(s.brand)}</div>
@@ -235,8 +275,9 @@
       ${htmlFoto ? `<section class="panel" id="foto"><h2>Foto bedah</h2><p class="ket-h">Ketuk foto untuk lihat ukuran penuh.</p>${htmlFoto}</section>` : ''}
 
       ${barisUji ? `<section class="panel" id="lab"><h2>Hasil tes lab</h2><p class="ket-h">Garis kuning = posisi sepatu ini di antara ${namaGrup} yang sudah kami bedah · garis hitam = rata-rata.</p>${barisUji}</section>` : ''}
+      ${htmlSizing ? `<section class="panel" id="sizing"><h2>Ukuran &amp; lebar</h2><p class="ket-h">Lebar diukur dengan jangka sorong digital di titik terlebar tiap area.</p>${htmlSizing}</section>` : ''}
 
-      ${htmlUpper ? `<section class="panel" id="upper"><h2>Upper</h2><p class="ket-h">Material penyusun upper dan ketahanannya terhadap gesekan.</p>${gbrDi('upper')}${htmlUpper}</section>` : ''}
+      ${htmlUpper ? `<section class="panel" id="upper"><h2>Upper</h2><p class="ket-h">Material penyusun upper dan ketahanannya terhadap gesekan.</p>${gbrDi('upper')}${htmlUpper}${htmlLining}</section>` : ''}
 
       ${htmlMidsole ? `<section class="panel" id="midsole"><h2>Midsole</h2><p class="ket-h">Bahan bantalan, pantulan energi, dan kekerasannya.</p>${gbrDi('midsole')}${htmlMidsole}</section>` : ''}
 
