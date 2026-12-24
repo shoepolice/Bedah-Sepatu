@@ -53,5 +53,319 @@
       "platform": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp?v=2",
       "instep": "assets/foto/sneakers-ardiles-evolve-2-0-4/14.webp?v=2"
     }
+  },
+  "sneakers-patrobas-tribe": {
+    "utama": "assets/foto/sneakers-patrobas-tribe/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-patrobas-tribe/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-patrobas-tribe/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-patrobas-tribe/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-patrobas-tribe/01.webp?v=1",
+      "assets/foto/sneakers-patrobas-tribe/02.webp?v=1",
+      "assets/foto/sneakers-patrobas-tribe/03.webp?v=1",
+      "assets/foto/sneakers-patrobas-tribe/04.webp?v=1",
+      "assets/foto/sneakers-patrobas-tribe/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-patrobas-tribe/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-patrobas-tribe/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-patrobas-tribe/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-patrobas-tribe/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-patrobas-tribe/11.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-patrobas-tribe/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-patrobas-tribe/16.webp?v=1",
+      "platform": "assets/foto/sneakers-patrobas-tribe/17.webp?v=1",
+      "instep": "assets/foto/sneakers-patrobas-tribe/14.webp?v=1"
+    }
+  },
+  "sneakers-ardiles-atf-jasper-5": {
+    "utama": "assets/foto/sneakers-ardiles-atf-jasper-5/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-ardiles-atf-jasper-5/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-atf-jasper-5/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-atf-jasper-5/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-ardiles-atf-jasper-5/01.webp?v=1",
+      "assets/foto/sneakers-ardiles-atf-jasper-5/02.webp?v=1",
+      "assets/foto/sneakers-ardiles-atf-jasper-5/03.webp?v=1",
+      "assets/foto/sneakers-ardiles-atf-jasper-5/04.webp?v=1",
+      "assets/foto/sneakers-ardiles-atf-jasper-5/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-ardiles-atf-jasper-5/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-ardiles-atf-jasper-5/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-ardiles-atf-jasper-5/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-ardiles-atf-jasper-5/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-ardiles-atf-jasper-5/11.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-ardiles-atf-jasper-5/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-ardiles-atf-jasper-5/16.webp?v=1",
+      "platform": "assets/foto/sneakers-ardiles-atf-jasper-5/17.webp?v=1",
+      "instep": "assets/foto/sneakers-ardiles-atf-jasper-5/14.webp?v=1"
+    }
+  },
+  "sneakers-ardiles-coventry-quantum-era-26": {
+    "utama": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Toe box setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-ardiles-coventry-quantum-era-26/01.webp?v=1",
+      "assets/foto/sneakers-ardiles-coventry-quantum-era-26/02.webp?v=1",
+      "assets/foto/sneakers-ardiles-coventry-quantum-era-26/03.webp?v=1",
+      "assets/foto/sneakers-ardiles-coventry-quantum-era-26/04.webp?v=1",
+      "assets/foto/sneakers-ardiles-coventry-quantum-era-26/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/11.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/16.webp?v=1",
+      "platform": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/17.webp?v=1",
+      "instep": "assets/foto/sneakers-ardiles-coventry-quantum-era-26/14.webp?v=1"
+    }
+  },
+  "running-akross-traxion-moa-33": {
+    "utama": "assets/foto/running-akross-traxion-moa-33/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-akross-traxion-moa-33/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-akross-traxion-moa-33/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-akross-traxion-moa-33/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-akross-traxion-moa-33/01.webp?v=1",
+      "assets/foto/running-akross-traxion-moa-33/02.webp?v=1",
+      "assets/foto/running-akross-traxion-moa-33/03.webp?v=1",
+      "assets/foto/running-akross-traxion-moa-33/04.webp?v=1",
+      "assets/foto/running-akross-traxion-moa-33/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-akross-traxion-moa-33/06.webp?v=1",
+      "stackHeel": "assets/foto/running-akross-traxion-moa-33/12.webp?v=1",
+      "stackToe": "assets/foto/running-akross-traxion-moa-33/13.webp?v=1",
+      "duroHeel": "assets/foto/running-akross-traxion-moa-33/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-akross-traxion-moa-33/11.webp?v=1",
+      "lebarBall": "assets/foto/running-akross-traxion-moa-33/15.webp?v=1",
+      "lebarToe": "assets/foto/running-akross-traxion-moa-33/16.webp?v=1",
+      "platform": "assets/foto/running-akross-traxion-moa-33/17.webp?v=1",
+      "instep": "assets/foto/running-akross-traxion-moa-33/14.webp?v=1"
+    }
+  },
+  "sneakers-aerostreet-toleranshoes-7": {
+    "utama": "assets/foto/sneakers-aerostreet-toleranshoes-7/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-aerostreet-toleranshoes-7/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-aerostreet-toleranshoes-7/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-aerostreet-toleranshoes-7/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-aerostreet-toleranshoes-7/01.webp?v=1",
+      "assets/foto/sneakers-aerostreet-toleranshoes-7/02.webp?v=1",
+      "assets/foto/sneakers-aerostreet-toleranshoes-7/03.webp?v=1",
+      "assets/foto/sneakers-aerostreet-toleranshoes-7/04.webp?v=1",
+      "assets/foto/sneakers-aerostreet-toleranshoes-7/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-aerostreet-toleranshoes-7/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-aerostreet-toleranshoes-7/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-aerostreet-toleranshoes-7/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-aerostreet-toleranshoes-7/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-aerostreet-toleranshoes-7/11.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-aerostreet-toleranshoes-7/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-aerostreet-toleranshoes-7/16.webp?v=1",
+      "platform": "assets/foto/sneakers-aerostreet-toleranshoes-7/17.webp?v=1",
+      "instep": "assets/foto/sneakers-aerostreet-toleranshoes-7/14.webp?v=1"
+    }
+  },
+  "sneakers-1489-20": {
+    "utama": "assets/foto/sneakers-1489-20/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-1489-20/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-1489-20/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-1489-20/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-1489-20/01.webp?v=1",
+      "assets/foto/sneakers-1489-20/02.webp?v=1",
+      "assets/foto/sneakers-1489-20/03.webp?v=1",
+      "assets/foto/sneakers-1489-20/04.webp?v=1",
+      "assets/foto/sneakers-1489-20/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-1489-20/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-1489-20/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-1489-20/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-1489-20/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-1489-20/11.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-1489-20/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-1489-20/16.webp?v=1",
+      "platform": "assets/foto/sneakers-1489-20/17.webp?v=1",
+      "instep": "assets/foto/sneakers-1489-20/14.webp?v=1"
+    }
+  },
+  "running-aza-trail-1": {
+    "utama": "assets/foto/running-aza-trail-1/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-aza-trail-1/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-aza-trail-1/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-aza-trail-1/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole midfoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-aza-trail-1/01.webp?v=1",
+      "assets/foto/running-aza-trail-1/02.webp?v=1",
+      "assets/foto/running-aza-trail-1/03.webp?v=1",
+      "assets/foto/running-aza-trail-1/04.webp?v=1",
+      "assets/foto/running-aza-trail-1/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-aza-trail-1/06.webp?v=1",
+      "stackHeel": "assets/foto/running-aza-trail-1/12.webp?v=1",
+      "stackToe": "assets/foto/running-aza-trail-1/13.webp?v=1",
+      "duroHeel": "assets/foto/running-aza-trail-1/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-aza-trail-1/11.webp?v=1",
+      "lebarBall": "assets/foto/running-aza-trail-1/15.webp?v=1",
+      "lebarToe": "assets/foto/running-aza-trail-1/16.webp?v=1",
+      "platform": "assets/foto/running-aza-trail-1/17.webp?v=1",
+      "instep": "assets/foto/running-aza-trail-1/14.webp?v=1",
+      "platformHeel": "assets/foto/running-aza-trail-1/18.webp?v=1"
+    }
+  },
+  "running-aza-run-1-plus": {
+    "utama": "assets/foto/running-aza-run-1-plus/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-aza-run-1-plus/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Eyelet setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-aza-run-1-plus/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-aza-run-1-plus/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-aza-run-1-plus/01.webp?v=1",
+      "assets/foto/running-aza-run-1-plus/02.webp?v=1",
+      "assets/foto/running-aza-run-1-plus/03.webp?v=1",
+      "assets/foto/running-aza-run-1-plus/04.webp?v=1",
+      "assets/foto/running-aza-run-1-plus/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-aza-run-1-plus/06.webp?v=1",
+      "stackHeel": "assets/foto/running-aza-run-1-plus/12.webp?v=1",
+      "stackToe": "assets/foto/running-aza-run-1-plus/13.webp?v=1",
+      "duroHeel": "assets/foto/running-aza-run-1-plus/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-aza-run-1-plus/11.webp?v=1",
+      "lebarBall": "assets/foto/running-aza-run-1-plus/15.webp?v=1",
+      "lebarToe": "assets/foto/running-aza-run-1-plus/16.webp?v=1",
+      "platform": "assets/foto/running-aza-run-1-plus/17.webp?v=1",
+      "instep": "assets/foto/running-aza-run-1-plus/14.webp?v=1",
+      "platformHeel": "assets/foto/running-aza-run-1-plus/18.webp?v=1"
+    }
   }
 }

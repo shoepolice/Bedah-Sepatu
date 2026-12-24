@@ -1779,46 +1779,40 @@
   },
   {
    "id": "running-akross-traxion-moa-33",
-   "tab": "Akross Traxion Moa",
-   "kategori": "Running",
+   "tab": "AKROSS_MOA TRAXION",
+   "kategori": "Sneakers",
    "brand": "Akross",
    "model": "TRAXION Moa",
-   "subtipe": "",
+   "subtipe": "Hybrid running-style",
    "size": "45",
-   "harga": "",
+   "harga": "Rp849.000",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 7.2,
+   "skor": 7.4,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.4,
-     "bobot": "15%"
+     "skor": 7.7,
+     "bobot": "20%"
     },
     {
      "nama": "Konstruksi",
      "kelas": "Good",
      "skor": 7.8,
-     "bobot": "15%"
+     "bobot": "20%"
     },
     {
-     "nama": "Fit & stabilitas",
-     "kelas": "Good",
-     "skor": 7.7,
+     "nama": "Fungsi",
+     "kelas": "Very Good",
+     "skor": 8.5,
      "bobot": "20%"
     },
     {
      "nama": "Jalan",
      "kelas": "Fair",
-     "skor": 6.8,
-     "bobot": "10%"
-    },
-    {
-     "nama": "Lari",
-     "kelas": "Fair",
-     "skor": 6.7,
+     "skor": 6.5,
      "bobot": "40%"
     }
    ],
@@ -1836,16 +1830,23 @@
     "drop": 9.2,
     "upperSkor": 6.6,
     "outsoleSkor": 7.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "Low",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 290.0,
+    "instep": 63.7,
+    "kelasInstep": "Regular",
+    "lebarBall": 102.6,
+    "lebarToe": 77.3,
+    "platform": 102.8,
+    "platformVsUpper": "Align"
    },
-   "klaim": "",
+   "klaim": "TRAXION sole untuk medan tak terduga & multi-active movement",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=rRNFPvmmkWo",
-   "_urut": 25,
+   "_urut": 79,
    "lengkap": true
   },
   {
@@ -2414,13 +2415,13 @@
   },
   {
    "id": "sneakers-ardiles-atf-jasper-5",
-   "tab": "Ardiles Atf Jasper",
+   "tab": "ARDILES_ ATF JASPER",
    "kategori": "Sneakers",
    "brand": "Ardiles",
    "model": "Atf Jasper",
    "subtipe": "Lifestyle",
    "size": "43",
-   "harga": "",
+   "harga": "Rp549.800",
    "tanggal": "",
    "tester": "",
    "skor": 7.8,
@@ -2481,7 +2482,7 @@
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=BZZTU_X6BLA",
-   "_urut": 34,
+   "_urut": 81,
    "lengkap": true
   },
   {
@@ -2551,16 +2552,16 @@
   },
   {
    "id": "sneakers-aerostreet-toleranshoes-7",
-   "tab": "Aerostreet Toleranshoes",
+   "tab": "AEROSTREET_TOLERANSHOES",
    "kategori": "Sneakers",
    "brand": "Aerostreet",
    "model": "Toleranshoes",
    "subtipe": "Lifestyle",
    "size": "42",
-   "harga": "",
+   "harga": "Rp81.900",
    "tanggal": "",
    "tester": "Karyo",
-   "skor": 7.7,
+   "skor": 7.6,
    "verdict": "Good",
    "layer": [
     {
@@ -2583,8 +2584,8 @@
     },
     {
      "nama": "Jalan",
-     "kelas": "Good",
-     "skor": 7.1,
+     "kelas": "Fair",
+     "skor": 6.9,
      "bobot": "30%"
     }
    ],
@@ -2596,7 +2597,7 @@
     "reboundToe": 25.0,
     "midsoleHeel": 22.5,
     "midsoleForefoot": 25.5,
-    "materialMidsole": "EVA",
+    "materialMidsole": "IMEVA / Phylon (injection EVA)",
     "stackHeel": 32.2,
     "stackToe": 22.1,
     "drop": 10.1,
@@ -2605,7 +2606,7 @@
     "outsoleMaterial": "EVA / foam tanpa lapisan karet",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": "",
+    "sizing": "True to size",
     "insole": 272.2,
     "instep": 81.4,
     "kelasInstep": "High",
@@ -2614,11 +2615,11 @@
     "platform": 109.8,
     "platformVsUpper": "Wider"
    },
-   "klaim": "",
+   "klaim": "\"One Step of Peace\": edisi terbatas 1.945 pasang, hasil penjualan untuk donasi",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=U7OM2Kv_K64",
-   "_urut": 36,
+   "_urut": 78,
    "lengkap": true
   },
   {
@@ -3264,13 +3265,13 @@
   },
   {
    "id": "sneakers-1489-20",
-   "tab": "1489",
+   "tab": "1489_VOLTURE ALL TERRA",
    "kategori": "Sneakers",
    "brand": "1489",
    "model": "Volture All Terra",
    "subtipe": "Lifestyle",
    "size": "43",
-   "harga": "",
+   "harga": "Rp395.000",
    "tanggal": "",
    "tester": "Om Bim",
    "skor": 7.2,
@@ -3297,7 +3298,7 @@
     {
      "nama": "Jalan",
      "kelas": "Fair",
-     "skor": 6.4,
+     "skor": 6.5,
      "bobot": "30%"
     }
    ],
@@ -3318,7 +3319,7 @@
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": "",
+    "sizing": "True to size",
     "insole": 263.3,
     "instep": 40.8,
     "kelasInstep": "Low",
@@ -3327,11 +3328,11 @@
     "platform": 111.2,
     "platformVsUpper": "Wider"
    },
-   "klaim": "",
+   "klaim": "All Terra outdoor/tactical sportstyle: upper ripstop + TPU no-sew, insole Fush Foam",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=iFKhJhpjNi8",
-   "_urut": 46,
+   "_urut": 77,
    "lengkap": true
   },
   {
@@ -3682,13 +3683,13 @@
   },
   {
    "id": "sneakers-ardiles-coventry-quantum-era-26",
-   "tab": "Ardiles Coventry Quantum Era",
+   "tab": "ARDILES_COVENTRY QUANTUM ERA",
    "kategori": "Sneakers",
    "brand": "Ardiles",
    "model": "Coventry Quantum Era",
    "subtipe": "Lifestyle",
    "size": "45",
-   "harga": "",
+   "harga": "Rp529.800",
    "tanggal": "",
    "tester": "Oky",
    "skor": 8.0,
@@ -3727,16 +3728,16 @@
     "reboundToe": 39.0,
     "midsoleHeel": 9.0,
     "midsoleForefoot": 12.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Movefit Foam",
     "stackHeel": 29.2,
     "stackToe": 12.6,
     "drop": 16.6,
     "upperSkor": 7.5,
     "outsoleSkor": 7.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "Low",
-    "sizing": "",
+    "sizing": "True to size",
     "insole": 296.0,
     "instep": 70.0,
     "kelasInstep": "Regular",
@@ -3745,11 +3746,11 @@
     "platform": 118.1,
     "platformVsUpper": "Wider"
    },
-   "klaim": "",
+   "klaim": "Movefit Foam ringan & responsif, premium synthetic upper, outsole anti-slip",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=ylR6sEdoCDQ",
-   "_urut": 52,
+   "_urut": 80,
    "lengkap": true
   },
   {
@@ -5414,6 +5415,246 @@
    "video": "",
    "_urut": 76,
    "lengkap": true
+  },
+  {
+   "id": "sneakers-patrobas-tribe",
+   "tab": "PATROBAS_TRIBE",
+   "kategori": "Sneakers",
+   "brand": "Patrobas",
+   "model": "Tribe",
+   "subtipe": "Lifestyle",
+   "size": "43",
+   "harga": "Rp399.900",
+   "tanggal": "",
+   "tester": "Oky",
+   "skor": 7.6,
+   "verdict": "Good",
+   "layer": [
+    {
+     "nama": "Material",
+     "kelas": "Fair",
+     "skor": 6.4,
+     "bobot": "25%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Very Good",
+     "skor": 8.3,
+     "bobot": "25%"
+    },
+    {
+     "nama": "Fungsi",
+     "kelas": "Very Good",
+     "skor": 8.6,
+     "bobot": "20%"
+    },
+    {
+     "nama": "Jalan",
+     "kelas": "Good",
+     "skor": 7.4,
+     "bobot": "30%"
+    }
+   ],
+   "foto": "",
+   "tag": [],
+   "angka": {
+    "berat": 300.7,
+    "reboundHeel": 34.2,
+    "reboundToe": 31.8,
+    "midsoleHeel": 20.5,
+    "midsoleForefoot": 21.0,
+    "materialMidsole": "IMEVA / Phylon (injection EVA)",
+    "stackHeel": 31.8,
+    "stackToe": 24.4,
+    "drop": 7.4,
+    "upperSkor": 6.0,
+    "outsoleSkor": 4.0,
+    "outsoleMaterial": "TPR (thermoplastic rubber)",
+    "gripKering": "High",
+    "gripBasah": "Medium",
+    "sizing": "Kebesaran 1/2 size",
+    "insole": 282.7,
+    "instep": 60.3,
+    "kelasInstep": "Regular",
+    "lebarBall": 101.4,
+    "lebarToe": 83.7,
+    "platform": 115.2,
+    "platformVsUpper": "Wider"
+   },
+   "klaim": "",
+   "klaimHasil": "",
+   "masalah": "",
+   "video": "",
+   "_urut": 84,
+   "lengkap": true
+  },
+  {
+   "id": "running-aza-trail-1",
+   "tab": "AZA_TRAIL 1",
+   "kategori": "Running",
+   "brand": "Aza",
+   "model": "Trail 1",
+   "subtipe": "Trail",
+   "size": "43",
+   "harga": "",
+   "tanggal": "",
+   "tester": "Galih Budiawan",
+   "skor": 7.5,
+   "verdict": "Good",
+   "layer": [
+    {
+     "nama": "Material",
+     "kelas": "Below Average",
+     "skor": 5.8,
+     "bobot": "20%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Very Good",
+     "skor": 8.1,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Fit & stabilitas",
+     "kelas": "Very Good",
+     "skor": 8.1,
+     "bobot": "25%"
+    },
+    {
+     "nama": "Jalan",
+     "kelas": "Very Good",
+     "skor": 8.4,
+     "bobot": "5%"
+    },
+    {
+     "nama": "Lari",
+     "kelas": "Good",
+     "skor": 7.6,
+     "bobot": "35%"
+    }
+   ],
+   "foto": "",
+   "tag": [],
+   "angka": {
+    "berat": 300.0,
+    "reboundHeel": 42.0,
+    "reboundToe": 40.6,
+    "midsoleHeel": 18.0,
+    "midsoleForefoot": 27.5,
+    "materialMidsole": "IMEVA / Phylon (injection EVA)",
+    "stackHeel": 36.4,
+    "stackToe": 20.0,
+    "drop": 16.4,
+    "upperSkor": 3.7,
+    "outsoleSkor": 6.0,
+    "outsoleMaterial": "Karet solid (solid rubber)",
+    "gripKering": "High",
+    "gripBasah": "Medium",
+    "sizing": "True to size",
+    "insole": 274.3,
+    "instep": 64.3,
+    "kelasInstep": "Regular",
+    "lebarBall": 99.2,
+    "lebarToe": 78.7,
+    "platform": 114.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 71.8,
+    "platformHeel": 99.7,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
+   },
+   "klaim": "Trail running shoe pertama AZA: upper nylon mesh transparan + lapisan TPU pelindung, midsole Phylon (EVA) lebar & stabil, insole A-TPU, outsole rubber lug 3,5–4 mm, detail reflektif",
+   "klaimHasil": "",
+   "masalah": "tongue sedikit turun dan geser ke samping",
+   "video": "",
+   "_urut": 83,
+   "lengkap": true,
+   "tampilan": "lengkap"
+  },
+  {
+   "id": "running-aza-run-1-plus",
+   "tab": "AZA_RUN 1+ PYGMALION",
+   "kategori": "Running",
+   "brand": "Aza",
+   "model": "Run 1+ Pygmalion",
+   "subtipe": "Race (plate)",
+   "size": "43",
+   "harga": "Rp788.000",
+   "tanggal": "",
+   "tester": "Dhea Shugi",
+   "skor": 7.0,
+   "verdict": "Good",
+   "layer": [
+    {
+     "nama": "Material",
+     "kelas": "Good",
+     "skor": 7.4,
+     "bobot": "10%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Good",
+     "skor": 7.8,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Fit & stabilitas",
+     "kelas": "Good",
+     "skor": 7.3,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Jalan",
+     "kelas": "Good",
+     "skor": 8.0,
+     "bobot": "5%"
+    },
+    {
+     "nama": "Lari",
+     "kelas": "Fair",
+     "skor": 6.6,
+     "bobot": "55%"
+    }
+   ],
+   "foto": "",
+   "tag": [],
+   "angka": {
+    "berat": 196.5,
+    "reboundHeel": 51.8,
+    "reboundToe": 53.6,
+    "midsoleHeel": 26.5,
+    "midsoleForefoot": 28.0,
+    "materialMidsole": "TPU / eTPU (Boost-type)",
+    "stackHeel": 34.6,
+    "stackToe": 23.1,
+    "drop": 11.5,
+    "upperSkor": 5.7,
+    "outsoleSkor": 6.0,
+    "outsoleMaterial": "Karet solid (solid rubber)",
+    "gripKering": "High",
+    "gripBasah": "Medium",
+    "sizing": "True to size",
+    "insole": 275.7,
+    "instep": 71.5,
+    "kelasInstep": "High",
+    "lebarBall": 96.6,
+    "lebarToe": 78.7,
+    "platform": 112.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 66.3,
+    "platformHeel": 84.3,
+    "kelasDrop": "High",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
+   },
+   "klaim": "Upper matrix mesh transparan, midsole E-TPU + TPU plate (stabilizer & energy return), 2 insole (A-TPU supercritical & PU Celfit), ±208 g",
+   "klaimHasil": "Sebagian terbukti",
+   "masalah": "Insole nya kurang bouncy jadi waktu dipake pace 5 kurang membantu",
+   "video": "",
+   "_urut": 82,
+   "lengkap": true,
+   "tampilan": "lengkap"
   }
  ]
 }
