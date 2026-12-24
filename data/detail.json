@@ -9906,7 +9906,39 @@
 ],
 "sumber": [
 "Form baru: JIM JOKER_GAEL 1CA"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 6.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Ya"
+}
 },
 "sneakers-ardiles-evolve-2-0-4": {
 "dropHeel": {
@@ -10221,7 +10253,41 @@
 },
 "sumber": [
 "Form baru: ARDILES_EVOLVE 2.0"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 4.8,
+"tebalToe": 5.4,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-ardiles-atf-jasper-5": {
 "dropHeel": {
@@ -10521,6 +10587,27 @@
 "sumber": [
 "Form baru: Ardiles Atf Jasper",
 "Form lama: Ardiles Atf Jasper"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+}
 ]
 },
 "sneakers-gahalu-wakatobi-6": {
@@ -10934,7 +11021,41 @@
 "sumber": [
 "Form baru: Aerostreet Toleranshoes",
 "Form lama: Aerostreet Toleranshoes"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 6.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "AeroFomz",
+"lepas": "Ya",
+"tebalHeel": 6.4,
+"tebalToe": 6.4,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-footstep-arthur-8": {
 "dropHeel": {
@@ -11111,7 +11232,41 @@
 "sumber": [
 "Form baru: Footstep Arthur",
 "Form lama: Footstep Arthur"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "Pyhlon / Ergolite Foam",
+"lepas": "Ya",
+"tebalHeel": 4.7,
+"tebalToe": 4.7,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-unerd-x-makna-motion-0-1-11": {
 "dropHeel": {
@@ -11418,7 +11573,39 @@
 "sumber": [
 "Form baru: UNERD Motion 0.1",
 "Form lama: UNERD Motion 0.1"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Carbon fiber shank"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-unerd-insurgent-unerd-x-stella-x-evil-13": {
 "dropHeel": {
@@ -11726,7 +11913,41 @@
 "sumber": [
 "Form baru: Unerd Insurgent",
 "Form lama: Unerd Insurgent"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 6.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "PU foam",
+"lepas": "Ya",
+"tebalHeel": 5.6,
+"tebalToe": 3.2,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-koku-kratos-14": {
 "dropHeel": {
@@ -12322,6 +12543,22 @@
 "sumber": [
 "Form baru: Unerd Sienna",
 "Form lama: Unerd Sienna"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+}
 ]
 },
 "sneakers-patrobas-scholars-16": {
@@ -12613,7 +12850,39 @@
 "sumber": [
 "Form baru: Patrobas Scholars",
 "Form lama: Patrobas Scholars"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Tidak",
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-weidenmann-hinterhalt-01-17": {
 "dropHeel": {
@@ -12913,7 +13182,39 @@
 "sumber": [
 "Form baru: WEIDENMANN HINTERHALT 01",
 "Form lama: WEIDENMANN HINTERHALT 01"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-weidenmann-hinterhalt-02-18": {
 "dropHeel": {
@@ -13199,7 +13500,39 @@
 "sumber": [
 "Form baru: WEIDENMANN HINTERHALT 02",
 "Form lama: WEIDENMANN HINTERHALT 02"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-weidenmann-hinterhalt-03-19": {
 "dropHeel": {
@@ -13495,7 +13828,39 @@
 "sumber": [
 "Form baru: WEIDENMANN HINTERHALT 03",
 "Form lama: WEIDENMANN HINTERHALT 03"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-1489-20": {
 "dropHeel": {
@@ -13796,7 +14161,41 @@
 "sumber": [
 "Form baru: 1489",
 "Form lama: 1489"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 6.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "Fush Foam",
+"lepas": "Ya",
+"tebalHeel": 5.9,
+"tebalToe": 5.2,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-910-mars-jezero-21": {
 "dropHeel": {
@@ -14363,7 +14762,39 @@
 "sumber": [
 "Form baru: Starstruk aldy taher",
 "Form lama: Starstruk aldy taher"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-andre-antony-x-dotkoma-23": {
 "dropHeel": {
@@ -14963,7 +15394,39 @@
 "sumber": [
 "Form baru: Unerd Dochi",
 "Form lama: Unerd Dochi"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-unerd-pippa-25": {
 "dropHeel": {
@@ -15266,6 +15729,27 @@
 "sumber": [
 "Form baru: Unerd Pippa Mary Jane",
 "Form lama: Unerd Pippa Mary Jane"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+}
 ]
 },
 "sneakers-ardiles-coventry-quantum-era-26": {
@@ -15481,7 +15965,41 @@
 "sumber": [
 "Form baru: Ardiles Coventry Quantum Era",
 "Form lama: Ardiles Coventry Quantum Era"
-]
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+}
+],
+"insole": {
+"material": "Movefit Foam",
+"lepas": "Ya",
+"tebalHeel": 7.3,
+"tebalToe": 4.4,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+}
 },
 "sneakers-brodo-loafers-hybrid-27": {
 "dropHeel": {
@@ -15771,6 +16289,27 @@
 "sumber": [
 "Form baru: Brodo Loafers Hybrid",
 "Form lama: Brodo Loafers Hybrid"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Ada (jenis belum dicatat)"
+}
 ]
 },
 "sneakers-brodo-ace-neptune-loafers-28": {
@@ -16078,6 +16617,27 @@
 "sumber": [
 "Form baru: Brodo Ace Neptune Hybrid Loafer",
 "Form lama: Brodo Ace Neptune Hybrid Loafers"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Steel shank (baja)"
+}
 ]
 },
 "sneakers-patrobas-nomad-29": {
@@ -16363,6 +16923,27 @@
 "sumber": [
 "Form baru: Patrobas Nomad",
 "Form lama: Patrobas Nomad"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+}
 ]
 },
 "sneakers-fortuna-shoes-loafers-hybrid-30": {
