@@ -1,5 +1,5 @@
 {
-  "_catatan": "Foto sepatu per id. utama = foto kartu; latar = warna latar foto (diisi kalau foto jangan dicrop, mis. #000); slide = foto-foto slideshow di halaman detail; lab = foto per tes (berat, stackHeel, stackToe, duroHeel, duroForefoot); galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau foto dremel: upper-setelah, outsole-setelah. sizing = foto ukur lebar [{src,label,nilai mm}]; lining-setelah = foto dremel lining.",
+  "_catatan": "Foto sepatu per id. utama = foto kartu; latar = warna latar foto (diisi kalau foto jangan dicrop, mis. #000); slide = foto-foto slideshow di halaman detail; lab = foto per data (berat, reboundHeel, reboundToe, midsoleHeel, midsoleForefoot, stackHeel, stackToe, drop, insole, instep, lebarBall, lebarToe, platform, duroHeel, duroForefoot); galeri.bagian = upper / midsole / outsole / traksi / pemakaian / bedah, atau foto dremel: upper-setelah, outsole-setelah. lining-setelah = foto dremel lining.",
   "running-asics-novablast-5-12": {
     "utama": "assets/foto/running-asics-novablast-5-12/utama.webp",
     "galeri": [
@@ -47,24 +47,10 @@
       "stackHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/12.webp",
       "stackToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/13.webp",
       "duroHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/10.webp",
-      "duroForefoot": "assets/foto/sneakers-ardiles-evolve-2-0-4/11.webp"
-    },
-    "sizing": [
-      {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/15.webp",
-        "label": "Width at ball",
-        "nilai": 97.7
-      },
-      {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/16.webp",
-        "label": "Width at toe box",
-        "nilai": 87.9
-      },
-      {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp",
-        "label": "Platform width",
-        "nilai": 118.4
-      }
-    ]
+      "duroForefoot": "assets/foto/sneakers-ardiles-evolve-2-0-4/11.webp",
+      "lebarBall": "assets/foto/sneakers-ardiles-evolve-2-0-4/15.webp",
+      "lebarToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/16.webp",
+      "platform": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp"
+    }
   }
 }

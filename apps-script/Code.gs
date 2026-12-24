@@ -138,7 +138,14 @@ function parseTab_(sh, kategori) {
       outsoleMaterial: B('Material outsole'),
       gripKering: B('→ Level grip kering'),
       gripBasah: B('→ Level grip basah'),
-      sizing: B('Sizing')
+      sizing: B('Sizing'),
+      insole: num_(B('Insole length')),
+      instep: num_(Gc('Instep')) || num_(B('Instep (ukur 3x)')),
+      kelasInstep: Gc('→ Kelas instep'),
+      lebarBall: num_(B('Width at ball')),
+      lebarToe: num_(B('Width at toe box')),
+      platform: num_(B('Platform width')),
+      platformVsUpper: Gc('→ Platform width vs upper')
     },
     klaim: B('Klaim brand yang diuji'),
     klaimHasil: klaimLengkap,

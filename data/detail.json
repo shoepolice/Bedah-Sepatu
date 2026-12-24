@@ -9809,7 +9809,14 @@
 }
 ],
 "lining": {
-"material": "Mesh"
+"material": "Mesh",
+"kualitas": "Good"
+},
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak",
+"tesAir": "Tembus / basah"
 }
 },
 "outsole": {
@@ -10017,12 +10024,20 @@
 "terkikis": 1.7,
 "hasil": "Rusak tapi tidak bolong/sobek",
 "skor": 7.0,
-"kualitas": "Good"
+"kualitas": "Good",
+"materialNama": "Synthetic TPU Leather"
 }
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-8"
+"hasil": "Bolong/sobek detik ke-8",
+"kualitas": "Fair"
+},
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak",
+"tesAir": "Tembus / basah"
 }
 },
 "outsole": {
@@ -10274,7 +10289,8 @@
 ],
 "lining": {
 "material": "Tricot",
-"hasil": "Bolong/sobek detik ke-7"
+"hasil": "Bolong/sobek detik ke-7",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -10676,12 +10692,14 @@
 "sebelum": 2.0,
 "hasil": "Rusak tapi tidak bolong/sobek",
 "skor": 7.0,
-"kualitas": "Good"
+"kualitas": "Good",
+"materialNama": "Synthetic Leather"
 }
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -10709,7 +10727,12 @@
 "material": "Kulit sintetis"
 }
 ],
-"burn": "synthetic"
+"burn": "synthetic",
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -10971,7 +10994,8 @@
 }
 ],
 "lining": {
-"material": "Mesh"
+"material": "Mesh",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -10998,7 +11022,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "TPU Film"
 }
-]
+],
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -11150,7 +11179,8 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-2"
+"hasil": "Bolong/sobek detik ke-2",
+"kualitas": "Very Poor"
 },
 "bagian": [
 {
@@ -11177,7 +11207,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "Tpu film"
 }
-]
+],
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -11446,12 +11481,14 @@
 "material": "Synthetic Suede",
 "hasil": "Bolong/sobek detik ke-6",
 "skor": 4.0,
-"kualitas": "Poor"
+"kualitas": "Poor",
+"materialNama": "Synthetic Suede Leather"
 }
 ],
 "lining": {
 "material": "Tricot",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -11478,7 +11515,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "Suede"
 }
-]
+],
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -12045,19 +12087,22 @@
 "terkikis": 0.8,
 "hasil": "Sedikit rusak",
 "skor": 8.0,
-"kualitas": "Very Good"
+"kualitas": "Very Good",
+"materialNama": "Synthetic Leather"
 },
 {
 "bagian": "Vamp",
 "material": "Synthetic Suede",
 "hasil": "Sedikit rusak",
 "skor": 8.0,
-"kualitas": "Very Good"
+"kualitas": "Very Good",
+"materialNama": "Synthetic Suede"
 }
 ],
 "lining": {
 "material": "Tricot",
-"hasil": "Bolong/sobek detik ke-4"
+"hasil": "Bolong/sobek detik ke-4",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -12338,7 +12383,8 @@
 ],
 "lining": {
 "material": "Canvas",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
 "bagian": [
 {
@@ -12365,7 +12411,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "Canvas"
 }
-]
+],
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -12623,7 +12674,8 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-5"
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -12650,7 +12702,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "synthethic leather"
 }
-]
+],
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -12917,7 +12974,8 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-5"
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -12944,7 +13002,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "Rubber, synthethic leather and suede"
 }
-]
+],
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -13197,7 +13260,8 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-5"
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -13224,7 +13288,12 @@
 "bagian": "Penguat (reinforcement)",
 "material": "Rubber, synthethic leather and suede"
 }
-]
+],
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -13487,7 +13556,8 @@
 ],
 "lining": {
 "material": "Mesh",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -13515,7 +13585,12 @@
 "material": "PU Leather"
 }
 ],
-"burn": "synthetic"
+"burn": "synthetic",
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -14062,7 +14137,8 @@
 ],
 "lining": {
 "material": "leather and suede",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -14086,7 +14162,12 @@
 "material": "leather and suede"
 }
 ],
-"burn": "natural leather"
+"burn": "natural leather",
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -14631,12 +14712,14 @@
 "material": "Suede synthetic",
 "sebelum": 1.2,
 "setelah": 0.8,
-"terkikis": 0.4
+"terkikis": 0.4,
+"materialNama": "Synthetic leather / PU"
 }
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-10"
+"hasil": "Bolong/sobek detik ke-10",
+"kualitas": "Fair"
 },
 "bagian": [
 {
@@ -14664,7 +14747,12 @@
 "material": "Plastic"
 }
 ],
-"burn": "Mixed"
+"burn": "Mixed",
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
@@ -14929,19 +15017,22 @@
 "sebelum": 5.2,
 "hasil": "Sedikit rusak",
 "skor": 8.0,
-"kualitas": "Very Good"
+"kualitas": "Very Good",
+"materialNama": "Synthetic Leather"
 },
 {
 "bagian": "Vamp",
 "material": "Synthetic Suede",
 "hasil": "Sedikit rusak",
 "skor": 8.0,
-"kualitas": "Very Good"
+"kualitas": "Very Good",
+"materialNama": "Synthetic Suede"
 }
 ],
 "lining": {
 "material": "Tricot",
-"hasil": "Bolong/sobek detik ke-10"
+"hasil": "Bolong/sobek detik ke-10",
+"kualitas": "Fair"
 },
 "bagian": [
 {
@@ -15234,7 +15325,13 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
+},
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
 },
 "outsole": {
@@ -15443,7 +15540,8 @@
 ],
 "lining": {
 "material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-4"
+"hasil": "Bolong/sobek detik ke-4",
+"kualitas": "Poor"
 },
 "bagian": [
 {
@@ -15739,7 +15837,8 @@
 ],
 "lining": {
 "material": "Mix suede and fabric",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
 "bagian": [
 {
@@ -16040,7 +16139,8 @@
 "material": "Synthetic Leather",
 "hasil": "Sedikit rusak",
 "skor": 8.0,
-"kualitas": "Very Good"
+"kualitas": "Very Good",
+"materialNama": "Synthetic Leather"
 }
 ],
 "lining": {

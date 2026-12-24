@@ -126,7 +126,7 @@
   async function muat(k) {
     if (k === 'id') { kamus = null; pola = []; return; }
     if (!cache[k]) {
-      const r = await fetch(`assets/i18n/${k}.json?v=52`, { cache: 'no-cache' });
+      const r = await fetch(`assets/i18n/${k}.json?v=55`, { cache: 'no-cache' });
       cache[k] = await r.json();
     }
     kamus = cache[k].teks || {};
