@@ -8,13 +8,13 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=56">
+<link rel="stylesheet" href="assets/style.css?v=58">
 </head>
 <body data-hal="database">
 <main class="wrap" id="isi"><p class="kosong-info">Memuat…</p></main>
 
-<script src="assets/app.js?v=56"></script>
-<script src="assets/i18n.js?v=56"></script>
+<script src="assets/app.js?v=58"></script>
+<script src="assets/i18n.js?v=58"></script>
 <script>
 (async () => {
   const id = new URLSearchParams(location.search).get('id');
@@ -234,8 +234,47 @@
       return `<tr><td>${e(x.kondisi.replace(/\s*\(sebelum dremel\)/i, '').replace(/^\w/, c => c.toUpperCase()))}</td><td>${level(x.level || x.hasil)}<small class="hasil">${e(x.hasil && x.hasil !== x.level ? x.hasil : '')}</small></td><td>${sd ? level(sd.level || sd.hasil) : '–'}</td></tr>`; }).join('')}
     </tbody></table></div>${D.tractionRetensi ? `<p class="ket-h">Traction retention: <b>${e(D.tractionRetensi)}</b></p>` : ''}` : '';
 
+  // OUTSOLE versi Sneakers: info, dremel ringkas (bar horizontal + tabel → kartu di HP), traksi digabung
+  const htmlOutsoleSn = modeSneakers && (htmlOutsole || T.length) ? (() => {
+    const drO = (O.dremel || []).filter(x => x.material || x.area || x.hasil);
+    const info = kvR('Outsole', [['Material', e((drO.map(x => x.material).filter(Boolean).filter((v, i, ar) => ar.indexOf(v) === i).join(' + ')) || a.outsoleMaterial || '') || null], ['Standar penilaian', O.standar && e(O.standar)], ['Kategori', O.kategori && e(O.kategori)], ['Kekerasan rata-rata', ada(O.shoreAvg) && f(O.shoreAvg) + ' HA'], ...(O.info || []).map(x => [x.label, e(x.hasil)])]);
+    const fotoO = (s.galeri || []).find(g => g.bagian === 'outsole-setelah')?.src;
+    const maks = Math.max(...drO.map(x => x.sebelum || 0), 0.1);
+    const barTebal = x => ada(x.sebelum) ? `<div class="rt-tebal"><div class="rt-tb"><i class="s1" style="width:${x.sebelum / maks * 100}%"></i></div><div class="rt-tb"><i class="s2" style="width:${(x.setelah || 0) / maks * 100}%"></i></div></div><span class="rt-tb-txt">${f(x.sebelum)} → ${ada(x.setelah) ? f(x.setelah) : '–'} mm</span>` : '<span class="rt-sub">Tidak diukur</span>';
+    const baris = drO.map((x, i) => [`<div class="rt-nama">${thumb(i === 0 && fotoO, 'Outsole setelah dremel · ' + (x.area || ''))}<div><b>${e(x.area || 'Outsole')}</b><small>${e(x.material || '')}</small></div></div>`,
+      barTebal(x), ada(x.aus) ? `<b>${f(x.aus)} mm</b>${ada(x.sisa) ? `<small class="rt-sub">sisa ${f(x.sisa)}%</small>` : ''}` : '–',
+      e(x.hasil || '–'), x.kualitas ? kualitas(x.kualitas) + (ada(x.skor) ? ` <span class="rt-skor">${f(x.skor)}</span>` : '') : '–']);
+    const htmlDr = baris.length ? `<div class="up-blok"><h3 class="up-judul">Dremel outsole</h3><p class="up-ket">Grit 80 · 15.500 rpm · maks 20 detik, tekanan tetap. <span class="rt-leg"><i class="s1"></i>sebelum <i class="s2"></i>sesudah</span>${fotoO ? ' · ketuk foto untuk memperbesar' : ''}</p>
+      ${tblR(['Area', 'Tebal', 'Aus', 'Hasil dremel', 'Kualitas'], baris, 'rt-dremel')}</div>` : '';
+    const dur = O.shore?.length ? `<div class="up-blok"><h3 class="up-judul">Durometer outsole</h3>${grafikShore(O.shore.map((v, i) => [(O.dremel?.[i]?.material || 'Material ' + (i + 1)), v]), 100, false)}</div>` : '';
+    const nmK = k => k.replace(/\s*\((sebelum|setelah) dremel\)/i, '').replace(/setelah dremel/i, '').trim().replace(/^\w/, c => c.toUpperCase());
+    const barisT = baseT.map(x => { const sd = T.find(y => /setelah dremel/i.test(y.kondisi) && y.kondisi.toLowerCase().replace(/\(.*|setelah dremel/g, '').trim() === x.kondisi.toLowerCase().replace(/\(.*|sebelum dremel/g, '').trim());
+      return [`<b>${e(nmK(x.kondisi))}</b>`, `${level(x.level || x.hasil)}${x.hasil && x.hasil !== x.level ? `<small class="rt-sub">${e(x.hasil.replace(/^\w+\s*\((.*)\)$/, '$1'))}</small>` : ''}`, sd ? `${level(sd.level || sd.hasil)}${sd.hasil && sd.hasil !== sd.level ? `<small class="rt-sub">${e(sd.hasil.replace(/^\w+\s*\((.*)\)$/, '$1'))}</small>` : ''}` : '<span class="rt-sub">Belum dites</span>']; });
+    const htmlT = barisT.length ? `<div class="up-blok"><h3 class="up-judul">Tes traksi</h3><p class="up-ket">Diinjak & digeser di keramik yang sama, kering lalu basah, sebelum & setelah outsole di-dremel.</p>
+      ${tblR(['Permukaan', 'Sebelum dremel', 'Setelah dremel'], barisT, 'rt-traksi')}${D.tractionRetensi ? `<p class="up-ket rt-retensi">Traction retention: <b>${e(D.tractionRetensi)}</b></p>` : ''}</div>` : '';
+    return (info ? `<div class="up-blok">${info}</div>` : '') + htmlDr + dur + htmlT;
+  })() : '';
+
   // PEMAKAIAN & KONSTRUKSI
-  const htmlPakai = (D.wear?.length || D.tangan?.length || D.bonding?.length || D.hak?.length) ? `${D.catatan?.insight && !/^migrasi|^\[tipe/i.test(D.catatan.insight) ? `<blockquote class="insight">${e(D.catatan.insight.replace(/^(\s*\[[^\]]*\])+\s*/, ''))}</blockquote>` : ''}<div class="qa-grid">${daftarQA('Tes pemakaian', D.wear)}${daftarQA('Tes tangan & konstruksi', D.tangan)}${daftarQA('Hak & heel tip', D.hak)}${daftarQA('Tes bonding', D.bonding)}${daftarQA('Ukuran & geometri', D.ukur)}</div>` : '';
+  const htmlPakai = (D.wear?.length || D.tangan?.length || D.bonding?.length || D.hak?.length) ? `${D.catatan?.insight && !/^migrasi|^\[tipe/i.test(D.catatan.insight) ? `<blockquote class="insight">${e(D.catatan.insight.replace(/^(\s*\[[^\]]*\])+\s*/, ''))}</blockquote>` : ''}<div class="qa-grid">${daftarQA('Tes pemakaian', D.wear)}${modeSneakers ? '' : daftarQA('Tes tangan & konstruksi', D.tangan)}${daftarQA('Hak & heel tip', D.hak)}${daftarQA('Tes bonding', D.bonding)}${daftarQA('Ukuran & geometri', D.ukur)}</div>` : '';
+
+  // TES PEMAKAIAN versi Sneakers: ringkas, dikelompokkan
+  const htmlPakaiSn = modeSneakers && (D.wear?.length || D.bonding?.length) ? (() => {
+    const W = D.wear || [], pakai = new Set();
+    const ambil = re => W.filter(x => re.test(x.label) && !pakai.has(x) && pakai.add(x));
+    const durasi = ambil(/total durasi/i)[0];
+    const fungsi = ambil(/heel slip|stabilitas|torsional|transisi/i);
+    const fit = ambil(/fit toe box|instep|ruang jari|^sizing/i);
+    const jalan = ambil(/.*/);
+    const rapi = l => l.replace(/\s*\((jalan cepat|gait).*?\)/i, '').replace(/\s*\(.*?\)\s*/g, ' ').trim();
+    const nada = v => /tidak ada|stabil|natural|mulus|terkontrol|nyaman|tidak menekan|lega|bebas|true to size|tidak pegal/i.test(v) ? 'baik' : /pegal|sakit|lecet|slip|goyang|menekan|sempit|kaku/i.test(v) ? 'buruk' : '';
+    const grup = (judul, arr, cls = '') => kvR(judul, arr.map(x => [rapi(x.label), e(x.hasil), nada(x.hasil)]));
+    const chip = [durasi && ['Durasi pemakaian', durasi.hasil], ...(D.bonding || []).map(x => [x.label.replace(/\s*\(.*?\)/, ''), x.hasil])].filter(Boolean);
+    const insight = D.catatan?.insight && !/^migrasi|^\[tipe/i.test(D.catatan.insight) ? `<blockquote class="insight">${e(D.catatan.insight.replace(/^(\s*\[[^\]]*\])+\s*/, ''))}</blockquote>` : '';
+    return insight + (chip.length ? `<div class="up-chip-baris tp-chip">${chip.map(([k, v]) => `<span class="up-chip"><small>${e(k)}</small><b>${e(v)}</b></span>`).join('')}</div>` : '')
+      + `<div class="up-blok"><div class="rk-duo">${grup('Fungsi · jalan cepat, belok, berhenti', fungsi)}${grup('Fit & ukuran', fit)}</div></div>`
+      + (jalan.length ? `<div class="up-blok"><div class="rk-duo rk-satu">${grup('Jalan & kenyamanan · berdiri lama + jalan santai', jalan)}</div></div>` : '');
+  })() : '';
 
   // UKURAN & LEBAR (khusus Sneakers): berat, bantalan, tinggi sol, panjang & lebar — tiap data jadi kotak
   const fitWear = (D.wear || []).filter(w => /fit toe box|instep|ruang jari|^sizing/i.test(w.label));
@@ -298,8 +337,8 @@
     ['sizing', 'Ukuran & lebar', htmlSizing],
     ['upper', 'Upper', modeSneakers ? htmlUpperSn : htmlUpper],
     ['midsole', 'Midsole', htmlMidsole],
-    ['outsole', 'Outsole', htmlOutsole],
-    ['traksi', 'Tes traksi', htmlTraksi],
+    ['outsole', 'Outsole', modeSneakers ? htmlOutsoleSn : htmlOutsole],
+    ['traksi', 'Tes traksi', modeSneakers ? '' : htmlTraksi],
     ['pemakaian', 'Tes pemakaian', htmlPakai],
     ['klaim', 'Klaim brand', s.klaim || s.masalah],
     ['video', 'Video bedah', htmlVideo],
@@ -401,11 +440,11 @@
 
       ${htmlMidsole ? `<section class="panel" id="midsole"><h2>Midsole</h2><p class="ket-h">Bahan bantalan, pantulan energi, dan kekerasannya.</p>${gbrDi('midsole')}${modeSneakers ? htmlMidsoleSn : htmlMidsole}</section>` : ''}
 
-      ${htmlOutsole ? `<section class="panel" id="outsole"><h2>Outsole</h2><p class="ket-h">Bahan sol bawah dan seberapa cepat ia aus.</p>${gbrDi('outsole')}${htmlOutsole}</section>` : ''}
+      ${(modeSneakers ? htmlOutsoleSn : htmlOutsole) ? `<section class="panel" id="outsole"><h2>Outsole</h2><p class="ket-h">Bahan sol bawah, seberapa cepat ia aus, dan daya cengkeramnya.</p>${modeSneakers ? htmlOutsoleSn : gbrDi('outsole') + htmlOutsole}</section>` : ''}
 
-      ${htmlTraksi ? `<section class="panel" id="traksi"><h2>Tes traksi</h2><p class="ket-h">Sepatu diinjak dan digeser di keramik yang sama, kering lalu basah, sebelum dan setelah outsole di-dremel.</p>${gbrDi('traksi')}${htmlTraksi}</section>` : ''}
+      ${htmlTraksi && !modeSneakers ? `<section class="panel" id="traksi"><h2>Tes traksi</h2><p class="ket-h">Sepatu diinjak dan digeser di keramik yang sama, kering lalu basah, sebelum dan setelah outsole di-dremel.</p>${gbrDi('traksi')}${htmlTraksi}</section>` : ''}
 
-      ${htmlPakai ? `<section class="panel" id="pemakaian"><h2>Tes pemakaian</h2><p class="ket-h">Hasil wear test oleh tester, cek tangan, dan tarik bonding.</p>${gbrDi('pemakaian')}${htmlPakai}</section>` : ''}
+      ${htmlPakai ? `<section class="panel" id="pemakaian"><h2>Tes pemakaian</h2><p class="ket-h">${modeSneakers ? 'Hasil wear test oleh tester dan tarik bonding.' : 'Hasil wear test oleh tester, cek tangan, dan tarik bonding.'}</p>${gbrDi('pemakaian')}${modeSneakers && htmlPakaiSn ? htmlPakaiSn : htmlPakai}</section>` : ''}
 
       ${s.klaim || s.masalah ? `<section class="panel" id="klaim"><h2>Klaim brand vs hasil</h2><p class="ket-h">Apa kata brand, dan apa yang kami temukan.</p><div class="klaim">
         ${s.klaim ? `<p><b>Klaim brand:</b> ${e(s.klaim)}</p>` : ''}

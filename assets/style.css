@@ -1549,3 +1549,21 @@ html[data-tema=gelap] .rt-skor.hi{color:#7fdca0}html[data-tema=gelap] .rt-skor.m
   .tab-drop{display:flex}
   .tab-drop button{flex:1;justify-content:center}
 }
+/* traksi ringkas */
+.rt-traksi td:first-child{width:24%}
+.rt-traksi td{vertical-align:top}
+.rt-traksi .q{font-size:.7rem}
+.rt-traksi .rt-sub{margin-top:4px}
+.rt-retensi{margin:10px 0 0}
+@media(max-width:640px){
+  .rt-traksi th,.rt-traksi td{padding:8px 9px;font-size:.78rem}
+  .rt-traksi th{font-size:.6rem}
+  .rt-traksi td:first-child{width:22%}
+  .rt-traksi .q{font-size:.64rem;padding:2px 6px}
+  .rt-traksi .rt-sub{font-size:.66rem}
+}
+/* tes pemakaian ringkas */
+.tp-chip{margin:4px 0 0}
+#pemakaian .insight{margin-bottom:14px}
+#pemakaian .rk dl>div{grid-template-columns:minmax(120px,48%) 1fr}
+@media(max-width:640px){#pemakaian .rk dl>div{grid-template-columns:50% 1fr}.tp-chip .up-chip{flex:1 1 100%}}
