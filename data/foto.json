@@ -16,41 +16,42 @@
     ]
   },
   "sneakers-ardiles-evolve-2-0-4": {
-    "utama": "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp",
+    "utama": "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp?v=2",
     "galeri": [
       {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/07.webp",
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/07.webp?v=2",
         "bagian": "upper-setelah",
         "ket": "Mesh toe box setelah didremel"
       },
       {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/09.webp",
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/09.webp?v=2",
         "bagian": "lining-setelah",
         "ket": "Lining setelah didremel"
       },
       {
-        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/08.webp",
+        "src": "assets/foto/sneakers-ardiles-evolve-2-0-4/08.webp?v=2",
         "bagian": "outsole-setelah",
         "ket": "Outsole forefoot setelah didremel"
       }
     ],
     "latar": "#000",
     "slide": [
-      "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp",
-      "assets/foto/sneakers-ardiles-evolve-2-0-4/02.webp",
-      "assets/foto/sneakers-ardiles-evolve-2-0-4/03.webp",
-      "assets/foto/sneakers-ardiles-evolve-2-0-4/04.webp",
-      "assets/foto/sneakers-ardiles-evolve-2-0-4/05.webp"
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/01.webp?v=2",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/02.webp?v=2",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/03.webp?v=2",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/04.webp?v=2",
+      "assets/foto/sneakers-ardiles-evolve-2-0-4/05.webp?v=2"
     ],
     "lab": {
-      "berat": "assets/foto/sneakers-ardiles-evolve-2-0-4/06.webp",
-      "stackHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/12.webp",
-      "stackToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/13.webp",
-      "duroHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/10.webp",
-      "duroForefoot": "assets/foto/sneakers-ardiles-evolve-2-0-4/11.webp",
-      "lebarBall": "assets/foto/sneakers-ardiles-evolve-2-0-4/15.webp",
-      "lebarToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/16.webp",
-      "platform": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp"
+      "berat": "assets/foto/sneakers-ardiles-evolve-2-0-4/06.webp?v=2",
+      "stackHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/12.webp?v=2",
+      "stackToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/13.webp?v=2",
+      "duroHeel": "assets/foto/sneakers-ardiles-evolve-2-0-4/10.webp?v=2",
+      "duroForefoot": "assets/foto/sneakers-ardiles-evolve-2-0-4/11.webp?v=2",
+      "lebarBall": "assets/foto/sneakers-ardiles-evolve-2-0-4/15.webp?v=2",
+      "lebarToe": "assets/foto/sneakers-ardiles-evolve-2-0-4/16.webp?v=2",
+      "platform": "assets/foto/sneakers-ardiles-evolve-2-0-4/17.webp?v=2",
+      "instep": "assets/foto/sneakers-ardiles-evolve-2-0-4/14.webp?v=2"
     }
   }
 }
