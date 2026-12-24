@@ -1612,3 +1612,20 @@ html[data-tema=gelap] .rt-skor.hi{color:#7fdca0}html[data-tema=gelap] .rt-skor.m
   .dr-grp{grid-template-columns:1fr;gap:8px}
   .dr-foto{aspect-ratio:16/9;min-height:0}
 }
+
+/* ===== Galeri cover desktop (gaya grid toko resmi): cover + 2x2 foto, tanpa slide ===== */
+.d-galeri-desk{display:none!important}
+@media(min-width:861px){
+  .d-hero .d-slide{display:none!important}
+  .d-hero .d-galeri-desk{display:grid!important;grid-template-columns:1fr 1fr;gap:2px;padding:0!important;background:var(--latar,#000);align-self:stretch;align-content:start;overflow:hidden}
+  .d-galeri-desk button{position:relative;display:block;border:0;padding:0;margin:0;background:var(--latar,#000);cursor:zoom-in;overflow:hidden}
+  .d-galeri-desk .dg-cover{grid-column:1/-1;aspect-ratio:3/2}
+  .d-galeri-desk .dg-kecil{aspect-ratio:4/3}
+  .d-galeri-desk img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .4s}
+  .d-galeri-desk .dg-cover img{object-fit:contain}
+  .d-galeri-desk button:hover img{transform:scale(1.04)}
+  .d-galeri-desk .uk-lup{opacity:0;transition:opacity .2s}
+  .d-galeri-desk button:hover .uk-lup,.d-galeri-desk button:focus-visible .uk-lup{opacity:1}
+  .d-galeri-desk button:focus-visible{outline:3px solid var(--kuning);outline-offset:-3px}
+}
+@media(min-width:861px){.d-galeri-desk .dg-cover img{object-fit:cover}}
