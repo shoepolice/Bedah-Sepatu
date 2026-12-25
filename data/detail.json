@@ -9744,12 +9744,54 @@
 ]
 },
 "sneakers-jim-joker-gael-1ca-3": {
+"dropHeel": {
+"tinggi": 100.0,
+"p1": [
+45.0,
+46.0,
+48.0,
+44.0,
+45.0
+],
+"p2": [
+22.0,
+23.0,
+23.0,
+22.0,
+22.0
+],
+"p1Avg": 45.6,
+"p2Avg": 22.4,
+"rebound": 45.6,
+"retensi": 49.1
+},
+"dropToe": {
+"tinggi": 100.0,
+"p1": [
+32.0,
+40.0,
+37.0,
+38.0,
+38.0
+],
+"p2": [
+17.0,
+17.0,
+16.0,
+15.0,
+15.0
+],
+"p1Avg": 37.0,
+"p2Avg": 16.0,
+"rebound": 37.0,
+"retensi": 43.6
+},
 "dropToeLabel": "Toe",
 "upper": {
 "bagian": [
 {
 "bagian": "Toe box",
-"material": "Nubuck"
+"material": "Leather"
 },
 {
 "bagian": "Toe cap",
@@ -9757,11 +9799,11 @@
 },
 {
 "bagian": "Vamp",
-"material": "Nubuck"
+"material": "Leather"
 },
 {
 "bagian": "Quarter",
-"material": "Nubuck + Suede"
+"material": "Leather + Suede"
 },
 {
 "bagian": "Tongue",
@@ -9773,7 +9815,7 @@
 },
 {
 "bagian": "Heel counter",
-"material": "Nubuck"
+"material": "Leather"
 },
 {
 "bagian": "Heel tab",
@@ -9781,7 +9823,7 @@
 },
 {
 "bagian": "Eyelet",
-"material": "Nubuck"
+"material": "Leather"
 },
 {
 "bagian": "Shoe laces",
@@ -9796,15 +9838,28 @@
 "dremel": [
 {
 "bagian": "Toe box",
-"material": "Leather"
+"material": "Leather",
+"sebelum": 3.1,
+"setelah": 2.2,
+"terkikis": 0.9,
+"hasil": "Sedikit rusak",
+"skor": 8.0,
+"kualitas": "Very Good"
 },
 {
 "bagian": "Toe cap",
-"material": "Suede"
+"material": "Suede",
+"sebelum": 3.9,
+"setelah": 1.6,
+"terkikis": 2.3,
+"hasil": "Rusak tapi tidak bolong/sobek",
+"skor": 7.0,
+"kualitas": "Good"
 }
 ],
 "lining": {
 "material": "Mesh",
+"hasil": "Rusak tapi tidak bolong/sobek",
 "kualitas": "Good"
 },
 "air": {
@@ -9817,7 +9872,15 @@
 "outsole": {
 "dremel": [
 {
-"material": "Phylon / Phylite (exposed)"
+"area": "Forefoot",
+"material": "Phylon / Phylite (exposed)",
+"sebelum": 2.5,
+"setelah": 0.0,
+"aus": 2.5,
+"sisa": 0.0,
+"hasil": "Bolong/tembus detik ke-5",
+"skor": 2.3,
+"kualitas": "Very Poor"
 }
 ],
 "standar": "Foam exposed (tanpa karet)"
@@ -9825,7 +9888,11 @@
 "midsole": {
 "material": [
 "Phylite (EVA + karet)"
-]
+],
+"heel": 30.0,
+"forefoot": 28.0,
+"kelasHeel": "Firm",
+"kelasForefoot": "Firm"
 },
 "traction": [
 {
@@ -9861,12 +9928,20 @@
 "hasil": "Rapi & simetris"
 },
 {
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Tidak"
 },
 {
 "label": "Jenis tongue",
-"hasil": "Semi-gusseted tongue"
+"hasil": "Lainnya"
 },
 {
 "label": "Sistem lacing",
@@ -9893,12 +9968,86 @@
 "hasil": "Ya"
 }
 ],
+"wear": [
+{
+"label": "Total durasi pemakaian",
+"hasil": "> 120 menit"
+},
+{
+"label": "Heel slip",
+"hasil": "Tidak ada"
+},
+{
+"label": "Stabilitas lateral (jalan cepat + berhenti mendadak)",
+"hasil": "Stabil"
+},
+{
+"label": "Torsional saat jalan / belok",
+"hasil": "Sedikit kaku/longgar"
+},
+{
+"label": "Transisi heel ke toe",
+"hasil": "Berat/lambat"
+},
+{
+"label": "Karakter cushioning",
+"hasil": "Seimbang"
+},
+{
+"label": "Berdiri diam lama",
+"hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
+},
+{
+"label": "Rasa saat jalan (gait)",
+"hasil": "Stabil"
+},
+{
+"label": "Rocker / gulingan saat jalan",
+"hasil": "Pasif (netral)"
+},
+{
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
+"label": "Kondisi kaki setelah dipakai",
+"hasil": "Pegal ringan"
+},
+{
+"label": "Area yang pegal",
+"hasil": "Heel"
+},
+{
+"label": "Fit toe box",
+"hasil": "Pas"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Agak terbatas"
+},
+{
+"label": "Sizing",
+"hasil": "Selisih > 1/2 size"
+}
+],
 "bonding": [
 {
 "label": "Hasil tarik bonding (tangan)",
 "hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
+"catatan": {
+"penyebab": "Cengkraman pas, tetapi agak sedikit kaku, dan itu yang menyebabkan sedikit pegal",
+"insight": "Kelebihan: Insole cukup nyaman · Kekurangan: Panas, saat di pakai jalan untuk berjam jam · Cocok / tidak cocok: Cocok untuk daily dan pekerja kantoran · Kata tester: Panas"
+},
 "sumber": [
 "Form baru: JIM JOKER_GAEL 1CA"
 ],
@@ -9933,7 +10082,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Ya"
-}
+},
+"pembuka": "Gael 1CA adalah sneakers kulit dari Jim Joker dengan material upper yang kuat: kulit di toe box hanya sedikit rusak setelah 10 detik dremel, suede toe cap dan lining mesh-nya juga tidak bolong. Bobotnya 301,5 g, lebih ringan dari 69% sneakers kami, pantulan heel-nya lebih tinggi dari 88% sneakers lain, dan grip-nya tinggi di permukaan kering maupun basah. Titik lemahnya ada di sol: outsole Phylite tanpa lapisan karet tembus di detik ke-5 tes dremel. Midsole-nya keras, 30 HA di heel, torsional sangat kaku, transisi langkah terasa berat, dan drop 16,2 mm tergolong tinggi. Tester juga merasa sepatu ini panas dipakai berjam-jam dan tumit pegal ringan. Perhatikan ukurannya karena selisihnya lebih dari setengah size. Dengan harga Rp1.099.000, Gael cocok untuk harian dan kantor."
 },
 "sneakers-ardiles-evolve-2-0-4": {
 "dropHeel": {
@@ -11106,9 +11256,61 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
-"dremel": [
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Ripstop"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic leather / PU"
+},
 {
 "bagian": "Vamp",
+"material": "Ripstop"
+},
+{
+"bagian": "Quarter",
+"material": "Ripstop + Synthetic leather / PU"
+},
+{
+"bagian": "Tongue",
+"material": "Ripstop + Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic leather / PU"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic leather / PU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Kabel Tali"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Synthetic leather"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "TPU & Synthetic leather",
+"dremel": [
+{
+"bagian": "Toe box",
 "material": "Ripstop",
 "sebelum": 2.5,
 "setelah": 0.0,
@@ -11119,35 +11321,10 @@
 }
 ],
 "lining": {
-"material": "Mesh",
+"material": "Textile/kain",
+"hasil": "Bolong/sobek detik ke-7",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Ripstop"
-},
-{
-"bagian": "Vamp",
-"material": "Ripstop"
-},
-{
-"bagian": "Quarter",
-"material": "Ripstop"
-},
-{
-"bagian": "Lidah",
-"material": "Ripstop"
-},
-{
-"bagian": "Lining",
-"material": "Fabric Mesh"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU Film"
-}
-],
 "air": {
 "proteksi": "Water-repellent (coating DWR)",
 "membran": "Tidak ada",
@@ -11157,6 +11334,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "EVA / foam tanpa lapisan karet",
 "sebelum": 4.2,
 "setelah": 0.0,
 "aus": 4.2,
@@ -11166,7 +11345,7 @@
 "kualitas": "Very Poor"
 }
 ],
-"standar": "Karet standar"
+"standar": "Foam exposed (tanpa karet)"
 },
 "midsole": {
 "material": [
@@ -11175,10 +11354,49 @@
 "heel": 17.0,
 "forefoot": 24.0,
 "kelasHeel": "Soft",
-"kelasForefoot": "Firm",
-"selisih": 7.0
+"kelasForefoot": "Firm"
 },
+"traction": [
+{
+"kondisi": "kering",
+"hasil": "High (nge-grip)",
+"level": "High"
+},
+{
+"kondisi": "basah",
+"hasil": "Medium (daya grip berkurang)",
+"level": "Medium"
+}
+],
 "tangan": [
+{
+"label": "Heel counter (pencet dari belakang)",
+"hasil": "Kokoh & terkontrol"
+},
+{
+"label": "Torsional (puntir heel & forefoot)",
+"hasil": "Terkontrol"
+},
+{
+"label": "Titik tekuk (tekuk ujung ke atas)",
+"hasil": "Di area ball (natural)"
+},
+{
+"label": "Kualitas jahitan",
+"hasil": "Rapi"
+},
+{
+"label": "Kerapian panel & lem",
+"hasil": "Rapi & simetris"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
 {
 "label": "Padding di collar?",
 "hasil": "Ya"
@@ -11188,54 +11406,112 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
-"label": "Lebar platform vs upper",
-"hasil": "wider"
+"label": "Sistem lacing",
+"hasil": "BOA Fit System (dial)"
 },
 {
-"label": "Lebar platform",
-"hasil": "111.5 mm"
+"label": "Bentuk tali",
+"hasil": "Cord tipis (quick lace)"
 },
 {
-"label": "Lebar upper",
-"hasil": "99.3 mm"
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
 },
 {
-"label": "Lidah gusseted",
-"hasil": "non-gusseted"
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
 },
 {
-"label": "Padding",
-"hasil": "padding"
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
 },
 {
-"label": "Padding di kerah",
-"hasil": "padding"
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
+}
+],
+"wear": [
+{
+"label": "Total durasi pemakaian",
+"hasil": "> 120 menit"
+},
+{
+"label": "Heel slip",
+"hasil": "Tidak ada"
+},
+{
+"label": "Stabilitas lateral (jalan cepat + berhenti mendadak)",
+"hasil": "Stabil"
+},
+{
+"label": "Torsional saat jalan / belok",
+"hasil": "Natural"
+},
+{
+"label": "Transisi heel ke toe",
+"hasil": "Berat/lambat"
+},
+{
+"label": "Karakter cushioning",
+"hasil": "Seimbang"
+},
+{
+"label": "Berdiri diam lama",
+"hasil": "Mulai pegal"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
+},
+{
+"label": "Rasa saat jalan (gait)",
+"hasil": "Stabil"
+},
+{
+"label": "Rocker / gulingan saat jalan",
+"hasil": "Pasif (netral)"
+},
+{
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
+"label": "Kondisi kaki setelah dipakai",
+"hasil": "Pegal ringan"
+},
+{
+"label": "Area yang pegal",
+"hasil": "Heel"
+},
+{
+"label": "Fit toe box",
+"hasil": "Pas"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Agak terbatas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+}
+],
+"bonding": [
+{
+"label": "Hasil tarik bonding (tangan)",
+"hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
 "catatan": {
+"penyebab": "Material ripstop bukan kualitas terbaik, tumpukan material upper di area ball cukup tebal",
 "insight": "[Tipe asli: sneakers]"
 },
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "278.8 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "41.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "99.3 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "92.0 mm"
-}
-],
 "sumber": [
-"Form baru: Footstep Arthur",
-"Form lama: Footstep Arthur"
+"Form baru: FOOTSTEP_ARTHUR"
 ],
 "struktur": [
 {
@@ -11270,7 +11546,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Arthur adalah sneakers ripstop dari Footstep yang unggul di bobot dan konstruksi, tapi lemah di material. Bobotnya cuma 276,6 g, lebih ringan dari 88% sneakers yang pernah kami tes, dan pantulan midsole heel-nya lebih tinggi dari 84% sneakers lain. Heel counter kokoh, torsional terkontrol, dan sol tidak lepas walau ditarik kuat. Masalahnya, ripstop di toe box bolong di detik ke-5 tes dremel, lining sobek di detik ke-7, dan sol foam tanpa lapisan karetnya tembus di detik ke-4. Saat dipakai, area ball terasa kaku sehingga transisi langkah berat, ruang jari agak terbatas, dan setelah lebih dari dua jam tumit mulai pegal. Dengan harga Rp387.500, Arthur cocok buat gaya harian yang ringan, bukan buat kamu yang cari sneakers awet."
 },
 "sneakers-unerd-x-makna-motion-0-1-11": {
 "dropHeel": {
@@ -11317,6 +11594,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Quarter",
+"material": "Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Elastic round lace (quick lace)"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "Fuse Overlay",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -11341,32 +11670,6 @@
 "hasil": "Bolong/sobek detik ke-2",
 "kualitas": "Very Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Tpu film"
-}
-],
 "air": {
 "proteksi": "Tidak ada proteksi air",
 "membran": "Tidak ada",
@@ -11376,6 +11679,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Karet solid (solid rubber)",
 "sebelum": 5.6,
 "setelah": 3.0,
 "aus": 2.6,
@@ -11385,8 +11690,7 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
 "midsole": {
 "material": [
@@ -11395,8 +11699,7 @@
 "heel": 24.5,
 "forefoot": 26.5,
 "kelasHeel": "Firm",
-"kelasForefoot": "Firm",
-"selisih": 2.0
+"kelasForefoot": "Firm"
 },
 "traction": [
 {
@@ -11407,16 +11710,6 @@
 {
 "kondisi": "basah",
 "hasil": "Low (licin)",
-"level": "Low"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "low",
 "level": "Low"
 }
 ],
@@ -11443,6 +11736,10 @@
 },
 {
 "label": "Shank",
+"hasil": "Carbon fiber shank"
+},
+{
+"label": "Plate",
 "hasil": "Tidak ada"
 },
 {
@@ -11451,7 +11748,31 @@
 },
 {
 "label": "Jenis tongue",
-"hasil": "Non-gusseted tongue (lepas)"
+"hasil": "Gusseted tongue (full)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Quick lace / speed lace (cord + toggle)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Round (bulat)"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -11484,6 +11805,10 @@
 "hasil": "Nyaman"
 },
 {
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
+},
+{
 "label": "Rasa saat jalan (gait)",
 "hasil": "Stabil"
 },
@@ -11514,6 +11839,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -11525,58 +11854,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers]\n[Cocok untuk: Walking]\n[Support feel: Excellent · COP: Neutral · kompensasi: None · risiko: Low]\nSepatu ini seperti proses pendewasaan unerd, jika sebelumnya fokus pada empuk, sekarang unerd bisa memberikan sepatu nyaman tanpa empuk berlebihan, sekaligus juga supportive di medan yang unpredictable seperti light gravel dan tanah untuk berjalan. Terasa firm tapi bukan keras dalam hal negatif, justru firm supportive tapi tetap nyaman berkat insolenya. Secara grip di permukaan tidak kering bagus, namun di basah sangat licin. Bukan sepatu yg breathable tapi bukan juga yang panas, tali elastis sangat memudahkan tapi tidak bisa melebar banget karena tongue dibuat gusseted non elastis sehingga batas pelebarannya tidak besar. Siluetnya benar benar clean dan dewasa. Terasa stabil dipakai berjalan lama dan kaki tidak mudah lelah meski firm. Kombinasi insole empuk dengan midsole dan outsole firm"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "not clear"
-},
-{
-"label": "Transisi",
-"hasil": "not smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "293.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "42.6 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "106.1 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "93.0 mm"
-}
-],
 "sumber": [
-"Form baru: UNERD Motion 0.1",
-"Form lama: UNERD Motion 0.1"
+"Form baru: UNERD_MOTION 0.1 (x MAKNA)"
 ],
 "struktur": [
 {
@@ -11609,7 +11888,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Motion 0.1 adalah sneakers bergaya outdoor dari UNERD dan Makna yang terasa firm tapi supportive. Midsole EVA-nya 24,5 HA di heel dan 26,5 HA di forefoot, ditambah carbon fiber shank, dan tester menilainya nyaman serta stabil di kerikil ringan dan tanah tanpa keluhan di kaki. Outsole karetnya hanya aus 2,6 mm dari tebal 5,6 mm dan grip-nya tinggi di permukaan kering. Tali elastisnya juga memudahkan saat dipakai. Kekurangannya cukup jelas: bobot 448,6 g lebih berat dari 85% sneakers kami, drop 20,4 mm sangat tinggi, grip di lantai basah sangat licin, dan upper-nya rapuh: mesh bolong di detik ke-4 dan lining sobek di detik ke-2. Dengan harga Rp549.000, Motion cocok untuk jalan harian di medan kering. Catatan: wear test-nya masih di bawah 30 menit."
 },
 "sneakers-unerd-insurgent-unerd-x-stella-x-evil-13": {
 "dropHeel": {
@@ -11656,6 +11936,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic leather / PU + Synthetic Suede Leather"
+},
+{
+"bagian": "Vamp",
+"material": "Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Mesh"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic leather / PU + Synthetic/TPU + Synthetic Suede Leather"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic leather / PU + Synthetic Suede Leather"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "Synthetic leather & TPU & Synthetic Suede Leather"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "Synthetic leather & TPU & Synthetic Suede Leather",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -11669,44 +12001,17 @@
 },
 {
 "bagian": "Overlay/reinforcement",
-"material": "Synthetic Suede",
+"material": "Synthetic Suede Leather",
 "hasil": "Bolong/sobek detik ke-6",
 "skor": 4.0,
-"kualitas": "Poor",
-"materialNama": "Synthetic Suede Leather"
+"kualitas": "Poor"
 }
 ],
 "lining": {
-"material": "Tricot",
+"material": "Mesh",
 "hasil": "Bolong/sobek detik ke-6",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh and suede"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Suede"
-},
-{
-"bagian": "Lidah",
-"material": "Padded with mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric possibly tricot"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Suede"
-}
-],
 "air": {
 "proteksi": "Tidak ada proteksi air",
 "membran": "Tidak ada",
@@ -11716,6 +12021,7 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 4.6,
 "setelah": 0.0,
@@ -11730,13 +12036,12 @@
 },
 "midsole": {
 "material": [
-"EVA"
+"IMEVA / Phylon (injection EVA)"
 ],
 "heel": 11.0,
 "forefoot": 15.0,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Soft",
-"selisih": 4.0
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -11748,16 +12053,6 @@
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
 "level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "low",
-"level": "Low"
 }
 ],
 "tangan": [
@@ -11786,12 +12081,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -11836,6 +12159,10 @@
 "hasil": "Pasif (netral)"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
 "label": "Kondisi kaki setelah dipakai",
 "hasil": "Pegal ringan"
 },
@@ -11854,6 +12181,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Terjepit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -11865,58 +12196,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers]\n[Cocok untuk: Lifestyle]\n[Support feel: Good · COP: Neutral · kompensasi: Mild · risiko: Low]\nSepatu ini terasa keras di midsolenya, kaki yang menginjak terasa kaku dan kelelahan saat berjalan. Sedikit mengganggu di bagian bola karena panelnya cukup tebal, cepat kotor, insole tidak membantu keempukan, heel counter bagus dalam menjaga stabilitas, forefoot stabil, dipakai menginjak lumpur licin sekali. Tapi oke untuk permukaan kering lainnya. Berjalan lama membuat lelah, dan berdiri lama  juga melelahkan"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "291.3 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "57.5 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "107.5 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "91.7 mm"
-}
-],
 "sumber": [
-"Form baru: Unerd Insurgent",
-"Form lama: Unerd Insurgent"
+"Form baru: UNERD_INSURGENT (x STELLA x EVIL)"
 ],
 "struktur": [
 {
@@ -11951,7 +12232,8 @@
 "bentuk": "Flat (rata)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Insurgent adalah sneakers kolaborasi UNERD, Stella, dan Evil, dengan konstruksi sebagai nilai terkuatnya. Heel counter kokoh menjaga stabilitas, sol tidak lepas walau ditarik kuat, outsole karetnya baru tembus di detik ke-20 tes dremel, dan pantulan forefoot-nya lebih tinggi dari 88% sneakers kami. Midsole IMEVA-nya masuk kelas very soft di durometer, tapi saat dipakai tester merasa bantalannya keras dan kaki cepat lelah, baik saat berdiri maupun berjalan lama. Toe box-nya sempit sampai jari terjepit, forefoot pegal ringan, dan drop 18,9 mm tergolong sangat tinggi. Mesh vamp, overlay suede, dan lining-nya bolong di detik ke-6, dan sol licin di lumpur. Dengan harga Rp429.000, Insurgent lebih cocok sebagai sneakers gaya di permukaan kering daripada sepatu jalan jauh."
 },
 "sneakers-koku-kratos-14": {
 "dropHeel": {
@@ -12610,6 +12892,53 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Canvas"
+},
+{
+"bagian": "Toe cap",
+"material": "Canvas"
+},
+{
+"bagian": "Vamp",
+"material": "Canvas"
+},
+{
+"bagian": "Quarter",
+"material": "Canvas"
+},
+{
+"bagian": "Tongue",
+"material": "Canvas"
+},
+{
+"bagian": "Collar",
+"material": "Canvas"
+},
+{
+"bagian": "Heel counter",
+"material": "Canvas"
+},
+{
+"bagian": "Heel tab",
+"material": "Canvas"
+},
+{
+"bagian": "Eyelet",
+"material": "Ring Logam"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Tanpa reinforcement"
+}
+],
+"panel": "Tanpa reinforcement",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -12627,32 +12956,6 @@
 "hasil": "Hampir tidak rusak",
 "kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Canvas"
-},
-{
-"bagian": "Vamp",
-"material": "Canvas"
-},
-{
-"bagian": "Quarter",
-"material": "Canvas"
-},
-{
-"bagian": "Lidah",
-"material": "Canvas"
-},
-{
-"bagian": "Lining",
-"material": "Canvas"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Canvas"
-}
-],
 "air": {
 "proteksi": "Tidak ada proteksi air",
 "membran": "Tidak ada",
@@ -12662,6 +12965,7 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 4.1,
 "setelah": 2.0,
@@ -12672,8 +12976,12 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "balanced"
+"standar": "Karet standar"
+},
+"midsole": {
+"material": [
+"Karet (cupsole / vulcanized)"
+]
 },
 "traction": [
 {
@@ -12684,16 +12992,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -12723,12 +13021,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Tidak"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Tidak"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -12761,6 +13087,10 @@
 "hasil": "Nyaman"
 },
 {
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Pegal di arch"
+},
+{
 "label": "Rasa saat jalan (gait)",
 "hasil": "Stabil"
 },
@@ -12791,6 +13121,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -12802,58 +13136,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers]\n[Cocok untuk: Walking, Fast Walk]\n[Support feel: Good · COP: Neutral · kompensasi: None · risiko: Low]\nsepatu ini adalah versi murah dari patrobas biasanya, dengan harga 200 ribuan tapi sudah dapat sepatu vulkanisir dengan durabilitas upper, sol dan konstruksi sangat baik.  DItujukan untuk anak sekolah yang butuh sepatu durable namun ttidak mahal..  Untuk lari, basket, voli dan kebutuhan pelajaran olahraga sekolah sudah sesuai.   tekukan di ball of foot terasa sedikit kaku, sisanya ini adalah sepatu yang sangat basic"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "300.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "79.1 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "92.3 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "78.2 mm"
-}
-],
 "sumber": [
-"Form baru: Patrobas Scholars",
-"Form lama: Patrobas Scholars"
+"Form baru: PATROBAS_SCHOLARS / MAGNA"
 ],
 "struktur": [
 {
@@ -12886,7 +13170,8 @@
 "bentuk": "Flat (rata)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Scholars adalah sepatu vulkanisir murah dari Patrobas yang mencetak skor 8,3 atau Very Good, salah satu yang tertinggi di kelasnya. Upper dan lining kanvasnya hampir tidak rusak setelah 10 detik dremel, outsole karetnya hanya aus 2,1 mm dari tebal 4,1 mm tanpa tembus, dan sol tidak lepas walau ditarik kuat. Toe box-nya lega, jari bisa melebar bebas, dan setelah satu sampai dua jam pemakaian kaki tidak ada keluhan. Solnya tipis dan rata, dengan drop hanya 6 mm, jadi pantulannya rendah dan tekukan di area ball terasa sedikit kaku. Insole-nya juga rata dan tidak bisa dilepas. Dengan harga Rp246.000, Scholars cocok jadi sepatu sekolah dan olahraga harian yang awet tanpa harus mahal."
 },
 "sneakers-weidenmann-hinterhalt-01-17": {
 "dropHeel": {
@@ -12933,6 +13218,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Ripstop"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic leather / PU + Suede Sintetis"
+},
+{
+"bagian": "Vamp",
+"material": "Ripstop"
+},
+{
+"bagian": "Quarter",
+"material": "Ripstop + Synthetic leather / PU + Suede Sintetis"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Mesh"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic leather / PU + Suede Sintetis"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Shoe laces",
+"material": "Elastic cord + stopper (quick lace)"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "Synthetic leather & TPR"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "Synthetic leather & TPR",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -12950,32 +13287,6 @@
 "hasil": "Bolong/sobek detik ke-5",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Fabric with synthetic leather"
-},
-{
-"bagian": "Vamp",
-"material": "fabric"
-},
-{
-"bagian": "Quarter",
-"material": "fabric layered with synthetic leather"
-},
-{
-"bagian": "Lidah",
-"material": "Fabric with padding"
-},
-{
-"bagian": "Lining",
-"material": "fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "synthethic leather"
-}
-],
 "air": {
 "proteksi": "Water-repellent (coating DWR)",
 "membran": "Tidak ada",
@@ -12985,6 +13296,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Solid Rubber + TPU",
 "sebelum": 6.8,
 "setelah": 3.7,
 "aus": 3.1,
@@ -12994,8 +13307,7 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
 "midsole": {
 "material": [
@@ -13004,8 +13316,7 @@
 "heel": 12.0,
 "forefoot": 13.0,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Very Soft",
-"selisih": 1.0
+"kelasForefoot": "Very Soft"
 },
 "traction": [
 {
@@ -13016,16 +13327,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -13055,12 +13356,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Gusseted tongue (full)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Quick lace / speed lace (cord + toggle)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Elastis"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -13093,6 +13422,10 @@
 "hasil": "Nyaman"
 },
 {
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
+},
+{
 "label": "Rasa saat jalan (gait)",
 "hasil": "Stabil"
 },
@@ -13123,6 +13456,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -13134,58 +13471,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers · Outdoor Stle]\n[Cocok untuk: Walking, Fast Walk]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\nSepatu ini cocok dipakai untuk jalan dan berdiri lama, meski ada catatan untuk yang overweight terlalu empuk.  sensasi panas saat dipakai karena upper kurang breathable.  Plus pointnya upper ribstop cukup menahan air masuk.  Upper tebal tetapi tidak kaku dan tidak menahan pergerakan di ball of foot.  Upper tahan gesekan.  Bagian heel terasa empuk karena karakter insole plus midsole.  Saat dipakai di jalanan kurang rata, enak dan stabil.  midsole terasa empuk dan bouncy.  catatan midsole dilapisi oleh rubber outsole secara keseluruhan sehingga terlindung sempurna.  Desain agresif membuat terlihat unik, gripnya di prmukaan pasir juga cukup bagus.  fitting sepatu yang lebar terasa membantu setelah dipakai jalan lama, meski tidak ada size 46 keatas.  Punya potensi untuk dipakai berdiri lama (pengetesan 4 jam+).  material mirip dengan Hinterhalt 02 dan 03, beda di desain upper."
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "278.1 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "38.8 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "101.9 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "89.2 mm"
-}
-],
 "sumber": [
-"Form baru: WEIDENMANN HINTERHALT 01",
-"Form lama: WEIDENMANN HINTERHALT 01"
+"Form baru: WEIDENMANN_HINTERHALT 01"
 ],
 "struktur": [
 {
@@ -13218,7 +13505,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Hinterhalt 01 adalah sneakers outdoor dari Weidenmann dengan midsole Boost yang sangat memantul: rebound heel 53% dan forefoot 51,6%, lebih tinggi dari 96% sneakers yang kami tes. Midsole-nya sangat empuk, 12 HA di heel, dan dilapisi karet plus TPU yang hanya aus 3,1 mm dari tebal 6,8 mm. Upper ripstop-nya hanya sedikit rusak setelah 10 detik dremel, punya coating water-repellent, toe box-nya lega, dan pijakannya stabil di jalan yang kurang rata. Kekurangannya, upper terasa panas, lining sobek di detik ke-5, bobotnya 379,5 g, dan heel counter agak lembek. Bantalannya juga bisa terasa terlalu ambles, apalagi untuk pengguna berbobot besar, dan tester merasakan sakit di achilles dan betis. Dengan harga Rp999.000, Hinterhalt 01 cocok untuk jalan dan berdiri lama."
 },
 "sneakers-weidenmann-hinterhalt-02-18": {
 "dropHeel": {
@@ -13265,6 +13553,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Ripstop"
+},
+{
+"bagian": "Toe cap",
+"material": "Suede"
+},
+{
+"bagian": "Vamp",
+"material": "Ripstop"
+},
+{
+"bagian": "Quarter",
+"material": "Ripstop + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Ripstop"
+},
+{
+"bagian": "Heel counter",
+"material": "Suede"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Shoe laces",
+"material": "Elastic cord + stopper (quick lace)"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Synthetic leather"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "TPU & Synthetic leather",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -13282,32 +13622,6 @@
 "hasil": "Bolong/sobek detik ke-5",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Fabric with synthetic leather"
-},
-{
-"bagian": "Vamp",
-"material": "fabric"
-},
-{
-"bagian": "Quarter",
-"material": "fabric layered with synthetic leather"
-},
-{
-"bagian": "Lidah",
-"material": "Fabric with padding"
-},
-{
-"bagian": "Lining",
-"material": "fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Rubber, synthethic leather and suede"
-}
-],
 "air": {
 "proteksi": "Water-repellent (coating DWR)",
 "membran": "Tidak ada",
@@ -13317,6 +13631,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Solid Rubber + TPU",
 "sebelum": 6.2,
 "setelah": 2.4,
 "aus": 3.8,
@@ -13326,8 +13642,7 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
 "midsole": {
 "material": [
@@ -13336,8 +13651,7 @@
 "heel": 11.0,
 "forefoot": 15.5,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Soft",
-"selisih": 4.5
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -13348,16 +13662,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -13387,12 +13691,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Gusseted tongue (full)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Quick lace / speed lace (cord + toggle)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Elastis"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -13417,8 +13749,16 @@
 "hasil": "Mulus"
 },
 {
+"label": "Karakter cushioning",
+"hasil": "Empuk"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -13447,63 +13787,27 @@
 {
 "label": "Tekanan di instep",
 "hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+}
+],
+"bonding": [
+{
+"label": "Hasil tarik bonding (tangan)",
+"hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
 "catatan": {
 "insight": "[Tipe asli: sneakers · Outdoor Style]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\nSepatu ini cocok dipakai untuk jalan dan berdiri lama, meski ada catatan untuk yang overweight terlalu empuk.  sensasi panas saat dipakai karena upper kurang breathable.  Plus pointnya upper ribstop cukup menahan air masuk.  Upper tebal tetapi tidak kaku dan tidak menahan pergerakan di ball of foot.  Upper tahan gesekan.  Bagian heel terasa empuk karena karakter insole plus midsole.  Saat dipakai di jalanan kurang rata, enak dan stabil.  midsole terasa empuk dan bouncy.  catatan midsole dilapisi oleh rubber outsole secara keseluruhan sehingga terlindung sempurna.  DItes dengan jalan 38KM nonstop dan masalahnya hanya pegal di calf tiadak ada bengkak atau masalah apapun di telapak kaki.  Desain agresif membuat terlihat unik, gripnya di prmukaan pasir juga cukup bagus.  fitting sepatu yang lebar terasa membantu setelah dipakai jalan lama, meski tidak ada size 46 keatas.  Punya potensi untuk dipakai berdiri lama (pengetesan 4 jam+).  material mirip dengan Hinterhalt 01 dan 03, beda di desain upper."
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "267.8 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "44.2 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "94.6 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "78.3 mm"
-}
-],
 "sumber": [
-"Form baru: WEIDENMANN HINTERHALT 02",
-"Form lama: WEIDENMANN HINTERHALT 02"
+"Form baru: WEIDENMANN_HINTERHALT 02"
 ],
 "struktur": [
 {
@@ -13536,7 +13840,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Hinterhalt 02 punya pantulan midsole heel tertinggi di antara semua sneakers yang kami tes: 56,2%, ditambah rebound forefoot 48,4%. Midsole Boost-nya sangat empuk di heel, 11 HA, dan terlindungi lapisan karet plus TPU yang hanya aus 3,8 mm dari tebal 6,2 mm. Upper ripstop dan suede-nya hanya sedikit rusak setelah 10 detik dremel, punya coating water-repellent, dan pijakannya stabil di jalan yang kurang rata. Ini juga versi terberat dari tiga Hinterhalt yang kami bedah, 410,9 g atau lebih berat dari 80% sneakers kami, dan lebar ball-nya paling ramping di 94,6 mm. Upper terasa panas, lining sobek di detik ke-5, bantalan bisa terlalu ambles, dan tester merasakan sakit di achilles dan betis. Dengan harga Rp999.000, Hinterhalt 02 cocok untuk jalan dan berdiri lama."
 },
 "sneakers-weidenmann-hinterhalt-03-19": {
 "dropHeel": {
@@ -13583,9 +13888,61 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
-"dremel": [
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Ripstop"
+},
+{
+"bagian": "Toe cap",
+"material": "Suede"
+},
 {
 "bagian": "Vamp",
+"material": "Ripstop"
+},
+{
+"bagian": "Quarter",
+"material": "Ripstop + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh + Ripstop"
+},
+{
+"bagian": "Collar",
+"material": "Ripstop"
+},
+{
+"bagian": "Heel counter",
+"material": "Suede"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Shoe laces",
+"material": "Round lace + aglet + stopper"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Synthetic leather"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "TPU & Synthetic leather",
+"dremel": [
+{
+"bagian": "Toe box",
 "material": "Ripstop",
 "sebelum": 2.7,
 "setelah": 1.3,
@@ -13600,32 +13957,6 @@
 "hasil": "Bolong/sobek detik ke-5",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Fabric with synthetic leather"
-},
-{
-"bagian": "Vamp",
-"material": "fabric"
-},
-{
-"bagian": "Quarter",
-"material": "fabric layered with synthetic leather"
-},
-{
-"bagian": "Lidah",
-"material": "Fabric with padding"
-},
-{
-"bagian": "Lining",
-"material": "fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Rubber, synthethic leather and suede"
-}
-],
 "air": {
 "proteksi": "Water-repellent (coating DWR)",
 "membran": "Tidak ada",
@@ -13635,6 +13966,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Solid Rubber + TPU",
 "sebelum": 6.5,
 "setelah": 3.4,
 "aus": 3.1,
@@ -13644,8 +13977,7 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
 "midsole": {
 "material": [
@@ -13654,8 +13986,7 @@
 "heel": 10.5,
 "forefoot": 11.5,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Very Soft",
-"selisih": 1.0
+"kelasForefoot": "Very Soft"
 },
 "traction": [
 {
@@ -13666,16 +13997,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -13705,12 +14026,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Gusseted tongue (full)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Quick lace / speed lace (cord + toggle)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Round (bulat)"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -13743,6 +14092,10 @@
 "hasil": "Nyaman"
 },
 {
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
+},
+{
 "label": "Rasa saat jalan (gait)",
 "hasil": "Stabil"
 },
@@ -13769,6 +14122,14 @@
 {
 "label": "Tekanan di instep",
 "hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -13780,58 +14141,8 @@
 "catatan": {
 "insight": "[Tipe asli: Outdoor Shoes]\n[Cocok untuk: Walking, Fast Walk]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\nSepatu ini cocok dipakai untuk jalan dan berdiri lama, meski ada catatan untuk yang overweight terlalu empuk.  sensasi panas saat dipakai karena upper kurang breathable.  Plus pointnya upper ribstop cukup menahan air masuk.  Upper tebal tetapi tidak kaku dan tidak menahan pergerakan di ball of foot.  Upper tahan gesekan.  Bagian heel terasa empuk karena karakter insole plus midsole.  Saat dipakai di jalanan kurang rata, enak dan stabil.  midsole terasa empuk dan bouncy.  catatan midsole dilapisi oleh rubber outsole secara keseluruhan sehingga terlindung sempurna.  Desain agresif membuat terlihat unik, gripnya di prmukaan pasir juga cukup bagus.  fitting sepatu yang lebar terasa membantu setelah dipakai jalan lama, meski tidak ada size 46 keatas.  Punya potensi untuk dipakai berdiri lama (pengetesan 4 jam+).  material mirip dengan Hinterhalt 02 dan 01, beda di desain upper."
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "266.5 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "35.4 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "105.6 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "83.9 mm"
-}
-],
 "sumber": [
-"Form baru: WEIDENMANN HINTERHALT 03",
-"Form lama: WEIDENMANN HINTERHALT 03"
+"Form baru: WEIDENMANN_HINTERHALT 03"
 ],
 "struktur": [
 {
@@ -13864,7 +14175,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Hinterhalt 03 adalah versi paling empuk dari tiga Hinterhalt yang kami bedah: midsole Boost-nya 10,5 HA di heel dan 11,5 HA di forefoot, dengan rebound forefoot 52,6%, tertinggi di antara semua sneakers kami. Outsole karet plus TPU-nya hanya aus 3,1 mm dari tebal 6,5 mm, upper ripstop dan suede-nya tidak bolong setelah 10 detik dremel, dan punya coating water-repellent. Lebar ball-nya paling lega di 105,6 mm, tapi instep-nya rendah, cuma 35,4 mm, jadi perhatikan kalau punggung kakimu tinggi. Bobotnya 409,1 g, upper terasa panas, lining sobek di detik ke-5, heel counter agak lembek, dan tester merasakan sakit di achilles dan betis. Dengan harga Rp999.000, Hinterhalt 03 cocok untuk jalan dan berdiri lama bagi kaki yang lebar."
 },
 "sneakers-1489-20": {
 "dropHeel": {
@@ -14528,6 +14840,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Toe cap",
+"material": "Suede"
+},
+{
+"bagian": "Vamp",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Quarter",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Tongue",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Collar",
+"material": "Synthetic leather / PU"
+},
+{
+"bagian": "Heel counter",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Heel tab",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Eyelet",
+"material": "Leather + Cow Leather"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "Leather & Suede & Cow Leather & Suede"
+}
+],
+"panel": "Stitched Overlay",
+"panelMaterial": "Leather & Suede & Cow Leather & Suede",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -14545,29 +14909,6 @@
 "hasil": "Bolong/sobek detik ke-6",
 "kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Suede and Leather"
-},
-{
-"bagian": "Vamp",
-"material": "leather"
-},
-{
-"bagian": "Quarter",
-"material": "leather"
-},
-{
-"bagian": "Lidah",
-"material": "leather"
-},
-{
-"bagian": "Lining",
-"material": "leather and suede"
-}
-],
-"burn": "natural leather",
 "air": {
 "proteksi": "Tidak ada proteksi air",
 "membran": "Tidak ada",
@@ -14577,6 +14918,8 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Karet solid (solid rubber)",
 "sebelum": 6.9,
 "setelah": 5.5,
 "aus": 1.4,
@@ -14586,9 +14929,9 @@
 "kualitas": "Excellent"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
+"midsole": {},
 "traction": [
 {
 "kondisi": "kering",
@@ -14598,16 +14941,6 @@
 {
 "kondisi": "basah",
 "hasil": "Low (licin)",
-"level": "Low"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "low",
 "level": "Low"
 }
 ],
@@ -14633,12 +14966,44 @@
 "hasil": "Rapi & simetris"
 },
 {
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -14705,6 +15070,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -14716,58 +15085,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers]\n[Cocok untuk: Standing in long time, Walking]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\nBerdiri lama dengan sepatu ini enak dan nyaman, fitting agak besar ketimbang umumny brand Indonesia, terlihata dari cm.  Sepatu ini terasa tidak terlalu panas untuk standar sneakers bahan kulit, faktor penggunaan kulit asli.  terasa ringan dipakai karena faktor solnya yang tidak terasa berat, untuk standar cupsole ini terbilang empuk berkat bantalan insole yang nyaman dan pas.  bintang bisa berubah warna saat dibakar. dipakai jalan jauh secara mengejutkan enak.  minusnya dari feel pemakaian sepatu ini ada tekanan sedikit di ball of foot samping karena fitnya tidak terlalu wide.  Adapun sidewall stich dari sepatu ini tampak kuat dan seharusnya bisa bertahan lama."
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "261.3 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "47.4 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "90.3 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "76.2 mm"
-}
-],
 "sumber": [
-"Form baru: Starstruk aldy taher",
-"Form lama: Starstruk aldy taher"
+"Form baru: STARTRUCK_ALDI'S SHOES"
 ],
 "struktur": [
 {
@@ -14800,7 +15119,8 @@
 "bentuk": "Flat (rata)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Aldi Shoes adalah sneakers kulit sapi handmade dari Starstruck dengan garansi enam bulan, dan hasil bedahnya menempatkannya di skor 8,3 atau Very Good. Upper kulitnya hampir tidak rusak setelah 10 detik dremel, outsole karet setebal 6,9 mm hanya aus 1,4 mm, heel counter kokoh, dan sol tidak lepas walau ditarik kuat. Saat dipakai, tester merasa nyaman berdiri lama, jalan jauh pun terasa enak, dan untuk ukuran cupsole bantalannya empuk berkat insole-nya. Kekurangannya, lining kulit dan suede sobek di detik ke-6, grip di lantai basah rendah, dan ada sedikit tekanan di sisi ball of foot. Ukurannya juga cenderung lebih besar dari brand lokal pada umumnya. Dengan harga Rp1.200.000, Aldi Shoes cocok buat kamu yang cari sneakers kulit awet untuk dipakai seharian."
 },
 "sneakers-andre-antony-x-dotkoma-23": {
 "dropHeel": {
@@ -15143,14 +15463,68 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic leather / PU + Synthetic Suede Leather"
+},
+{
+"bagian": "Vamp",
+"material": "Mesh + Synthetic leather / PU"
+},
+{
+"bagian": "Quarter",
+"material": "Mesh + Synthetic leather / PU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh + Synthetic leather / PU"
+},
+{
+"bagian": "Collar",
+"material": "Mesh"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic leather / PU + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Synthetic leather / PU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic leather / PU + Webbing / nylon"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Fuse + Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Synthetic leather"
+}
+],
+"panel": "Fuse + Stitched Overlay",
+"panelMaterial": "TPU & Synthetic leather",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Suede synthetic",
+"material": "Synthetic leather / PU",
 "sebelum": 1.2,
 "setelah": 0.8,
 "terkikis": 0.4,
-"materialNama": "Synthetic leather / PU"
+"hasil": "Rusak tapi tidak bolong/sobek",
+"skor": 7.0,
+"kualitas": "Good"
 }
 ],
 "lining": {
@@ -15158,33 +15532,6 @@
 "hasil": "Bolong/sobek detik ke-10",
 "kualitas": "Fair"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Suede synthetic"
-},
-{
-"bagian": "Quarter",
-"material": "Suede dan mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh with padding"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Plastic"
-}
-],
-"burn": "Mixed",
 "air": {
 "proteksi": "Tidak ada proteksi air",
 "membran": "Tidak ada",
@@ -15194,6 +15541,7 @@
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 4.7,
 "setelah": 2.8,
@@ -15204,8 +15552,7 @@
 "kualitas": "Very Good"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Firm"
+"standar": "Karet standar"
 },
 "midsole": {
 "material": [
@@ -15214,8 +15561,7 @@
 "heel": 19.0,
 "forefoot": 17.5,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Soft",
-"selisih": 1.5
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -15226,16 +15572,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "medium",
-"level": "Medium"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -15265,12 +15601,40 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
 "label": "Jenis tongue",
 "hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Oval"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -15337,6 +15701,10 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Agak terbatas"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 }
 ],
 "bonding": [
@@ -15348,58 +15716,8 @@
 "catatan": {
 "insight": "[Tipe asli: sneakers]\n[Cocok untuk: Standing in long time, Walking]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\nSepatu daily dengan desain menarik dan feel pemakaian yang tidak terlalu spesial, tidak overly cushion, tidak firm. Terapi jiga dibanding dengan banyak sneakers, ini terasa sedikit firm dan lebih kokoh. Nyaman untuk sehari hari dengan model yang nyaman dilihat juga, outsole durable terapi tidak ada hal spesial"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "restricted/unnatural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "265.2 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "55.3 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "92.5 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "73.1 mm"
-}
-],
 "sumber": [
-"Form baru: Unerd Dochi",
-"Form lama: Unerd Dochi"
+"Form baru: UNERD_RESO D1 (x DOCHI)"
 ],
 "struktur": [
 {
@@ -15432,7 +15750,8 @@
 "bentuk": "Contoured (heel cup + arch ringan)",
 "topCover": "Kain / mesh",
 "perforasi": "Tidak"
-}
+},
+"pembuka": "Reso D1 adalah sneakers semi-retro kolaborasi UNERD dan Dochi Sadega yang mencetak skor 8,1 atau Very Good berkat keseimbangan di semua layer. Bobotnya 279,6 g, lebih ringan dari 85% sneakers yang kami tes. Upper kulit sintetisnya tidak bolong setelah 10 detik dremel, lining baru sobek di detik ke-10, dan outsole karetnya hanya aus 1,9 mm dari tebal 4,7 mm. Heel counter kokoh, tidak ada heel slip, dan setelah satu sampai dua jam kaki tidak ada keluhan. Bantalannya tidak terlalu empuk dan tidak keras, dengan pantulan heel yang termasuk paling rendah di antara sneakers kami. Toe box-nya sempit dan ruang jari agak terbatas, dan grip-nya sedang di permukaan kering maupun basah. Dengan harga Rp549.000, Reso D1 cocok jadi sneakers harian yang ringan dan kokoh."
 },
 "sneakers-unerd-pippa-25": {
 "dropHeel": {

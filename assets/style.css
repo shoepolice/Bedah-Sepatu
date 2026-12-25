@@ -1697,3 +1697,98 @@ html[data-tema=gelap] .rt-skor.hi{color:#7fdca0}html[data-tema=gelap] .rt-skor.m
 /* slot foto kosong di Ukuran & lebar (foto menyusul) */
 .uk-media.uk-slot{cursor:default;display:grid;place-content:center;justify-items:center;gap:6px;background:transparent;border:2px dashed var(--garis);color:var(--redup)}
 .uk-media.uk-slot span{font-size:.78rem;font-weight:600}
+
+/* ===== beranda: slideshow widget hasil lab terbaru ===== */
+.m-widget{display:block}
+.w-slides{display:grid}
+.w-slide{grid-area:1/1;display:grid;gap:22px;opacity:0;visibility:hidden;transition:opacity .5s,visibility .5s}
+.w-slide.aktif{opacity:1;visibility:visible}
+.w-titik{display:flex;justify-content:center;gap:8px;margin-top:18px}
+.w-titik button{width:8px;height:8px;border-radius:999px;border:0;padding:0;background:#555;cursor:pointer;transition:width .3s,background .3s}
+.w-titik button.aktif{width:24px;background:var(--kuning)}
+.k-lagi{display:none}
+
+/* ===== beranda versi HP: lebih ringkas ===== */
+@media(max-width:640px){
+  .seksi{padding-top:30px}
+  .seksi-kepala{margin-bottom:14px;gap:10px;align-items:center}
+  .seksi-kepala h2,.m-data h2,.faq h2{font-size:1.75rem}
+  .eyebrow{font-size:.66rem;margin-bottom:6px}
+  .pil.kecil{padding:6px 8px 6px 12px;font-size:.74rem}
+  .pil.kecil .panah-ne{width:20px;height:20px}
+  /* hero */
+  .m-hero{padding:22px 16px 16px;margin-top:8px}
+  .m-hero h1{font-size:2.5rem;margin-bottom:10px}
+  .m-hero p{font-size:.88rem;line-height:1.5}
+  .m-aksi{flex-wrap:nowrap;gap:6px;margin-top:16px}
+  .m-aksi .pil{flex:1 1 0;min-width:0;justify-content:center;text-align:center;padding:9px 6px;font-size:.7rem;line-height:1.15;white-space:normal}
+  .m-aksi .pil .panah-ne{display:none}
+  .m-stat{display:grid;grid-template-columns:repeat(4,1fr);width:100%;margin-top:16px;border-radius:14px}
+  .m-stat>div{padding:9px 6px 8px;border-bottom:0;border-right:1px solid rgba(255,255,255,.08);text-align:center}
+  .m-stat>div:last-child{border-right:0}
+  .m-stat b{font-size:1.35rem;white-space:nowrap}
+  .m-stat span{font-size:.6rem;line-height:1.2;display:block}
+  /* marquee */
+  .marquee{padding:20px 0 0}
+  .marquee-jalur{gap:16px}
+  .marquee span{font-size:1.5rem}
+  .marquee i{font-size:.9rem}
+  /* hasil lab terbaru */
+  .geser-nav .bulat{width:34px;height:34px;font-size:.85rem}
+  .geser{grid-auto-columns:44%;gap:10px}
+  .g-foto{aspect-ratio:1/1;border-radius:14px}
+  .g-skor{top:6px;right:6px;transform:scale(.68);transform-origin:top right}
+  .g-teks{padding:8px 2px 0}
+  .g-teks span{font-size:.56rem;letter-spacing:.04em}
+  .g-teks b{font-size:1rem;margin-top:3px}
+  /* kategori */
+  .panel-putih{padding:18px 14px}
+  .k-grid{gap:8px}
+  .k-tile{padding:10px;gap:8px;border-radius:12px}
+  .k-ikon svg,.k-ikon img{width:30px;height:auto}
+  .k-teks b{font-size:.82rem;line-height:1.2}
+  .k-teks small{font-size:.7rem}
+  .k-tile.k-lebih{display:none}
+  .k-lagi{display:flex;align-items:center;justify-content:center;gap:6px;width:100%;margin-top:10px;padding:10px;border:1px solid var(--garis);border-radius:999px;background:transparent;color:inherit;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer}
+  .k-lagi[hidden]{display:none}
+  /* metode: grafik disembunyikan di HP */
+  .m-data{padding:22px 16px;gap:0}
+  .m-data p{font-size:.86rem;margin:8px 0 14px}
+  .m-widget{display:none}
+  /* artikel: kartu menyamping, ringkas */
+  .a-grid{gap:10px;grid-template-columns:1fr}
+  .a-kartu,.a-kartu.besar{flex-direction:row;align-items:center;gap:12px;grid-column:auto}
+  .a-kartu .a-foto,.a-kartu.besar .a-foto{flex:none;width:92px;aspect-ratio:1/1;border-radius:12px}
+  .a-kartu .a-isi,.a-kartu.besar .a-isi{padding:0}
+  .a-isi .a-kat{font-size:.6rem}
+  .a-isi b,.a-kartu.besar b{font-family:inherit;text-transform:none;font-size:.88rem;line-height:1.3;margin:3px 0 4px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .a-isi p{display:none}
+  .a-isi small{font-size:.68rem;margin-top:0}
+  .a-plh img{width:60%}
+  /* FAQ */
+  .faq{padding:20px 16px;gap:12px}
+  .faq .lead{font-size:.86rem;margin:6px 0 12px}
+  .faq .pil{padding:8px 10px 8px 14px;font-size:.78rem}
+  .faq-item summary{padding:12px 0;font-size:.86rem;gap:10px}
+  .faq-ikon{width:26px;height:26px}
+  .faq-ikon::before,.faq-ikon::after{width:10px}
+  .faq-item p{padding:0 0 12px;font-size:.82rem}
+  /* CTA */
+  .m-cta{padding:22px 18px;gap:10px}
+  .m-cta h2{font-size:1.75rem;max-width:none}
+  .m-cta p{font-size:.84rem}
+  .m-cta .pil{padding:8px 10px 8px 14px;font-size:.78rem}
+  .m-cta::after{width:180px;height:180px;right:-40px;bottom:-40px}
+  /* footer */
+  footer{padding:30px 0 10px}
+  .ft-panel{padding:20px 16px}
+  .ft-atas{gap:14px 16px;padding-bottom:16px}
+  .ft-logo img{height:44px!important}
+  .ft-merek p{font-size:.8rem;margin-top:8px}
+  .ft-kolom{gap:6px;font-size:.8rem}
+  .ft-kolom b{font-size:.64rem;margin-bottom:2px}
+  .ft-kolom:last-child{grid-column:1/-1}
+  #ft-sos{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px}
+  #ft-sos .sos svg{width:16px;height:16px}
+  .ft-bawah{padding-top:12px;font-size:.68rem;gap:4px}
+}

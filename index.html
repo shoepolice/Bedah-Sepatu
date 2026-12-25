@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=72">
+<link rel="stylesheet" href="assets/style.css?v=77">
 </head>
 <body data-hal="beranda">
 <main>
@@ -57,6 +57,7 @@
         <a class="pil kecil" href="database.html">Semua sepatu <span class="panah-ne">↗</span></a>
       </div>
       <div class="k-grid" id="kategori"></div>
+      <button type="button" class="k-lagi" id="k-lagi" hidden>Lihat lainnya <span aria-hidden="true">↓</span></button>
     </div>
   </section>
 
@@ -105,8 +106,8 @@
   </section>
 </main>
 
-<script src="assets/app.js?v=72"></script>
-<script src="assets/i18n.js?v=72"></script>
+<script src="assets/app.js?v=77"></script>
+<script src="assets/i18n.js?v=77"></script>
 <script>
 (async () => {
   const [cfg, { sepatu = [] }] = await Promise.all([SP.muatConfig(), SP.muatData()]);
@@ -132,7 +133,7 @@
   requestAnimationFrame(() => { const m = $('marquee'); m.style.animationDuration = Math.max(30, m.scrollWidth / 2 / 35) + 's'; });
 
   // baru dibedah
-  $('baru').innerHTML = SP.terbaru(sepatu.filter(s => s.lengkap !== false)).slice(0, 10).map(s => `
+  $('baru').innerHTML = SP.terbaru(sepatu.filter(s => s.lengkap !== false && !s.sembunyiTerbaru)).slice(0, 19).map(s => `
     <a class="g-kartu" href="sepatu.html?id=${encodeURIComponent(s.id)}">
       <div class="g-foto">${SP.foto(s)}<span class="g-skor">${SP.ring(s.skor, 56)}</span></div>
       <div class="g-teks"><span>${e(s.kategori)}${s.subtipe ? ' · ' + e(s.subtipe) : ''}</span><b>${e(s.brand)} ${e(s.model)}</b></div>
@@ -150,21 +151,37 @@
       <span class="k-panah">↗</span></a>`;
   }).join('');
   document.querySelectorAll('.k-tile.kosong').forEach(a => a.onclick = ev => ev.preventDefault());
+  // HP: tampil 4 kategori dulu, tombol "Lihat lainnya" membuka 4 berikutnya
+  const tiles = [...document.querySelectorAll('#kategori .k-tile')]; let tampil = 4;
+  const aturK = () => { tiles.forEach((t, i) => t.classList.toggle('k-lebih', i >= tampil)); $('k-lagi').hidden = tampil >= tiles.length; };
+  $('k-lagi').onclick = () => { tampil += 4; aturK(); };
+  aturK();
 
-  // widget data: sepatu dengan rebound tertinggi
-  const top = [...sepatu].filter(s => s.lengkap !== false && s.angka?.reboundHeel != null).sort((a, b) => b.angka.reboundHeel - a.angka.reboundHeel)[0];
-  if (top) {
-    const st = SP.statistik(sepatu, 'reboundHeel');
-    // posisi di antara semua sepatu yang dibedah (0 = terendah, 100 = tertinggi)
-    const posisi = (k, balik) => { const t = SP.statistik(sepatu, k); if (!t || t.max === t.min) return 50; const p = (top.angka[k] - t.min) / (t.max - t.min) * 100; return Math.max(4, balik ? 100 - p : p); };
-    const w = (t, nilai, sat, persen, ket) => `<div class="w-baris"><div class="w-atas"><span>${t}</span><b><span data-hitung data-nilai="${nilai}" data-desimal="1">0</span>${sat}</b></div>${SP.tick(persen)}<small>${ket}</small></div>`;
-    $('widget').innerHTML = `<div class="w-kepala"><span class="titik"></span>Hasil lab · <a href="sepatu.html?id=${encodeURIComponent(top.id)}">${e(top.brand)} ${e(top.model)}</a></div>
-      ${w('Rebound heel', top.angka.reboundHeel, '%', posisi('reboundHeel'), `Tertinggi dari ${st.n} sepatu · rata-rata ${SP.fmt(st.avg)}%`)}
-      ${top.angka.reboundToe != null ? w('Rebound forefoot', top.angka.reboundToe, '%', posisi('reboundToe'), 'Bola dijatuhkan dari 100 cm, rata-rata 5x') : ''}
-      ${top.angka.berat != null ? w('Berat (1 pcs)', top.angka.berat, ' g', posisi('berat', true), 'Makin penuh = makin ringan dibanding sepatu lain') : ''}
-      <div class="w-skor">${SP.ring(top.skor, 64)}<div><b>Skor akhir</b><small>dari 4 layer penilaian</small></div></div>`;
+  // widget data: slideshow otomatis 5 sepatu terbaru yang dibedah
+  const lima = SP.terbaru(sepatu.filter(s => s.lengkap !== false && !s.sembunyiTerbaru && s.angka?.reboundHeel != null)).slice(0, 5);
+  if (lima.length) {
+    const posisi = (s, k, balik) => { const t = SP.statistik(sepatu, k); if (!t || t.max === t.min) return 50; const p = (s.angka[k] - t.min) / (t.max - t.min) * 100; return Math.max(4, balik ? 100 - p : p); };
+    const pct = (s, k, arah) => SP.persentil(SP.statistik(sepatu, k), s.angka[k], arah);
+    const w = (t, nilai, sat, persen, ket) => `<div class="w-baris"><div class="w-atas"><span>${t}</span><b>${SP.fmt(nilai)}${sat}</b></div>${SP.tick(persen)}<small>${ket}</small></div>`;
+    const banding = (p, naik, turun) => p == null ? '' : p >= 50 ? `${naik} dari ${p}% sepatu yang kami bedah` : `${turun} dari ${100 - p}% sepatu yang kami bedah`;
+    const slide = s => {
+      const a = s.angka, stH = SP.statistik(sepatu, 'reboundHeel');
+      return `<div class="w-slide"><div class="w-kepala"><span class="titik"></span>Hasil lab terbaru · <a href="sepatu.html?id=${encodeURIComponent(s.id)}">${e(s.brand)} ${e(s.model)}</a></div>
+      ${w('Rebound heel', a.reboundHeel, '%', posisi(s, 'reboundHeel'), `${banding(pct(s, 'reboundHeel', 1), 'Lebih tinggi', 'Lebih rendah')} · rata-rata ${SP.fmt(stH.avg)}%`)}
+      ${a.reboundToe != null ? w('Rebound forefoot', a.reboundToe, '%', posisi(s, 'reboundToe'), 'Bola dijatuhkan dari 100 cm, rata-rata 5x') : ''}
+      ${a.berat != null ? w('Berat (1 pcs)', a.berat, ' g', posisi(s, 'berat', true), banding(pct(s, 'berat', -1), 'Lebih ringan', 'Lebih berat')) : ''}
+      <div class="w-skor">${SP.ring(s.skor, 64)}<div><b>Skor akhir</b><small>${e(s.kategori)}${s.subtipe ? ' · ' + e(s.subtipe) : ''}</small></div></div></div>`;
+    };
+    $('widget').innerHTML = `<div class="w-slides">${lima.map(slide).join('')}</div>
+      <div class="w-titik" role="tablist">${lima.map((s, i) => `<button type="button" aria-label="${e(s.brand + ' ' + s.model)}" data-w="${i}"></button>`).join('')}</div>`;
+    const slides = [...$('widget').querySelectorAll('.w-slide')], dots = [...$('widget').querySelectorAll('[data-w]')];
+    let aktif = 0, timer;
+    const ke = i => { aktif = (i + slides.length) % slides.length; slides.forEach((x, j) => x.classList.toggle('aktif', j === aktif)); dots.forEach((x, j) => x.classList.toggle('aktif', j === aktif)); };
+    const jalan = () => { clearInterval(timer); if (slides.length > 1) timer = setInterval(() => ke(aktif + 1), 5000); };
+    dots.forEach(d => d.onclick = () => { ke(+d.dataset.w); jalan(); });
+    $('widget').onmouseenter = () => clearInterval(timer); $('widget').onmouseleave = jalan;
+    ke(0); jalan();
   }
-
   // artikel
   SP.muatArtikel().then(a => { $('artikel').innerHTML = a.slice(0, 3).map(x => SP.kartuArtikel(x)).join('') || '<p class="kosong-info">Belum ada artikel.</p>'; SP.animasi(); });
 
