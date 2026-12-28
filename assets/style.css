@@ -1792,3 +1792,8 @@ html[data-tema=gelap] .rt-skor.hi{color:#7fdca0}html[data-tema=gelap] .rt-skor.m
   #ft-sos .sos svg{width:16px;height:16px}
   .ft-bawah{padding-top:12px;font-size:.68rem;gap:4px}
 }
+
+/* skor per posisi (court) */
+.ps-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.ps-kotak{display:flex;align-items:center;gap:12px;padding:12px 14px;border-radius:14px;background:var(--d-abu,#f5f5f5)}
+.ps-kotak b{font-size:.92rem;line-height:1.25}

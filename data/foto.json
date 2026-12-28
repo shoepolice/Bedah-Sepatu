@@ -325,7 +325,8 @@
       "lebarToe": "assets/foto/running-aza-trail-1/16.webp?v=1",
       "platform": "assets/foto/running-aza-trail-1/17.webp?v=1",
       "instep": "assets/foto/running-aza-trail-1/14.webp?v=1",
-      "platformHeel": "assets/foto/running-aza-trail-1/18.webp?v=1"
+      "platformHeel": "assets/foto/running-aza-trail-1/18.webp?v=1",
+      "lebarHeel": "assets/foto/running-aza-trail-1/19.webp?v=1"
     }
   },
   "running-aza-run-1-plus": {
@@ -365,7 +366,8 @@
       "lebarToe": "assets/foto/running-aza-run-1-plus/16.webp?v=1",
       "platform": "assets/foto/running-aza-run-1-plus/17.webp?v=1",
       "instep": "assets/foto/running-aza-run-1-plus/14.webp?v=1",
-      "platformHeel": "assets/foto/running-aza-run-1-plus/18.webp?v=1"
+      "platformHeel": "assets/foto/running-aza-run-1-plus/18.webp?v=1",
+      "lebarHeel": "assets/foto/running-aza-run-1-plus/19.webp?v=1"
     }
   },
   "sneakers-footstep-arthur-8": {
@@ -752,6 +754,129 @@
       "lebarToe": "assets/foto/sneakers-weidenmann-hinterhalt-03-19/16.webp?v=1",
       "platform": "assets/foto/sneakers-weidenmann-hinterhalt-03-19/17.webp?v=1",
       "instep": "assets/foto/sneakers-weidenmann-hinterhalt-03-19/14.webp?v=1"
+    }
+  },
+  "court-ardiles-ad2-5": {
+    "utama": "assets/foto/court-ardiles-ad2-5/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/court-ardiles-ad2-5/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Quarter & Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-ardiles-ad2-5/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-ardiles-ad2-5/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot lateral setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/court-ardiles-ad2-5/01.webp?v=1",
+      "assets/foto/court-ardiles-ad2-5/02.webp?v=1",
+      "assets/foto/court-ardiles-ad2-5/03.webp?v=1",
+      "assets/foto/court-ardiles-ad2-5/04.webp?v=1",
+      "assets/foto/court-ardiles-ad2-5/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/court-ardiles-ad2-5/06.webp?v=1",
+      "stackHeel": "assets/foto/court-ardiles-ad2-5/12.webp?v=1",
+      "stackToe": "assets/foto/court-ardiles-ad2-5/13.webp?v=1",
+      "duroHeel": "assets/foto/court-ardiles-ad2-5/10.webp?v=1",
+      "duroForefoot": "assets/foto/court-ardiles-ad2-5/11.webp?v=1",
+      "instep": "assets/foto/court-ardiles-ad2-5/14.webp?v=1",
+      "lebarBall": "assets/foto/court-ardiles-ad2-5/15.webp?v=1",
+      "lebarToe": "assets/foto/court-ardiles-ad2-5/16.webp?v=1",
+      "lebarHeel": "assets/foto/court-ardiles-ad2-5/17.webp?v=1",
+      "platform": "assets/foto/court-ardiles-ad2-5/18.webp?v=1",
+      "platformHeel": "assets/foto/court-ardiles-ad2-5/19.webp?v=1"
+    }
+  },
+  "court-aza-ad3-4": {
+    "utama": "assets/foto/court-aza-ad3-4/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/court-aza-ad3-4/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Toe cap / area toe drag & Lateral sidewall (sisi luar forefoot) setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-aza-ad3-4/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-aza-ad3-4/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot medial (titik pivot) setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/court-aza-ad3-4/01.webp?v=1",
+      "assets/foto/court-aza-ad3-4/02.webp?v=1",
+      "assets/foto/court-aza-ad3-4/03.webp?v=1",
+      "assets/foto/court-aza-ad3-4/04.webp?v=1",
+      "assets/foto/court-aza-ad3-4/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/court-aza-ad3-4/06.webp?v=1",
+      "stackHeel": "assets/foto/court-aza-ad3-4/12.webp?v=1",
+      "stackToe": "assets/foto/court-aza-ad3-4/13.webp?v=1",
+      "duroHeel": "assets/foto/court-aza-ad3-4/10.webp?v=1",
+      "duroForefoot": "assets/foto/court-aza-ad3-4/11.webp?v=1",
+      "instep": "assets/foto/court-aza-ad3-4/14.webp?v=1",
+      "lebarBall": "assets/foto/court-aza-ad3-4/15.webp?v=1",
+      "lebarToe": "assets/foto/court-aza-ad3-4/16.webp?v=1",
+      "lebarHeel": "assets/foto/court-aza-ad3-4/17.webp?v=1",
+      "platform": "assets/foto/court-aza-ad3-4/18.webp?v=1",
+      "platformHeel": "assets/foto/court-aza-ad3-4/19.webp?v=1"
+    }
+  },
+  "court-ballerbro-x-beast-3": {
+    "utama": "assets/foto/court-ballerbro-x-beast-3/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/court-ballerbro-x-beast-3/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Toe cap / area toe drag setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-ballerbro-x-beast-3/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/court-ballerbro-x-beast-3/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole  setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/court-ballerbro-x-beast-3/01.webp?v=1",
+      "assets/foto/court-ballerbro-x-beast-3/02.webp?v=1",
+      "assets/foto/court-ballerbro-x-beast-3/03.webp?v=1",
+      "assets/foto/court-ballerbro-x-beast-3/04.webp?v=1",
+      "assets/foto/court-ballerbro-x-beast-3/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/court-ballerbro-x-beast-3/06.webp?v=1",
+      "stackHeel": "assets/foto/court-ballerbro-x-beast-3/12.webp?v=1",
+      "stackToe": "assets/foto/court-ballerbro-x-beast-3/13.webp?v=1",
+      "duroHeel": "assets/foto/court-ballerbro-x-beast-3/10.webp?v=1",
+      "duroForefoot": "assets/foto/court-ballerbro-x-beast-3/11.webp?v=1",
+      "instep": "assets/foto/court-ballerbro-x-beast-3/14.webp?v=1",
+      "lebarBall": "assets/foto/court-ballerbro-x-beast-3/15.webp?v=1",
+      "lebarToe": "assets/foto/court-ballerbro-x-beast-3/16.webp?v=1",
+      "lebarHeel": "assets/foto/court-ballerbro-x-beast-3/17.webp?v=1",
+      "platform": "assets/foto/court-ballerbro-x-beast-3/18.webp?v=1",
+      "platformHeel": "assets/foto/court-ballerbro-x-beast-3/19.webp?v=1"
     }
   }
 }

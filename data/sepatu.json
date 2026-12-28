@@ -4393,13 +4393,13 @@
   },
   {
    "id": "court-ballerbro-x-beast-3",
-   "tab": "Ballerbro X-Beast",
+   "tab": "BALLERBRO_BB X-BEAST",
    "kategori": "Court",
    "brand": "Ballerbro",
    "model": "X-Beast",
    "subtipe": "Basket indoor",
    "size": "42",
-   "harga": "",
+   "harga": "Rp521.700",
    "tanggal": "",
    "tester": "",
    "skor": 8.2,
@@ -4408,7 +4408,7 @@
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.7,
+     "skor": 7.8,
      "bobot": "25%"
     },
     {
@@ -4420,7 +4420,7 @@
     {
      "nama": "Fit & lockdown",
      "kelas": "Very Good",
-     "skor": 8.5,
+     "skor": 8.1,
      "bobot": "10%"
     },
     {
@@ -4432,7 +4432,7 @@
     {
      "nama": "Main",
      "kelas": "Very Good",
-     "skor": 8.6,
+     "skor": 8.5,
      "bobot": "35%"
     }
    ],
@@ -4446,52 +4446,69 @@
     "midsoleForefoot": 16.0,
     "materialMidsole": "TPU / eTPU (Boost-type)",
     "stackHeel": 31.7,
-    "stackToe": null,
+    "stackToe": 18.5,
     "drop": 13.2,
+    "kelasDrop": "Very high",
     "upperSkor": 6.2,
-    "outsoleSkor": 6.5,
+    "outsoleSkor": 6.8,
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "gripDebu": "High",
+    "gripLapangan": "High",
+    "sizing": "True to size",
+    "insole": 274.7,
+    "instep": 79.9,
+    "kelasInstep": "High",
+    "lebarBall": 104.0,
+    "kelasLebar": "Wide",
+    "lebarToe": 74.2,
+    "kelasToe": "Narrow",
+    "lebarHeel": 76.0,
+    "platform": 118.3,
+    "platformHeel": 95.6,
+    "platformVsUpper": "Wider",
+    "rasioPlatform": 1.14,
+    "collar": "Low cut"
    },
-   "klaim": "",
+   "klaim": "Wide fit, midsole ETPU foam + TPU shank plate, outsole herringbone",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=mdbdHilRZtM",
    "_urut": 62,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "court-aza-ad3-4",
-   "tab": "AZA AD3",
+   "tab": "AZA_AD3",
    "kategori": "Court",
    "brand": "AZA",
    "model": "AD3",
    "subtipe": "Basket indoor",
    "size": "42",
-   "harga": "",
+   "harga": "Rp789.000",
    "tanggal": "",
    "tester": "Tama, Ify",
-   "skor": 7.9,
-   "verdict": "Good",
+   "skor": 8.0,
+   "verdict": "Very Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.0,
+     "skor": 7.1,
      "bobot": "25%"
     },
     {
      "nama": "Konstruksi",
      "kelas": "Very Good",
-     "skor": 8.3,
+     "skor": 8.2,
      "bobot": "25%"
     },
     {
      "nama": "Fit & lockdown",
      "kelas": "Good",
-     "skor": 7.0,
+     "skor": 7.9,
      "bobot": "10%"
     },
     {
@@ -4519,23 +4536,38 @@
     "stackHeel": 29.1,
     "stackToe": 16.5,
     "drop": 12.6,
-    "upperSkor": 5.4,
+    "kelasDrop": "Very high",
+    "upperSkor": 5.6,
     "outsoleSkor": 9.0,
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
-    "gripBasah": "",
-    "sizing": ""
+    "gripLapangan": "High",
+    "sizing": "True to size",
+    "insole": 268.2,
+    "instep": 83.9,
+    "kelasInstep": "High",
+    "lebarBall": 99.3,
+    "kelasLebar": "Regular",
+    "lebarToe": 81.8,
+    "kelasToe": "Regular",
+    "lebarHeel": 76.5,
+    "platform": 113.9,
+    "platformHeel": 95.9,
+    "platformVsUpper": "Wider",
+    "rasioPlatform": 1.15,
+    "collar": "Low cut"
    },
-   "klaim": "",
+   "klaim": "Exoskeleton cage (overlay sintetis/CPU), CPU quarter outrigger, multi-density midsole, dual-density insole",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=6zhzpmNEcSk",
    "_urut": 63,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "court-ardiles-ad2-5",
-   "tab": "Ardiles AD2",
+   "tab": "ARDILES_AD2",
    "kategori": "Court",
    "brand": "Ardiles",
    "model": "AD2",
@@ -4544,8 +4576,8 @@
    "harga": "",
    "tanggal": "",
    "tester": "Tema",
-   "skor": 8.0,
-   "verdict": "Very Good",
+   "skor": 7.9,
+   "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
@@ -4562,7 +4594,7 @@
     {
      "nama": "Fit & lockdown",
      "kelas": "Very Good",
-     "skor": 8.5,
+     "skor": 8.3,
      "bobot": "10%"
     },
     {
@@ -4573,8 +4605,8 @@
     },
     {
      "nama": "Main",
-     "kelas": "Very Good",
-     "skor": 8.3,
+     "kelas": "Good",
+     "skor": 8.0,
      "bobot": "35%"
     }
    ],
@@ -4586,23 +4618,37 @@
     "reboundToe": 39.6,
     "midsoleHeel": 23.0,
     "midsoleForefoot": 21.5,
-    "materialMidsole": "",
     "stackHeel": 25.0,
     "stackToe": 12.5,
     "drop": 12.5,
+    "kelasDrop": "Very high",
     "upperSkor": 6.3,
     "outsoleSkor": 7.5,
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
-    "gripBasah": "",
-    "sizing": ""
+    "gripLapangan": "High",
+    "sizing": "True to size",
+    "insole": 285.4,
+    "instep": 81.4,
+    "kelasInstep": "High",
+    "lebarBall": 101.4,
+    "kelasLebar": "Wide",
+    "lebarToe": 82.5,
+    "kelasToe": "Regular",
+    "lebarHeel": 75.0,
+    "platform": 116.2,
+    "platformHeel": 91.3,
+    "platformVsUpper": "Wider",
+    "rasioPlatform": 1.15,
+    "collar": "Low cut"
    },
-   "klaim": "",
+   "klaim": "On-fit upper + solid foam, guard lock system (heel), hardboard shank, power shock insole, ultra grip clear rubber, cooling system",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 64,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "women-axel-shoe-co-femme-slip-on-loafer-in-black-calf-2",

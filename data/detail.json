@@ -18547,6 +18547,24 @@
 },
 "dropToeLabel": "Forefoot",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered mesh + Synthetic leather / PU"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered mesh + Synthetic leather / PU"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered mesh + Synthetic leather / PU"
+}
+],
 "dremel": [
 {
 "bagian": "Vamp",
@@ -18568,26 +18586,11 @@
 ],
 "lining": {
 "material": "Mesh",
-"hasil": "Bolong/sobek detik ke-8"
+"hasil": "Bolong/sobek detik ke-8",
+"kualitas": "Fair"
 },
-"bagian": [
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric/Mesh"
-}
-]
+"panel": "Fuse overlay",
+"panelMaterial": "PU leather"
 },
 "outsole": {
 "dremel": [
@@ -18603,7 +18606,24 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "Firm"
+"info": [
+{
+"label": "Pola",
+"hasil": "Herringbone multi-arah"
+},
+{
+"label": "Static tilt test",
+"hasil": "Edge good (langsung tahan)"
+},
+{
+"label": "Bentuk tepi sole",
+"hasil": "Tajam (sharp)"
+},
+{
+"label": "Kondisi coverage",
+"hasil": "Rubber flush / lainnya"
+}
+]
 },
 "midsole": {
 "material": [
@@ -18613,12 +18633,17 @@
 "forefoot": 16.0,
 "kelasHeel": "Soft",
 "kelasForefoot": "Soft",
-"plate": "Plastic (shanks)",
-"selisih": 0.5
+"selisih": 0.5,
+"tipe": "Single density"
 },
 "traction": [
 {
 "kondisi": "keramik kering",
+"hasil": "High (nge-grip)",
+"level": "High"
+},
+{
+"kondisi": "keramik berdebu (indoor)",
 "hasil": "High (nge-grip)",
 "level": "High"
 },
@@ -18647,6 +18672,10 @@
 "hasil": "Di area ball (natural)"
 },
 {
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang"
+},
+{
 "label": "Tekan sidewall lateral forefoot",
 "hasil": "Menahan cukup"
 },
@@ -18657,6 +18686,10 @@
 {
 "label": "Plate",
 "hasil": "Tidak ada"
+},
+{
+"label": "Ada ankle strap / velcro?",
+"hasil": "Tidak"
 },
 {
 "label": "Kualitas jahitan",
@@ -18671,14 +18704,82 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Oval"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Sidewall lateral (ditekan)",
+"hasil": "Menahan cukup",
+"skor": 7.0
+},
+{
+"label": "Shank",
+"hasil": "TPU / plastik shank"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Ankle strap / velcro",
+"hasil": "Tidak"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 3.1,
+"tebalToe": 3.1,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
 "wear": [
 {
 "label": "Heel slip",
 "hasil": "Tidak ada"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
 },
 {
 "label": "Tekanan tali / vamp",
@@ -18697,6 +18798,18 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -18709,16 +18822,40 @@
 "hasil": "Terkontrol"
 },
 {
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
 "label": "Landing setelah lompat",
 "hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
+"hasil": "Tidak ada keluhan"
 },
 {
 "label": "Grip saat start / stop & cut",
 "hasil": "High (nge-grip)"
 },
 {
+"label": "Saat pivot / putar badan",
+"hasil": "Mulus"
+},
+{
 "label": "Lean push test 30°",
 "hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
 },
 {
 "label": "Defensive slide 5x kiri-kanan",
@@ -18739,6 +18876,143 @@
 {
 "label": "Respons midsole saat main",
 "hasil": "Balanced (natural)"
+},
+{
+"label": "First step / akselerasi (opsional)",
+"hasil": "Cepat & responsif"
+},
+{
+"label": "Court feel",
+"hasil": "Seimbang"
+}
+],
+"wearGrup": [
+{
+"judul": "Fit & lockdown · pemanasan, jalan, lari kecil, cut pelan",
+"item": [
+{
+"label": "Heel slip",
+"hasil": "Tidak ada"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
+},
+{
+"label": "Tekanan tali / vamp",
+"hasil": "Hotspot / lace bite"
+},
+{
+"label": "Fit toe box",
+"hasil": "Lega"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+}
+]
+},
+{
+"judul": "Jalan · berdiri & jalan santai",
+"item": [
+{
+"label": "Berdiri diam lama",
+"hasil": "Nyaman"
+},
+{
+"label": "Rasa saat jalan (gait)",
+"hasil": "Stabil"
+},
+{
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+}
+]
+},
+{
+"judul": "Main · minimal 1 sesi main / drill di lapangan",
+"item": [
+{
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
+"label": "Landing setelah lompat",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
+"hasil": "Tidak ada keluhan"
+},
+{
+"label": "Grip saat start / stop & cut",
+"hasil": "High (nge-grip)"
+},
+{
+"label": "Saat pivot / putar badan",
+"hasil": "Mulus"
+},
+{
+"label": "Lean push test 30°",
+"hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
+},
+{
+"label": "Defensive slide 5x kiri-kanan",
+"hasil": "Langsung terkunci, kaki tidak spill"
+},
+{
+"label": "Sprint-stop & crossover",
+"hasil": "Stabil, tidak collapse / delay"
+},
+{
+"label": "Koreksi ankle saat landing / cut",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rasa mau keseleo (rollover)",
+"hasil": "Tidak ada"
+},
+{
+"label": "Respons midsole saat main",
+"hasil": "Balanced (natural)"
+},
+{
+"label": "First step / akselerasi (opsional)",
+"hasil": "Cepat & responsif"
+},
+{
+"label": "Court feel",
+"hasil": "Seimbang"
+}
+]
 }
 ],
 "bonding": [
@@ -18750,58 +19024,27 @@
 "catatan": {
 "insight": "Migrasi dari Form Bedah Basketball lama. Kategori diasumsikan Basket indoor (ganti kalau perlu). Item wear test yang tidak ada di data lama dibiarkan kosong."
 },
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "274.7 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "79.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "104.0 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "74.2 mm"
-}
-],
 "sumber": [
-"Form baru: Ballerbro X-Beast",
-"Form lama: Ballerbro x-beast"
-]
+"Form baru: BALLERBRO_BB X-BEAST"
+],
+"posisi": [
+{
+"posisi": "Guard (PG / SG)",
+"skor": 8.2
+},
+{
+"posisi": "Wing (SF)",
+"skor": 8.2
+},
+{
+"posisi": "Big (PF / C)",
+"skor": 8.1
+}
+],
+"cocok": "Guard (PG / SG) / Wing (SF)",
+"profilMain": {},
+"courtFeel": "",
+"pembuka": "X-Beast adalah sepatu basket dari Ballerbro yang paling ringan di antara sepatu basket yang kami tes, dengan rebound forefoot tertinggi. Bobotnya 352,9 g, dan midsole eTPU-nya memantul tinggi: rebound heel 52,4% dan forefoot 54,2%, dengan kekerasan soft (15,5 HA). Grip-nya high di semua permukaan yang kami tes, dari keramik kering, berdebu, sampai basah, juga di lapangan asli. Saat main, landing terasa lembut, first step cepat, pivot mulus, dan tidak ada koreksi ankle. Kekurangan terbesarnya di daya tahan: outsole aus 3 mm dari tebal 3,5 mm setelah dremel (sisa 14%), mesh vamp jebol sedikit, dan lining bolong di detik ke-8. Forefoot-nya lebar (104 mm) tapi toe box tergolong sempit (74,2 mm), dan tester merasakan lace bite di area tali. Dengan harga Rp521.700, X-Beast pas buat guard dan wing yang cari sepatu ringan dan empuk untuk lapangan indoor, bukan untuk lapangan outdoor yang cepat mengikis karet."
 },
 "court-aza-ad3-4": {
 "dropHeel": {
@@ -18848,17 +19091,47 @@
 },
 "dropToeLabel": "Forefoot",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered mesh + Synthetic/TPU"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered mesh + Synthetic/TPU"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered mesh + Synthetic/TPU"
+}
+],
 "dremel": [
 {
 "bagian": "Vamp",
 "material": "Engineered mesh",
 "sebelum": 1.8,
+"setelah": 0.0,
+"terkikis": 1.8,
 "hasil": "Bolong/sobek detik ke-9",
 "skor": 5.5,
 "kualitas": "Fair"
 },
 {
-"bagian": "Overlay/reinforcement",
+"bagian": "Toe cap / area toe drag",
+"material": "TPU film / Fuse / no-sew overlay",
+"sebelum": 2.3,
+"setelah": 1.1,
+"terkikis": 1.2,
+"hasil": "Rusak tapi tidak bolong/sobek",
+"skor": 7.0,
+"kualitas": "Good"
+},
+{
+"bagian": "Lateral sidewall (sisi luar forefoot)",
 "material": "TPU cage / frame",
 "hasil": "Rusak tapi tidak bolong/sobek",
 "skor": 7.0,
@@ -18867,35 +19140,16 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-5"
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Engineered mesh with TPu overlay"
-},
-{
-"bagian": "Vamp",
-"material": "engineered mesh"
-},
-{
-"bagian": "Quarter",
-"material": "engineered mesh"
-},
-{
-"bagian": "Lidah",
-"material": "engineered mesh"
-},
-{
-"bagian": "Lining",
-"material": "fabric"
-}
-],
-"burn": "No Leather"
+"panel": "Fuse Overlay",
+"panelMaterial": "TPU"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot medial (titik pivot)",
 "material": "Karet solid (solid rubber)",
 "sebelum": 3.3,
 "setelah": 1.9,
@@ -18907,7 +19161,40 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "Very Firm"
+"info": [
+{
+"label": "Pola",
+"hasil": "Pivot point (pola lingkaran di forefoot)"
+},
+{
+"label": "Non-marking",
+"hasil": "Ya (tidak berbekas)"
+},
+{
+"label": "Static tilt test",
+"hasil": "Edge good (langsung tahan)"
+},
+{
+"label": "Rubber reach lateral",
+"hasil": "Naik ke samping (wrap)"
+},
+{
+"label": "Lebar outrigger",
+"hasil": "5-8 mm"
+},
+{
+"label": "Foam di tepi sole",
+"hasil": "Foam sebagian tertutup"
+},
+{
+"label": "Bentuk tepi sole",
+"hasil": "Tajam (sharp)"
+},
+{
+"label": "Kondisi coverage",
+"hasil": "Rubber wrap + outrigger 5-8 mm"
+}
+]
 },
 "midsole": {
 "material": [
@@ -18917,7 +19204,8 @@
 "forefoot": 15.5,
 "kelasHeel": "Soft",
 "kelasForefoot": "Soft",
-"selisih": 2.0
+"selisih": 2.0,
+"tipe": "Single density"
 },
 "traction": [
 {
@@ -18945,8 +19233,20 @@
 "hasil": "Di area ball (natural)"
 },
 {
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang"
+},
+{
 "label": "Tekan sidewall lateral forefoot",
 "hasil": "Menahan kuat (upper tidak melipat)"
+},
+{
+"label": "Ada outrigger?",
+"hasil": "Ya"
+},
+{
+"label": "Midsole naik ke sidewall (wrap / cupping)?",
+"hasil": "Ya"
 },
 {
 "label": "Shank / stability element",
@@ -18955,6 +19255,10 @@
 {
 "label": "Plate",
 "hasil": "Tidak ada"
+},
+{
+"label": "Ada ankle strap / velcro?",
+"hasil": "Tidak"
 },
 {
 "label": "Kualitas jahitan",
@@ -18969,14 +19273,118 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Oval"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh + heel seat dalam & mengunci",
+"skor": 9.0
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 7.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Sidewall lateral (ditekan)",
+"hasil": "Menahan kuat (upper tidak melipat)",
+"skor": 8.5
+},
+{
+"label": "Outrigger",
+"hasil": "Ya"
+},
+{
+"label": "Midsole wrap / cupping",
+"hasil": "Ya"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Ankle strap / velcro",
+"hasil": "Tidak"
+}
+],
+"insole": {
+"material": "Dual-density insole (AZA)",
+"lepas": "Ya",
+"tebalHeel": 8.3,
+"tebalToe": 4.3,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
 "wear": [
 {
 "label": "Heel slip",
 "hasil": "Sesekali (jarang)"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
+},
+{
+"label": "Tekanan tali / vamp",
+"hasil": "Netral"
+},
+{
+"label": "Fit toe box",
+"hasil": "Pas"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Agak terbatas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 },
 {
 "label": "Berdiri diam lama",
@@ -18987,7 +19395,31 @@
 "hasil": "Stabil"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
 "label": "Kondisi kaki setelah jalan",
+"hasil": "Tidak ada keluhan"
+},
+{
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
+"label": "Landing setelah lompat",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
 "hasil": "Tidak ada keluhan"
 },
 {
@@ -18995,8 +19427,16 @@
 "hasil": "High (nge-grip)"
 },
 {
+"label": "Saat pivot / putar badan",
+"hasil": "Mulus"
+},
+{
 "label": "Lean push test 30°",
 "hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
 },
 {
 "label": "Defensive slide 5x kiri-kanan",
@@ -19020,7 +19460,136 @@
 },
 {
 "label": "Skala court feel vs proteksi (1-10)",
-"hasil": "8"
+"hasil": "8 / 10"
+}
+],
+"wearGrup": [
+{
+"judul": "Fit & lockdown · pemanasan, jalan, lari kecil, cut pelan",
+"item": [
+{
+"label": "Heel slip",
+"hasil": "Sesekali (jarang)"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
+},
+{
+"label": "Tekanan tali / vamp",
+"hasil": "Netral"
+},
+{
+"label": "Fit toe box",
+"hasil": "Pas"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Agak terbatas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+}
+]
+},
+{
+"judul": "Jalan · berdiri & jalan santai",
+"item": [
+{
+"label": "Berdiri diam lama",
+"hasil": "Nyaman"
+},
+{
+"label": "Rasa saat jalan (gait)",
+"hasil": "Stabil"
+},
+{
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
+"label": "Kondisi kaki setelah jalan",
+"hasil": "Tidak ada keluhan"
+}
+]
+},
+{
+"judul": "Main · minimal 1 sesi main / drill di lapangan",
+"item": [
+{
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
+"label": "Landing setelah lompat",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
+"hasil": "Tidak ada keluhan"
+},
+{
+"label": "Grip saat start / stop & cut",
+"hasil": "High (nge-grip)"
+},
+{
+"label": "Saat pivot / putar badan",
+"hasil": "Mulus"
+},
+{
+"label": "Lean push test 30°",
+"hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
+},
+{
+"label": "Defensive slide 5x kiri-kanan",
+"hasil": "Langsung terkunci, kaki tidak spill"
+},
+{
+"label": "Sprint-stop & crossover",
+"hasil": "Stabil, tidak collapse / delay"
+},
+{
+"label": "Koreksi ankle saat landing / cut",
+"hasil": "Jelas (pronounced)"
+},
+{
+"label": "Rasa mau keseleo (rollover)",
+"hasil": "Tidak ada"
+},
+{
+"label": "Respons midsole saat main",
+"hasil": "Quick explosive (cepat memantul)"
+},
+{
+"label": "Skala court feel vs proteksi (1-10)",
+"hasil": "8 / 10"
+}
+]
 }
 ],
 "bonding": [
@@ -19032,59 +19601,27 @@
 "catatan": {
 "insight": "Migrasi dari Form Bedah Basketball lama. Kategori diasumsikan Basket indoor (ganti kalau perlu). Item wear test yang tidak ada di data lama dibiarkan kosong."
 },
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "268.2 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "83.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "99.3 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "81.8 mm"
-}
-],
 "sumber": [
-"Form baru: AZA AD3",
-"Form lama: AZA AD 3",
-"Form lama: AZA AD3"
-]
+"Form baru: AZA_AD3"
+],
+"posisi": [
+{
+"posisi": "Guard (PG / SG)",
+"skor": 8.0
+},
+{
+"posisi": "Wing (SF)",
+"skor": 8.0
+},
+{
+"posisi": "Big (PF / C)",
+"skor": 7.9
+}
+],
+"cocok": "Guard (PG / SG) / Wing (SF)",
+"profilMain": {},
+"courtFeel": "8",
+"pembuka": "AD3 adalah sepatu basket indoor dari AZA yang kuat di grip dan stabilitas lateral. Karet solidnya bermotif pivot point, cuma aus 42% setelah dremel, dan grip-nya high di keramik maupun lapangan. Karet outsole naik ke samping dengan outrigger 5-8 mm, midsole membungkus sisi kaki, dan sidewall lateral menahan kuat saat ditekan, jadi pivot terasa mulus dan defensive slide langsung terkunci. Midsole EVA-nya masuk kelas soft (17,5 HA di heel) dan terasa cepat memantul saat main, walau angka rebound-nya 40,4% di heel. Kelemahannya ada di upper dan bobot: mesh vamp bolong di detik ke-9 tes dremel, lining bolong di detik ke-5, dan bobotnya 447,3 g. Tester juga merasakan heel slip sesekali, ruang jari agak terbatas, dan pergelangan perlu banyak koreksi saat landing. Dengan harga Rp789.000, AD3 paling cocok untuk guard dan wing yang main di lapangan indoor dan mengutamakan grip serta stabilitas."
 },
 "court-ardiles-ad2-5": {
 "dropHeel": {
@@ -19131,6 +19668,20 @@
 },
 "dropToeLabel": "Forefoot",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered mesh + Synthetic/TPU"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered mesh + Synthetic/TPU"
+}
+],
 "dremel": [
 {
 "bagian": "Quarter",
@@ -19145,42 +19696,26 @@
 {
 "bagian": "Vamp",
 "material": "TPU film / Fuse / no-sew overlay",
+"sebelum": 2.0,
+"setelah": 1.5,
+"terkikis": 0.5,
 "hasil": "Sedikit rusak",
 "skor": 8.0,
 "kualitas": "Very Good"
 }
 ],
 "lining": {
-"material": "Tricot",
-"hasil": "Bolong/sobek detik ke-5"
+"material": "Textile / kain",
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "engineered mesh"
-},
-{
-"bagian": "Vamp",
-"material": "tpu film"
-},
-{
-"bagian": "Quarter",
-"material": "engieered mesh and TPU film"
-},
-{
-"bagian": "Lidah",
-"material": "engineered mesh with padding"
-},
-{
-"bagian": "Lining",
-"material": "Tricot"
-}
-],
-"burn": "No Leather"
+"panel": "Fuse overlay",
+"panelMaterial": "TPU"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot lateral",
 "material": "Karet solid (solid rubber)",
 "sebelum": 4.1,
 "setelah": 2.5,
@@ -19192,14 +19727,48 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "Firm"
+"info": [
+{
+"label": "Pola",
+"hasil": "Herringbone multi-arah"
+},
+{
+"label": "Non-marking",
+"hasil": "Ya (tidak berbekas)"
+},
+{
+"label": "Static tilt test",
+"hasil": "Edge good (langsung tahan)"
+},
+{
+"label": "Rubber reach lateral",
+"hasil": "Hanya di bawah (flush)"
+},
+{
+"label": "Lebar outrigger",
+"hasil": "< 5 mm"
+},
+{
+"label": "Foam di tepi sole",
+"hasil": "Foam terbuka (exposed)"
+},
+{
+"label": "Bentuk tepi sole",
+"hasil": "Tajam (sharp)"
+},
+{
+"label": "Kondisi coverage",
+"hasil": "Foam exposed"
+}
+]
 },
 "midsole": {
 "heel": 23.0,
 "forefoot": 21.5,
 "kelasHeel": "Firm",
 "kelasForefoot": "Balanced",
-"selisih": 1.5
+"selisih": 1.5,
+"tipe": "Single density"
 },
 "traction": [
 {
@@ -19227,8 +19796,16 @@
 "hasil": "Di area ball (natural)"
 },
 {
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang"
+},
+{
 "label": "Tekan sidewall lateral forefoot",
 "hasil": "Menahan cukup"
+},
+{
+"label": "Midsole naik ke sidewall (wrap / cupping)?",
+"hasil": "Tidak"
 },
 {
 "label": "Shank / stability element",
@@ -19237,6 +19814,10 @@
 {
 "label": "Plate",
 "hasil": "Tidak ada"
+},
+{
+"label": "Ada ankle strap / velcro?",
+"hasil": "Ya"
 },
 {
 "label": "Kualitas jahitan",
@@ -19251,14 +19832,104 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
 "label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
+}
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh + heel seat dalam & mengunci",
+"skor": 9.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Sidewall lateral (ditekan)",
+"hasil": "Menahan cukup",
+"skor": 7.0
+},
+{
+"label": "Midsole wrap / cupping",
+"hasil": "Tidak"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Ankle strap / velcro",
 "hasil": "Ya"
 }
 ],
+"insole": {
+"material": "Power Shock insole (Ardiles)",
+"lepas": "Tidak",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
 "wear": [
 {
 "label": "Heel slip",
 "hasil": "Tidak ada"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
+},
+{
+"label": "Fit toe box",
+"hasil": "Lega"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 },
 {
 "label": "Berdiri diam lama",
@@ -19269,12 +19940,48 @@
 "hasil": "Stabil"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
+"label": "Kondisi kaki setelah jalan",
+"hasil": "Tidak ada keluhan"
+},
+{
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
+"label": "Landing setelah lompat",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
+"hasil": "Tidak ada keluhan"
+},
+{
 "label": "Grip saat start / stop & cut",
 "hasil": "High (nge-grip)"
 },
 {
+"label": "Saat pivot / putar badan",
+"hasil": "Agak lengket"
+},
+{
 "label": "Lean push test 30°",
 "hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
 },
 {
 "label": "Defensive slide 5x kiri-kanan",
@@ -19297,8 +20004,169 @@
 "hasil": "Balanced (natural)"
 },
 {
+"label": "First step / akselerasi (opsional)",
+"hasil": "Biasa"
+},
+{
+"label": "Court feel",
+"hasil": "Seimbang"
+},
+{
 "label": "Skala court feel vs proteksi (1-10)",
-"hasil": "8"
+"hasil": "8 / 10"
+},
+{
+"label": "Kondisi kaki setelah main",
+"hasil": "Pegal ringan"
+},
+{
+"label": "Area pegal / lecet",
+"hasil": "Tidak ada"
+},
+{
+"label": "Breathability",
+"hasil": "Biasa"
+}
+],
+"wearGrup": [
+{
+"judul": "Fit & lockdown · pemanasan, jalan, lari kecil, cut pelan",
+"item": [
+{
+"label": "Heel slip",
+"hasil": "Tidak ada"
+},
+{
+"label": "Lockdown midfoot",
+"hasil": "Terkunci rapat"
+},
+{
+"label": "Fit toe box",
+"hasil": "Lega"
+},
+{
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Collar & pergelangan",
+"hasil": "Nyaman, tidak menggesek"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+}
+]
+},
+{
+"judul": "Jalan · berdiri & jalan santai",
+"item": [
+{
+"label": "Berdiri diam lama",
+"hasil": "Nyaman"
+},
+{
+"label": "Rasa saat jalan (gait)",
+"hasil": "Stabil"
+},
+{
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
+"label": "Kondisi kaki setelah jalan",
+"hasil": "Tidak ada keluhan"
+}
+]
+},
+{
+"judul": "Main · minimal 1 sesi main / drill di lapangan",
+"item": [
+{
+"label": "Durasi main",
+"hasil": "60-90 menit"
+},
+{
+"label": "Permukaan lapangan",
+"hasil": "Vinyl / PU sintetis (indoor)"
+},
+{
+"label": "Kondisi lapangan saat tes",
+"hasil": "Bersih"
+},
+{
+"label": "Landing setelah lompat",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Setelah lompat berulang",
+"hasil": "Tidak ada keluhan"
+},
+{
+"label": "Grip saat start / stop & cut",
+"hasil": "High (nge-grip)"
+},
+{
+"label": "Saat pivot / putar badan",
+"hasil": "Agak lengket"
+},
+{
+"label": "Lean push test 30°",
+"hasil": "Instant stop"
+},
+{
+"label": "Lap sol karena debu",
+"hasil": "Sesekali"
+},
+{
+"label": "Defensive slide 5x kiri-kanan",
+"hasil": "Langsung terkunci, kaki tidak spill"
+},
+{
+"label": "Sprint-stop & crossover",
+"hasil": "Stabil, tidak collapse / delay"
+},
+{
+"label": "Koreksi ankle saat landing / cut",
+"hasil": "Ringan (mild)"
+},
+{
+"label": "Rasa mau keseleo (rollover)",
+"hasil": "Tidak ada"
+},
+{
+"label": "Respons midsole saat main",
+"hasil": "Balanced (natural)"
+},
+{
+"label": "First step / akselerasi (opsional)",
+"hasil": "Biasa"
+},
+{
+"label": "Court feel",
+"hasil": "Seimbang"
+},
+{
+"label": "Skala court feel vs proteksi (1-10)",
+"hasil": "8 / 10"
+},
+{
+"label": "Kondisi kaki setelah main",
+"hasil": "Pegal ringan"
+},
+{
+"label": "Area pegal / lecet",
+"hasil": "Tidak ada"
+},
+{
+"label": "Breathability",
+"hasil": "Biasa"
+}
+]
 }
 ],
 "bonding": [
@@ -19310,60 +20178,27 @@
 "catatan": {
 "insight": "Migrasi dari Form Bedah Basketball lama. Kategori diasumsikan Basket indoor (ganti kalau perlu). Item wear test yang tidak ada di data lama dibiarkan kosong."
 },
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "285.4 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "81.4 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "101.4 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "82.5 mm"
-}
-],
 "sumber": [
-"Form baru: Ardiles AD2",
-"Form baru (tab tambahan): AZA AD2",
-"Form lama: Ardiles AD 2",
-"Form lama: AZA AD2"
-]
+"Form baru: ARDILES_AD2"
+],
+"posisi": [
+{
+"posisi": "Guard (PG / SG)",
+"skor": 7.9
+},
+{
+"posisi": "Wing (SF)",
+"skor": 7.9
+},
+{
+"posisi": "Big (PF / C)",
+"skor": 7.9
+}
+],
+"cocok": "Guard (PG / SG) / Wing (SF) / Big (PF / C)",
+"profilMain": {},
+"courtFeel": "8",
+"pembuka": "AD2 adalah sepatu basket indoor dari Ardiles yang unggul di stabilitas dan fit, bukan di bantalan. Bobotnya 381,4 g, lebih ringan dari AD3 dan Kai 3, dan platform forefoot-nya 1,15x lebih lebar dari upper, jadi kaki terasa mantap saat cut. Saat main, lockdown terkunci rapat, tidak ada heel slip, dan grip di lapangan langsung nahan sampai lean push berhenti instan. Midsole-nya justru yang paling keras di antara 4 sepatu basket yang kami tes (23 HA di heel) dengan rebound cuma 40,6%, jadi rasanya terkontrol tapi tidak memantul. Outsole karet solidnya awet, hanya aus 39% setelah dremel, tapi tepi sole-nya foam terbuka dan outrigger di bawah 5 mm. Lining kainnya bolong di detik ke-5 tes dremel, pivot terasa agak lengket, dan kaki pegal ringan setelah main 60-90 menit. Forefoot yang lebar (101,4 mm) dan instep tinggi bikin AD2 pas buat kaki lebar yang lebih butuh sepatu stabil ketimbang empuk."
 },
 "women-axel-shoe-co-femme-slip-on-loafer-in-black-calf-2": {
 "dropToeLabel": "Toe",
