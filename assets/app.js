@@ -195,8 +195,8 @@ const SP = {
   // ---------- artikel ----------
   async muatArtikel() {
     if (this.artikel) return this.artikel;
-    try { const d = await (await fetch('data/artikel.json', { cache: 'no-cache' })).json(); this.artikel = d.artikel || []; }
-    catch (e) { this.artikel = []; }
+    try { const d = await (await fetch('data/artikel.json', { cache: 'no-cache' })).json(); this.artikel = d.artikel || []; this.segmen = d.segmen || []; }
+    catch (e) { this.artikel = []; this.segmen = []; }
     this.artikel.sort((a, b) => String(b.tanggal).localeCompare(String(a.tanggal)));
     return this.artikel;
   },
@@ -208,13 +208,18 @@ const SP = {
   kartuArtikel(a, besar = false) {
     const e = this.esc;
     return `<a class="a-kartu ${besar ? 'besar' : ''}" href="artikel.html?id=${encodeURIComponent(a.id)}">
-      <div class="a-foto">${a.gambar ? `<img src="${e(a.gambar)}" alt="" loading="lazy">` : `<div class="a-plh"><img src="assets/logo/logo-shoepolice.png" alt=""></div>`}</div>
+      <div class="a-foto">${(a.sampul || a.gambar || a.galeri?.[0]) ? `<img src="${e(a.sampul || a.gambar || a.galeri[0])}" alt="" loading="lazy">` : `<div class="a-plh"><img src="assets/logo/logo-shoepolice.png" alt=""></div>`}</div>
       <div class="a-isi"><span class="a-kat">${e(a.kategori || 'Artikel')}</span><b>${e(a.judul)}</b>
-      <p>${e(a.ringkasan || '')}</p><small>${this.tglIndo(a.tanggal)} · ${this.menitBaca(a)} menit baca</small></div></a>`;
+      <p>${e(a.ringkasan || this.cuplikan(a))}</p><small>${e(a.author || a.penulis || 'Tim Shoe Police')} · ${this.tglIndo(a.tanggal)}</small></div></a>`;
+  },
+  cuplikan(a, n = 140) {
+    const t = (a.isi || []).find(b => b && !/^(## |- |> |!\[)/.test(b)) || '';
+    const p = t.replace(/\*\*(.+?)\*\*/g, '$1').replace(/(^|[\s(])_([^_]+?)_/g, '$1$2').replace(/\[(.+?)\]\([^)]*\)/g, '$1');
+    return p.length > n ? p.slice(0, n).replace(/\s+\S*$/, '') + '…' : p;
   },
   // isi artikel: 1 baris = 1 paragraf; "## " subjudul, "- " poin, "> " catatan, "![ket](url)" gambar
   renderIsi(baris) {
-    const e = this.esc, inline = t => e(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\[(.+?)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
+    const e = this.esc, inline = t => e(t).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|[\s(])_([^_]+?)_(?=[\s.,;:!?)]|$)/g, '$1<i>$2</i>').replace(/\[(.+?)\]\((https?:[^)\s]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>');
     let h = '', ul = false;
     (baris || []).forEach(b => {
       b = String(b);
@@ -318,7 +323,7 @@ SP.terapkan = function (f) {
     ['database.html', 'Database', 'database', 'Semua sepatu yang sudah dibedah'],
     ['finder.html', 'Cari Sepatu Cocok', 'finder', 'Jawab 6 pertanyaan, dapat 3 rekomendasi'],
     ['bandingkan.html', 'Bandingkan Sepatu', 'banding', 'Hasil lab berdampingan'],
-    ['artikel.html', 'Artikel', 'artikel', 'Hasil lab, panduan & cerita sepatu'],
+    ['artikel.html', 'Artikel', 'artikel', 'News, trivia, rekomendasi & tips sepatu'],
     ['metode.html', 'Metode Tes', 'metode', 'Cara kami membedah sepatu'],
     ['', 'Tentang Kami', ['tentang', 'konten', 'kontak'], [['tentang.html', 'Tentang Shoe Police', 'tentang'], ['konten.html', 'Konten', 'konten'], ['kontak.html', 'Kerja Sama', 'kontak']]]];
   const itemMenu = ([h, t, k, x]) => Array.isArray(x)

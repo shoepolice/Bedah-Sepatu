@@ -4,36 +4,43 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Artikel — Shoe Police</title>
-<meta name="description" content="Artikel dan hasil lab terbaru dari Shoe Police seputar dunia sepatu.">
+<meta name="description" content="News, trivia, rekomendasi, dan tips seputar dunia sepatu dari Shoe Police.">
 <link rel="icon" href="assets/logo/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=79">
+<link rel="stylesheet" href="assets/style.css?v=82">
 </head>
 <body data-hal="artikel">
 <main id="isi"><p class="kosong-info">Memuat…</p></main>
 
-<script src="assets/app.js?v=79"></script>
-<script src="assets/i18n.js?v=79"></script>
+<script src="assets/app.js?v=82"></script>
+<script src="assets/i18n.js?v=82"></script>
 <script>
 (async () => {
   const [artikel, { sepatu = [] }] = await Promise.all([SP.muatArtikel(), SP.muatData()]);
+  const segmen = SP.segmen || [];
   const el = document.getElementById('isi'), e = SP.esc;
   const prm = new URLSearchParams(location.search), id = prm.get('id');
+  const url = k => `artikel.html?kategori=${encodeURIComponent(k)}`;
+  const penulis = a => a.author || a.penulis || 'Tim Shoe Police';
 
   // ===== DAFTAR ARTIKEL =====
   if (!id) {
-    const kats = [...new Set(artikel.map(a => a.kategori).filter(Boolean))];
-    let aktif = prm.get('kategori') || '';
+    let aktif = segmen.includes(prm.get('kategori')) ? prm.get('kategori') : '';
     el.innerHTML = `<section class="hero" style="padding:34px 0"><div class="wrap"><h1>Artikel</h1>
-      <p>Hasil lab, panduan, dan cerita seputar dunia sepatu dari tim Shoe Police.</p>
+      <p>News, trivia, rekomendasi, dan tips seputar dunia sepatu dari tim Shoe Police.</p>
       <div class="tab-kat" id="tab"></div></div></section>
       <section class="wrap" style="padding:28px 0 80px"><div class="a-grid" id="grid"></div></section>`;
     const render = () => {
-      document.getElementById('tab').innerHTML = ['', ...kats].map(k => `<button data-k="${e(k)}" class="${k === aktif ? 'aktif' : ''}">${e(k || 'Semua')}</button>`).join('');
+      document.getElementById('tab').innerHTML = ['', ...segmen].map(k => {
+        const n = artikel.filter(a => !k || a.kategori === k).length;
+        return `<button data-k="${e(k)}" class="${k === aktif ? 'aktif' : ''}">${e(k || 'Semua')}<i>${n}</i></button>`;
+      }).join('');
       const l = artikel.filter(a => !aktif || a.kategori === aktif);
-      document.getElementById('grid').innerHTML = l.length ? l.map((a, i) => SP.kartuArtikel(a, i === 0 && !aktif)).join('') : '<p class="kosong-info">Belum ada artikel.</p>';
+      document.getElementById('grid').innerHTML = l.length ? l.map((a, i) => SP.kartuArtikel(a, i === 0 && !aktif)).join('')
+        : `<div class="a-kosong"><b>Belum ada artikel${aktif ? ` di segmen ${e(aktif)}` : ''}.</b><span>Artikel baru segera hadir.</span></div>`;
+      history.replaceState(null, '', aktif ? url(aktif) : 'artikel.html');
     };
     document.getElementById('tab').onclick = ev => { const b = ev.target.closest('button'); if (b) { aktif = b.dataset.k; render(); } };
     render();
@@ -44,23 +51,48 @@
   const a = artikel.find(x => x.id === id);
   if (!a) { el.innerHTML = '<p class="kosong-info">Artikel tidak ditemukan. <a href="artikel.html"><u>Lihat semua artikel</u></a></p>'; return; }
   document.title = `${a.judul} — Shoe Police`;
+  const galeri = (a.galeri && a.galeri.length ? a.galeri : a.gambar ? [a.gambar] : []).slice(0, 3);
   const terkait = (a.sepatu || []).map(i => sepatu.find(s => s.id === i)).filter(Boolean);
-  const lain = artikel.filter(x => x.id !== a.id).slice(0, 3);
+  const sekategori = artikel.filter(x => x.id !== a.id && x.kategori === a.kategori);
+  const lain = [...sekategori, ...artikel.filter(x => x.id !== a.id && x.kategori !== a.kategori)].slice(0, 8);
+  const terbaru = artikel.filter(x => x.id !== a.id).slice(0, 4);
+  const tags = [a.kategori, ...(a.tag || [])].filter(Boolean);
+  const link = location.href.split('#')[0], enc = encodeURIComponent;
   el.innerHTML = `
-    <article class="baca wrap">
-      <div class="remah"><a href="artikel.html">Artikel</a> › <a href="artikel.html?kategori=${encodeURIComponent(a.kategori || '')}">${e(a.kategori || 'Artikel')}</a></div>
-      <span class="a-kat">${e(a.kategori || 'Artikel')}</span>
-      <h1>${e(a.judul)}</h1>
-      <p class="baca-lead">${e(a.ringkasan || '')}</p>
-      <div class="baca-meta">${e(a.penulis || 'Tim Shoe Police')} · ${SP.tglIndo(a.tanggal)} · ${SP.menitBaca(a)} menit baca</div>
-      ${a.gambar ? `<figure class="baca-cover"><img src="${e(a.gambar)}" alt=""></figure>` : ''}
-      <div class="baca-isi">${SP.renderIsi(a.isi)}</div>
-      ${terkait.length ? `<div class="baca-sepatu"><h3>Sepatu di artikel ini</h3><div class="mirip">${terkait.map(s =>
-        `<a class="mini" href="sepatu.html?id=${encodeURIComponent(s.id)}">${SP.ring(s.skor, 48)}<div><b>${e(s.brand)} ${e(s.model)}</b><span>Lihat hasil lab ›</span></div></a>`).join('')}</div>
-        ${terkait.length > 1 ? `<a class="tombol gelap" style="margin-top:14px" href="bandingkan.html?ids=${terkait.map(s => s.id).join(',')}">Bandingkan ${terkait.length} sepatu ini</a>` : ''}</div>` : ''}
+    <article class="ar wrap">
+      <div class="remah"><a href="artikel.html">Artikel</a> › <a href="${url(a.kategori)}">${e(a.kategori || 'Artikel')}</a></div>
+      <header class="ar-kepala">
+        <a class="a-kat" href="${url(a.kategori)}">${e(a.kategori || 'Artikel')}</a>
+        <h1 class="ar-judul">${e(a.judul)}</h1>
+        ${a.ringkasan ? `<p class="ar-lead">${e(a.ringkasan)}</p>` : ''}
+        <div class="ar-meta"><span>Oleh <b>${e(penulis(a))}</b></span><span>${SP.tglIndo(a.tanggal).toUpperCase()}</span><span>${SP.menitBaca(a)} menit baca</span></div>
+      </header>
+      ${galeri.length ? `<figure class="ar-hero"><div class="ar-galeri n${galeri.length}">${galeri.map(g => `<img src="${e(g)}" alt="" loading="eager">`).join('')}</div>${(a.kreditGaleri || a.sumberGambar) ? `<figcaption class="ar-kredit">Foto: ${e(a.kreditGaleri || a.sumberGambar)}</figcaption>` : ''}</figure>` : ''}
+      <div class="ar-badan">
+        <aside class="ar-bagi" aria-label="Bagikan">
+          <a href="https://www.facebook.com/sharer/sharer.php?u=${enc(link)}" target="_blank" rel="noopener" aria-label="Facebook">f</a>
+          <a href="https://x.com/intent/post?url=${enc(link)}&text=${enc(a.judul)}" target="_blank" rel="noopener" aria-label="X">𝕏</a>
+          <a href="https://wa.me/?text=${enc(a.judul + ' ' + link)}" target="_blank" rel="noopener" aria-label="WhatsApp">wa</a>
+          <button type="button" id="salin" aria-label="Salin link">🔗</button>
+        </aside>
+        <div class="ar-teks">
+          <div class="baca-isi ar-isi">${SP.renderIsi(a.isi)}</div>
+          ${terkait.length ? `<div class="baca-sepatu"><h3>Sepatu di artikel ini</h3><div class="mirip">${terkait.map(s =>
+            `<a class="mini" href="sepatu.html?id=${encodeURIComponent(s.id)}">${SP.ring(s.skor, 48)}<div><b>${e(s.brand)} ${e(s.model)}</b><span>Lihat hasil lab ›</span></div></a>`).join('')}</div></div>` : ''}
+          <div class="ar-tag"><b>Baca juga:</b>${tags.map(t => `<a href="${segmen.includes(t) ? url(t) : 'artikel.html'}">${e(t)}</a>`).join('<i>|</i>')}</div>
+        </div>
+      </div>
     </article>
-    ${lain.length ? `<section class="wrap" style="padding:10px 0 80px"><div class="b-judul"><h2>Artikel lainnya</h2><a href="artikel.html">Semua artikel ›</a></div>
-      <div class="a-grid">${lain.map(x => SP.kartuArtikel(x)).join('')}</div></section>` : ''}`;
+    ${lain.length ? `<section class="ar-bawah wrap">
+      ${terbaru.length ? `<div class="ar-populer"><h2>Terbaru</h2><ol>${terbaru.map(x => `<li><a href="artikel.html?id=${encodeURIComponent(x.id)}"><span class="a-kat">${e(x.kategori)}</span><b>${e(x.judul)}</b></a></li>`).join('')}</ol></div>` : ''}
+      <div class="ar-lain"><div class="ar-lain-kepala"><h2>Artikel lainnya</h2><div class="geser-nav"><button class="bulat" data-g="-1" aria-label="Sebelumnya">←</button><button class="bulat" data-g="1" aria-label="Berikutnya">→</button></div></div>
+        <div class="ar-geser" id="geser">${lain.map(x => `<a class="ar-kartu" href="artikel.html?id=${encodeURIComponent(x.id)}">
+          <div class="a-foto">${(x.sampul || x.gambar || x.galeri?.[0]) ? `<img src="${e(x.sampul || x.gambar || x.galeri[0])}" alt="" loading="lazy">` : `<div class="a-plh"><img src="assets/logo/logo-shoepolice.png" alt=""></div>`}</div>
+          <span class="a-kat">${e(x.kategori)}</span><b>${e(x.judul)}</b><small>${SP.tglIndo(x.tanggal)}</small></a>`).join('')}</div></div>
+    </section>` : ''}`;
+  const g = document.getElementById('geser');
+  document.querySelectorAll('[data-g]').forEach(b => b.onclick = () => g.scrollBy({ left: +b.dataset.g * g.clientWidth * .8, behavior: 'smooth' }));
+  document.getElementById('salin').onclick = async ev => { try { await navigator.clipboard.writeText(link); ev.target.textContent = '✓'; setTimeout(() => ev.target.textContent = '🔗', 1500); } catch (x) {} };
 })();
 </script>
 </body>

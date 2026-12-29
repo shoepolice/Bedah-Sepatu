@@ -1,82 +1,107 @@
 {
-  "_catatan": "Tambah artikel = copy satu blok {...} paling atas, ganti isinya. Artikel diurutkan dari tanggal terbaru (format YYYY-MM-DD). Di 'isi', satu baris = satu paragraf. Awali '## ' untuk subjudul, '- ' untuk poin, '> ' untuk kutipan/catatan, dan '![keterangan](link gambar)' untuk gambar. 'sepatu' = id sepatu di database yang mau ditautkan (boleh kosong).",
-  "artikel": [
-    {
-      "id": "running-paling-membal-versi-lab",
-      "judul": "4 Sepatu Running yang Sudah Kami Bedah: Mana yang Paling Membal?",
-      "tanggal": "2026-11-13",
-      "kategori": "Hasil Lab",
-      "penulis": "Tim Shoe Police",
-      "gambar": "",
-      "ringkasan": "Adidas Hyperboost Run, Puma Deviate Pure, ASICS Novablast 6, dan Nike Vomero 18 kami uji dengan dropball yang sama. Ini hasilnya.",
-      "sepatu": ["running-adidas-hyperboost-run", "running-puma-deviate-pure", "running-asics-novablast-6", "running-nike-vomero-18"],
-      "isi": [
-        "Klaim \"responsif\" dan \"energy return\" hampir selalu ada di setiap sepatu running. Masalahnya, klaim itu sulit dibandingkan karena tiap brand pakai istilah sendiri. Jadi kami ukur dengan satu cara yang sama untuk semua sepatu: dropball test.",
-        "## Cara ujinya",
-        "Bola yang sama dijatuhkan dari ketinggian 100 cm ke area tumit (heel) dan depan (forefoot), masing-masing 5 kali. Pantulan pertama direkam slow-motion, lalu kami ambil rata-ratanya. Makin tinggi bola memantul, makin banyak energi yang dikembalikan midsole.",
-        "## Hasil di tumit (heel)",
-        "- Adidas Hyperboost Run: 56,0%",
-        "- Puma Deviate Pure: 49,8%",
-        "- ASICS Novablast 6: 43,8%",
-        "- Nike Vomero 18: 43,0%",
-        "## Hasil di depan (forefoot)",
-        "- Puma Deviate Pure: 54,8%",
-        "- Adidas Hyperboost Run: 52,2%",
-        "- ASICS Novablast 6: 49,6%",
-        "- Nike Vomero 18: 44,2%",
-        "Hyperboost Run paling membal di tumit, sedangkan Deviate Pure unggul di forefoot. Novablast 6 dan Vomero 18 ada di bawahnya, dengan Vomero yang paling kalem di kedua titik.",
-        "## Apakah makin membal berarti makin bagus?",
-        "Belum tentu. Rebound tinggi biasanya terasa \"hidup\" saat dipakai tempo atau lari cepat. Tapi untuk easy run, sebagian pelari justru lebih suka midsole yang lebih tenang dan stabil. Angka ini sebaiknya dibaca bareng skor stabilitas, kenyamanan, dan hasil wear test di halaman masing-masing sepatu.",
-        "> Catatan: ukuran sepatu yang kami tes berbeda-beda, dari EU 40,5 sampai EU 43 1/3, mengikuti ukuran kaki tester. Karena itu angka berat tidak kami bandingkan di artikel ini, sebab ukuran yang lebih besar wajar lebih berat.",
-        "Detail lengkap tiap sepatu, mulai dari berat, drop, sampai skor akhirnya, bisa kamu buka di database."
-      ]
-    },
-    {
-      "id": "kenapa-kami-dremel-sepatu",
-      "judul": "Kenapa Kami Dremel Sepatu Sampai Bolong?",
-      "tanggal": "2026-11-12",
-      "kategori": "Metode Tes",
-      "penulis": "Tim Shoe Police",
-      "gambar": "",
-      "ringkasan": "Tes dremel adalah cara cepat untuk melihat seberapa tahan upper dan outsole terhadap gesekan, tanpa harus menunggu berbulan-bulan pemakaian.",
-      "sepatu": [],
-      "isi": [
-        "Banyak sepatu mengklaim \"durable\" atau \"tahan lama\". Untuk membuktikannya lewat pemakaian, kita butuh waktu berbulan-bulan. Tes dremel memberi gambaran awal yang lebih cepat dan bisa diulang dengan cara yang sama di setiap sepatu.",
-        "## Dremel upper",
-        "Material upper dikikis pakai mata amplas grit 120 pada kecepatan 15.500 rpm, maksimal 10 detik per material. Kami ukur tebal material sebelum dan sesudah, lalu catat di detik ke berapa material mulai rusak atau bolong.",
-        "## Dremel outsole",
-        "Untuk outsole kami pakai amplas yang lebih kasar (grit 80) dengan kecepatan yang sama, maksimal 20 detik, dan tekanan dijaga tetap. Yang dinilai adalah berapa persen ketebalan karet yang hilang. Standar penilaiannya dibedakan per jenis karet, supaya outsole tipis dan tebal tetap dinilai adil.",
-        "## Apa artinya buat kamu?",
-        "Upper yang bolong cepat biasanya lebih rawan sobek di titik lipatan atau area jempol. Outsole yang cepat aus berarti sol akan lebih cepat licin dan tipis, terutama kalau sering dipakai di aspal.",
-        "> Tes dremel tidak menggantikan pemakaian nyata. Tes ini hanya alat banding: dengan alat dan cara yang sama, sepatu mana yang lebih tahan gesekan dibanding sepatu lain."
-      ]
-    },
-    {
-      "id": "cara-membaca-skor-shoe-police",
-      "judul": "Cara Membaca Skor Bedah Shoe Police",
-      "tanggal": "2026-11-11",
-      "kategori": "Panduan",
-      "penulis": "Tim Shoe Police",
-      "gambar": "",
-      "ringkasan": "Skor akhir 0–10 kami dibangun dari 4 layer: material, konstruksi, fungsi, dan kenyamanan. Begini cara membacanya.",
-      "sepatu": [],
-      "isi": [
-        "Setiap sepatu di database punya satu skor akhir dari 0 sampai 10. Skor itu tidak muncul dari kesan sekilas, tetapi gabungan dari empat layer penilaian.",
-        "## 4 layer penilaian",
-        "- Material: ketahanan upper dan outsole (tes dremel) serta respons midsole (dropball dan durometer).",
-        "- Konstruksi: kekuatan lem atau jahitan sol, kerapian jahitan dan panel, serta kontrol struktur seperti heel counter dan torsional.",
-        "- Fungsi: heel slip, stabilitas lateral, torsional saat dipakai bergerak, dan transisi dari tumit ke ujung kaki.",
-        "- Kenyamanan: fit, rasa saat berdiri lama, rasa saat berjalan, dan tingkat pegal setelah dipakai.",
-        "## Bobot berbeda per tipe sepatu",
-        "Bobot tiap layer menyesuaikan tipe sepatunya. Sepatu lifestyle, misalnya, memberi porsi lebih besar pada kenyamanan jalan. Sepatu outdoor lebih menekankan material dan konstruksi.",
-        "## Arti warna skor",
-        "- 8,5 ke atas: luar biasa",
-        "- 7,5 sampai 8,4: bagus",
-        "- 6,5 sampai 7,4: cukup",
-        "- 5 sampai 6,4: kurang",
-        "- di bawah 5: buruk",
-        "Selain skor akhir, di setiap halaman sepatu kamu juga bisa melihat posisinya dibanding rata-rata sepatu sekategori. Misalnya \"lebih ringan dari 70% sepatu running\". Bagian itu biasanya lebih berguna daripada skor akhir saja, karena kebutuhan tiap orang berbeda."
-      ]
-    }
-  ]
+ "_catatan": "Artikel diisi dari Google Doc 'ARTIKEL WEB SHOE POLICE' (1 tab = 1 segmen). Field: id, kategori (harus salah satu dari 'segmen'), tanggal (YYYY-MM-DD), judul, author, ringkasan (opsional), gambar/sampul (thumbnail kartu, opsional; 'gambar' juga tampil di atas), kreditGaleri (kredit foto atas, kalau beda dari sumberGambar), galeri (opsional, maks 3 foto di atas), isi (1 baris = 1 paragraf; '## ' subjudul, '- ' poin, '> ' catatan, '![keterangan](link gambar)' gambar), sumberGambar (ditampilkan kecil di bawah tiap gambar), tag (opsional), sepatu (id sepatu di database, opsional).",
+ "segmen": [
+  "INFO A1",
+  "NEWS",
+  "INDUSTRY FOOTWEAR",
+  "TRIVIA",
+  "REKOMENDASI",
+  "DETECTIVE SHOE",
+  "TIPS & TRICK"
+ ],
+ "artikel": [
+  {
+   "id": "nike-siapin-kejutan-buat-para-runner-di-2027",
+   "kategori": "NEWS",
+   "tanggal": "2026-12-29",
+   "judul": "Nike Siapin Kejutan Buat Para Runner di 2027",
+   "author": "Derry",
+   "galeri": [
+    "assets/artikel/nike-siapin-kejutan-buat-para-runner-di-2027/00.webp?v=1"
+   ],
+   "sumberGambar": "NIKE",
+   "isi": [
+    "Lewat showcase _World of Athletes_, Nike ngenalin deretan produk dan teknologi terbaru. Mulai dari Vaporfly 5, Vomero 19, sampai lineup trail terbaru dari ACG. Bukan cuma soal sepatu baru, ada juga sejumlah pengembangan teknologi cushioning dan material yang menarik buat ditunggu.",
+    "## Nike Vaporfly 5",
+    "![Foto: NIKE](assets/artikel/nike-siapin-kejutan-buat-para-runner-di-2027/01.webp?v=1)",
+    "Sepatu race yang dirancang untuk jarak 5K hingga half marathon. **Menggunakan Flyplate berbentuk gelombang terbaru** yang berada di antara ZoomX di bagian bawah dan ZoomX LT terbaru di bagian atas. ZoomX LT sendiri punya bobot 17% lebih ringan dibanding ZoomX biasa, dengan energy return 8% lebih tinggi.",
+    "## Nike Vomero 19",
+    "![Foto: NIKE](assets/artikel/nike-siapin-kejutan-buat-para-runner-di-2027/02.webp?v=1)",
+    "Daily trainer dengan cushioning maksimal. Menggabungkan ZoomX di bagian atas dan midsole ReactX LT terbaru di bawahnya. Bobotnya **lebih ringan dibanding Vomero 18**, tapi tetap mempertahankan stack height yang sama.",
+    "## Nike Turned Air",
+    "![Foto: NIKE](assets/artikel/nike-siapin-kejutan-buat-para-runner-di-2027/03.webp?v=1)",
+    "**Teknologi baru dalam proses pembuatan unit Air**. Dengan tinta yang dicetak di bagian dalam setiap unit untuk mengatur titik ikatan inti, cushioning bisa disesuaikan dengan kebutuhan masing-masing olahraga. Menariknya, waktu pengembangannya juga berhasil dipangkas hingga 70%.",
+    "## Nike ACG Kigerfly",
+    "![Foto: NIKE](assets/artikel/nike-siapin-kejutan-buat-para-runner-di-2027/04.webp?v=1)",
+    "Sepatu trail race paling ringan dari ACG yang **dirancang buat jarak sub-ultra**. Dibekali midsole ZoomX, upper satu bagian, serta outsole GOATEK dengan lug setinggi 4 mm. Bobotnya **diklaim hingga 21% lebih ringan dibandingkan Kiger 10**."
+   ]
+  },
+  {
+   "id": "asics-dan-onitsuka-tiger-akan-berpisah-di-2027",
+   "kategori": "INDUSTRY FOOTWEAR",
+   "tanggal": "2026-12-29",
+   "judul": "Asics Dan Onitsuka Tiger akan Berpisah di 2027",
+   "author": "Derry",
+   "sampul": "assets/artikel/asics-dan-onitsuka-tiger-akan-berpisah-di-2027/01.webp?v=1",
+   "isi": [
+    "Mulai Januari 2027, Onitsuka Tiger bakal punya struktur bisnis baru melalui OT GROUP Corporation. Bukan dijual atau lepas sepenuhnya dari ASICS, langkah ini justru menjadi bagian dari ambisi mereka untuk naik kelas menjadi _global luxury lifestyle brand_ asal Jepang.",
+    "![Foto: Japanese Taste](assets/artikel/asics-dan-onitsuka-tiger-akan-berpisah-di-2027/01.webp?v=1)",
+    "Selama ini, Onitsuka Tiger beroperasi di bawah ASICS Group. Namun, **mulai 1 Januari 2027**, bisnis Onitsuka Tiger akan **dialihkan ke OT GROUP Corporation**. Langkah ini menjadi bagian dari restrukturisasi ASICS untuk memberikan ruang pengembangan bisnis yang lebih spesifik bagi Onitsuka Tiger.",
+    "Onitsuka Tiger bukan dijual atau diakuisisi perusahaan lain. **OT GROUP Corporation** justru merupakan **anak perusahaan yang 100% dimiliki oleh ASICS**. Meskipun struktur bisnisnya berubah, hal tersebut membuat Onitsuka Tiger tetap masih berada di bawah naungan ASICS Group.",
+    "![Foto: Onitsuka Tiger](assets/artikel/asics-dan-onitsuka-tiger-akan-berpisah-di-2027/02.webp?v=1)",
+    "ASICS ingin memberikan otonomi operasional yang lebih besar kepada Onitsuka Tiger. Dengan begitu, brand ini bisa mengambil keputusan lebih cepat dan mengembangkan strategi bisnis yang lebih sesuai dengan karakter serta target pasarnya.",
+    "ASICS tidak hanya ingin Onitsuka Tiger dikenal sebagai brand sneakers retro yang fashionable. Ambisinya jauh lebih besar, yaitu membangun Onitsuka Tiger sebagai _global luxury lifestyle company_ asal Jepang dengan memperluas fokus bisnisnya, bukan hanya soal footwear, tetapi juga fashion, apparel, aksesori, hingga pengalaman retail premium.",
+    "Meskipun bakal punya ruang yang lebih independen, Onitsuka Tiger nggak membangun semuanya dari nol. Mereka tetap bisa memanfaatkan kapabilitas ASICS, mulai dari Research & Development (R&D), Information Technology (IT), sampai intellectual property."
+   ]
+  },
+  {
+   "id": "rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar",
+   "kategori": "REKOMENDASI",
+   "tanggal": "2026-12-29",
+   "judul": "Rilisan Terbaik 2026 Running Shoes Untuk Kaki Lebar",
+   "author": "Derry",
+   "galeri": [
+    "assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/00.webp?v=1"
+   ],
+   "kreditGaleri": "Podiatry Center of New Jersey",
+   "isi": [
+    "Kaki lebar bukan cuma soal punya ruang lebih di bagian jari-jari kaki. Sepatu lari yang tepat harus bisa mengakomodasi bagian forefoot, midfoot, hingga keseluruhan bentuk kaki tanpa terasa terlalu sempit atau menekan. Dan berikut Rilisan Terbaik 2026 Running Shoes Untuk Kaki Lebar.",
+    "## 1. Saucony Guide 19",
+    "![Foto: Saucony](assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/01.webp?v=1)",
+    "Dengan berat 294.5g dan heel stack 36.2mm, **CenterPath Technology** pada Saucony Guide 19 menggunakan platform lebar dan sidewall buat ngasih guide yang stabil tanpa terasa terlalu kaku.",
+    "## 2. Altra Torin 9",
+    "![Foto: Altra](assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/02.webp?v=2)",
+    "Dengan berat 260g dan heel stack 25.3mm, Foot Shape Fit pada Altra Torin 9 **memberikan ruang lebih lega** buat jari-jari kaki menyebar secara natural. Dipadukan dengan zero-drop platform buat sensasi lari yang lebih natural.",
+    "## 3. Brooks Glycerin 23",
+    "![Foto: Brooks](assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/03.webp?v=1)",
+    "Dengan berat 299.4g dan heel stack 39.9mm, Engineered Knit Upper pada Brooks Glycerin 23 menggunakan material rajut yang fleksibel untuk mengikuti bentuk kaki dan **memberikan ruang gerak lebih nyaman di area forefoot**.",
+    "## 4. New Balance 1080 V15",
+    "![Foto: New Balance](assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/04.webp?v=1)",
+    "Dengan berat 250.3g dan heel stack 38.4mm, Molded Mesh Upper dipadukan dengan pilihan lebar hingga Extra Wide (4E) pada New Balance 1080 V15, ngasih ruang lebih pada bagian forefoot dan midfoot untuk **mengakomodasi kaki yang lebih lebar**.",
+    "## 5. Asics Gel-Nimbus 28",
+    "![Foto: Asics](assets/artikel/rilisan-terbaik-2026-running-shoes-untuk-kaki-lebar/05.webp?v=1)",
+    "Dengan berat 272.9g dan heel stack 42.5mm, Asics Gel-Nimbus 28 menggunakan Engineered Knit Upper dengan konstruksi yang fleksibel dan minim overlay, membantu upper mengikuti kontur kaki. Pilihan Wide (2E) dan Extra Wide (4E) juga **memberikan volume tambahan untuk kaki yang lebih lebar**."
+   ]
+  },
+  {
+   "id": "adizero-evo-sl-2-sudah-ada-versi-china",
+   "kategori": "NEWS",
+   "tanggal": "2026-12-29",
+   "judul": "Adizero EVO SL 2 sudah ada versi China",
+   "author": "Derry",
+   "galeri": [
+    "assets/artikel/adizero-evo-sl-2-sudah-ada-versi-china/01.webp?v=1"
+   ],
+   "sumberGambar": "XTEP",
+   "isi": [
+    "Kalau bicara performance running shoes tanpa plat karbon, Adidas Adizero Evo SL 2 mungkin jadi salah satu pilihan yang utama. Tapi, satu sepatu dari brand China ini juga tidak kalah menarik. Namanya Xtep 2000KM 6.0 Pro.",
+    "Salah satu daya tarik Xtep 2000KM 6.0 PRO ada di bagian midsole-nya yang menggunakan ACE+ Supercritical TPU. Teknologi ini dirancang buat menghasilkan cushioning yang ringan dan responsif, dengan energy return di atas 75% berdasarkan klaim pengujian Xtep.",
+    "![Foto: XTEP](assets/artikel/adizero-evo-sl-2-sudah-ada-versi-china/02.webp?v=1)",
+    "Xtep juga membekali sepatu ini dengan full-length guidance rocker dan platform yang lebih lebar di bagian forefoot, midfoot, hingga heel. Kombinasi ini dirancang buat membantu transisi langkah sekaligus memberikan stabilitas ketika berlari.",
+    "![Foto: XTEP](assets/artikel/adizero-evo-sl-2-sudah-ada-versi-china/03.webp?v=1)",
+    "Dari bobotnya, Xtep mengklaim 2000KM 6.0 PRO punya berat sekitar 190 gram di ukuran EU 41. Sementara adidas EVO SL 2 berada di sekitar 220 gram untuk ukuran UK 8.5. Keduanya sama-sama non carbon plate dan ngandelin teknologi midsole masing-masing buat sensasi lari yang responsif.",
+    "Dengan spesifikasi kayak gini, Xtep 2000KM 6.0 PRO **cukup menarik** buat dilirik **sebagai pilihan super trainer shoes**. Apalagi, perkembangan teknologi running shoes dari brand China sekarang ini makin menarik buat diperhatiin."
+   ]
+  }
+ ]
 }
