@@ -200,6 +200,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Matryx® Micro+ (kevlar)"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic/TPU + Hyperweb TPU Toe Guard"
+},
+{
+"bagian": "Vamp",
+"material": "Matryx® Micro+ (kevlar)"
+},
+{
+"bagian": "Quarter",
+"material": "Synthetic/TPU + Matryx® Micro+ (kevlar)"
+},
+{
+"bagian": "Tongue",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Hyperweb TPU Toe Guard"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film — Hyperweb TPU No-Sew"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Hyperweb TPU No-Sew"
+}
+],
+"panel": "No-sew / welded film — Hyperweb TPU No-Sew",
+"panelMaterial": "TPU & Hyperweb TPU No-Sew",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -218,54 +270,46 @@
 }
 ],
 "lining": {
-"hasil": "Bolong/sobek detik ke-5"
+"material": "Textile / kain",
+"hasil": "Bolong/sobek detik ke-5",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh (Matrix)"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh (Matrix)"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh (Matrix)"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh (Matrix)"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU Overlay"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Ya"
 }
-]
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Vibram Megagrip Litebase",
 "sebelum": 6.7,
 "setelah": 5.4,
 "aus": 1.3,
 "sisa": 81.0,
-"hasil": "Aus tapi tidak bolong/tembus",
+"hasil": "Sedikit aus",
 "skor": 9.5,
 "kualitas": "Excellent"
 }
 ],
-"standar": "Karet standar"
+"standar": "Karet high-abrasion",
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"Vibram SLE (Super Light EVA)"
 ],
 "heel": 10.0,
 "forefoot": 12.0,
 "kelasHeel": "Soft",
-"kelasForefoot": "Soft",
-"selisih": 2.0
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -279,13 +323,13 @@
 "level": "High"
 },
 {
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
+"kondisi": "batu basah berlumut (trail)",
+"hasil": "Medium (daya grip berkurang)",
+"level": "Medium"
 },
 {
-"kondisi": "basah setelah dremel",
-"hasil": "high",
+"kondisi": "tanah basah / berlumpur (trail)",
+"hasil": "High (nge-grip)",
 "level": "High"
 }
 ],
@@ -331,8 +375,40 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -365,8 +441,16 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
-"hasil": "Nyaman"
+"hasil": "Mulai pegal"
 },
 {
 "label": "Sensasi dominan saat berdiri",
@@ -386,7 +470,15 @@
 },
 {
 "label": "Kondisi kaki setelah jalan",
-"hasil": "Tidak ada keluhan"
+"hasil": "Pegal ringan"
+},
+{
+"label": "Jarak sesi lari",
+"hasil": "> 21 km"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Trail / tanah"
 },
 {
 "label": "Karakter cushioning",
@@ -425,66 +517,71 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Trail"
+}
+],
+"bonding": [
+{
+"label": "Hasil tarik bonding (tangan)",
+"hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
 "catatan": {
 "insight": "[Cocok untuk: Walking, Fast Walk, Running]\n[Support feel: Excellent · COP: Neutral · kompensasi: None · risiko: Low]\n[Overall fit: Good]\nKang Taofik selaku atlet 910 sudah mencoba sepatu di di UTMB dan jarak jarak ultra lainnya. Overall feelnya adalah sepatu ini jauh lebih akomodatif fitnya bagi kaki orang indonesia dibandingkan banyak sepatu 910 lainnya, contoh di size 43 kelebarannya hingga 100mm. Upper matryx yg digunakan adalah salah satu contoh upper yg cukup durable, namun ringan dan sangat breathable, penggunaan ini membantu kurangi bobot signifikan. Midsolenya sendiri by duromater cukup empuk, tetapi kang Taofik menyatakan kurang nyaman di medan aspal, tapi sangat nyaman dan empuk di medan tanah, begitupun macadam cukup meredam dari tajamnya kerikil. Di permukaan basah dan downhill, outsole vibram ini sangat bersinar, dimana dia sangat grip berbagai permukaan. Yang menjadi catatan hanyalah batu berlumpur. Kang Taofik cerita kalau dia bisa downhill di berbagai permukaan dengan PD. Adapun kemarin kita coba di manglayang, curamnya trek tanah manglayang pun bisa dilibas dengan aman saat lari downhill dengan ini, lug dan materialnya sangat mengunci.  Midsolenya meski bukan critical foam, ternyata rapidfoam+ ini diakui, krn vibram ga mau outsolenya dikombinasi dengan midsole sembarang, sehingga rapidfoam ini sudah dites dan di approve oleh vibram. Fitting upper sangat secure dan aman lewat talinya. Sepatu terasa sangat aman dan stabil di berbagai permukaan."
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "278.7 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "69.4 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "100.0 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "80.4 mm"
-}
-],
 "sumber": [
-"Form baru: 910 Yuza Manglayang",
-"Form lama: 910 Yuza Manglayang"
-]
+"Form baru: 910_YUZA MANGLAYANG"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "910 Pulse / Impulse Foam",
+"lepas": "Ya",
+"tebalHeel": 2.1,
+"tebalToe": 4.0,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {},
+"pembuka": "Yuza Manglayang adalah sepatu trail dari 910 dengan outsole yang termasuk paling awet di antara sepatu running yang kami tes. Outsole Vibram Megagrip Litebase-nya cuma terkikis 1,3 mm dari 6,7 mm setelah dremel (sisa 81%), dan grip-nya high di permukaan kering maupun basah. Tester, atlet trail 910, memakainya di lari lebih dari 21 km di tanah: landing lembut dan stabil, enak dibawa ngebut, dan kaki tidak ada keluhan setelah lari. Midsole Vibram SLE-nya termasuk empuk (10 HA di heel), tapi pantulan forefoot-nya terendah di antara sepatu running yang kami tes (29,6%). Upper Matryx-nya cuma jebol sedikit di akhir tes dremel dan overlay TPU-nya nyaris utuh, tapi lining kainnya bolong di detik ke-5. Forefoot-nya lebar (100 mm) dengan ruang jari yang bebas. Dengan harga Rp1.799.900, Manglayang paling cocok buat pelari trail jarak jauh yang butuh grip dan daya tahan."
 },
 "running-unerd-montrex-5": {
 "dropHeel": {
@@ -862,10 +959,62 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Primeweave Woven Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic/TPU + Primeweave Woven Mesh"
+},
+{
+"bagian": "Vamp",
+"material": "Primeweave Woven Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Primeweave Woven Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Collar",
+"material": "3D-Printed Support Elements"
+},
+{
+"bagian": "Heel counter",
+"material": "Flexible Unconventional Heel Counter"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "3D-Printed Structural Elements"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & 3D-Printed Structural Elements"
+}
+],
+"panel": "3D-Printed Structural Elements",
+"panelMaterial": "TPU & 3D-Printed Structural Elements",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Primeknit",
+"material": "Primeweave Woven Mesh",
 "sebelum": 0.5,
 "hasil": "Bolong/sobek detik ke-6",
 "skor": 4.0,
@@ -873,6 +1022,7 @@
 },
 {
 "bagian": "Overlay/reinforcement",
+"material": "TPU film / overlay (no-sew)",
 "hasil": "Sedikit rusak",
 "skor": 8.0,
 "kualitas": "Very Good"
@@ -880,39 +1030,19 @@
 ],
 "lining": {
 "material": "Mesh",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Primeknit with tpu overlay"
-},
-{
-"bagian": "Vamp",
-"material": "Primeknit"
-},
-{
-"bagian": "Quarter",
-"material": "Primeknit"
-},
-{
-"bagian": "Lidah",
-"material": "Primeknit"
-},
-{
-"bagian": "Lining",
-"material": "Mesh"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Tpu overlay"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Continental Rubber (road)",
 "sebelum": 1.7,
 "setelah": 0.0,
@@ -923,18 +1053,26 @@
 "kualitas": "Fair"
 },
 {
+"area": "Midfoot",
 "material": "Adidas Lighttraxion"
 }
 ],
 "standar": "Karet high-abrasion",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Minimal (hanya titik tumpu)"
+}
+]
 },
 "midsole": {
+"material": [
+"Hyperboost Pro foam"
+],
 "heel": 9.5,
 "forefoot": 15.0,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Balanced",
-"selisih": 5.5
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -945,16 +1083,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -984,6 +1112,10 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Rocker (lengkungan sole)",
+"hasil": "Agresif"
+},
+{
 "label": "Kualitas jahitan",
 "hasil": "Rapi"
 },
@@ -993,11 +1125,43 @@
 },
 {
 "label": "Jenis tongue",
-"hasil": "Gusseted tongue (full)"
+"hasil": "Semi-gusseted tongue"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
 },
 {
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -1030,6 +1194,14 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -1046,8 +1218,20 @@
 "hasil": "Membantu (assisted)"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Sakit di titik tertentu"
+},
+{
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -1082,6 +1266,10 @@
 "hasil": "Pegal ringan (betis/arch)"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -1095,59 +1283,54 @@
 "catatan": {
 "insight": "[Cocok untuk: Standing in long time, Walking, Running]\n[Support feel: Good · COP: Neutral · kompensasi: None · risiko: High]\n[Overall fit: Excellent]\nSaat mulai dipakai, feel pertama enteng, dan under load tidak ada compression atau bottoming out. Saat diinjak, fitting atas lockingnya dari tumit hingga atas bagus sekali, semua support dengan baik. Jari jari bebas bergerak tanpa ada heel slip.  Saat lari pelan pace 8-7.30 (easy) ga terasa bounce ringan tetap bagus, geometri enak untuk take off, rocket agresif tapi tetap nyaman. Di pace kecil sudah menjadi forefoot bounce tidak maksimal, hanya kebantu entengnya, enak untuk cadance nya. Di pace 6.30-5, justru karakternya lebih terasa enak, bounce merasa lebih tinggi dan enteng sehingga lari di kecepatan tinggi enak dan justru sangat stabil komparatif dengan support/stability. Hanya di pace tingii ini load terasa di betis dan tulang kering. Di jalan tidak rata (berlubang, polisi tidur dll) terasa sangat stabil tp kompensasi terasa sedikit di lutut di KM9. Traction bagus di pasir dan menyelamatkan saat menikung di permukaan pasir. Grip bagus sekali.  Minusnya terasa keras. Telapak kaki sakit di km 15 (pace di 7.30-7 stabil) tapi setelah istirahat sebentar udah biasa lagi.  Breathability ok aja tapi tidak terasa panas.  Tester sedang cedera ankle tapi tidak terasa keluhan sama sekali dalam jarak 20km"
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "284.9 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "80.5 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "102.4 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "75.9 mm"
-}
-],
 "sumber": [
-"Form baru: Adidas Hyperboost Run",
-"Form lama: Adidas Hyperboost Run"
-]
+"Form baru: ADIDAS_HYPERBOOST RUN"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 1.2,
+"tebalToe": 1.2,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {},
+"pembuka": "Hyperboost Run adalah daily trainer dari Adidas dengan pantulan forefoot tertinggi di antara sepatu Adidas yang kami tes. Rebound heel-nya 56% dan forefoot 52,2%, sementara midsole-nya sangat empuk (9,5 HA di heel). Saat lari, landing terasa lembut dan stabil, pantulannya responsif, dan enak dibawa ngebut, walau lari terasa agak goyang. Fit-nya jadi nilai plus: toe box lega, jari bisa melebar bebas, tidak ada heel slip, dan instep tinggi (80,5 mm). Kelemahan terbesarnya di daya tahan: outsole Continental di forefoot habis tembus setelah dremel, mesh Primeweave dan lining bolong di detik ke-6. Tester juga merasakan sakit di titik tertentu setelah jalan dan pegal di arch saat berdiri. Dengan harga Rp2.800.000, Hyperboost Run pas buat pelari yang mengutamakan empuk dan pantulan, tapi siap dengan outsole yang cepat aus."
 },
 "running-adidas-evo-sl-woven-7": {
 "dropHeel": {
@@ -1194,6 +1377,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Woven Textile Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic/TPU + Engineered Woven Textile Mesh"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Woven Textile Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Synthetic/TPU + Engineered Woven Textile Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU + Synthetic leather / PU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -1203,7 +1438,8 @@
 "terkikis": 0.2,
 "hasil": "Rusak tapi tidak bolong/sobek",
 "skor": 7.0,
-"kualitas": "Good"
+"kualitas": "Good",
+"materialNama": "Engineered Woven Textile Mesh"
 },
 {
 "bagian": "Overlay/reinforcement",
@@ -1215,39 +1451,19 @@
 ],
 "lining": {
 "material": "Nylon",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Woven mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Woven mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Woven mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Sythethic"
-},
-{
-"bagian": "Lining",
-"material": "nylon"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU logo adidas"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Continental Rubber (road)",
 "sebelum": 1.0,
 "setelah": 0.4,
@@ -1259,18 +1475,21 @@
 }
 ],
 "standar": "Karet high-abrasion",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
 "material": [
-"Supercritical EVA (nitrogen-infused)"
+"Lightstrike Pro"
 ],
 "heel": 20.0,
 "forefoot": 16.5,
 "kelasHeel": "Firm",
-"kelasForefoot": "Balanced",
-"plate": "Plastic (shanks)",
-"selisih": 3.5
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -1281,16 +1500,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -1336,8 +1545,40 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -1370,8 +1611,16 @@
 "hasil": "Agak terbatas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -1382,12 +1631,24 @@
 "hasil": "Membantu (assisted)"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Pegal ringan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "8,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -1426,6 +1687,10 @@
 "hasil": "Forefoot"
 },
 {
+"label": "Breathability",
+"hasil": "Biasa"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -1439,59 +1704,57 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Fair · COP: Medial Bias · kompensasi: Mild · risiko: Low]\n[Overall fit: Good]\nIni adalah versi upgrade dari evo sl dengan upper wovennya terasa lebih fit dan solid mengamankan kaki jika dibandiny evo SL yang originalnya, tapi trade offnya lebibterasa panas. Sedang kabar baiknya di kecepatan tinggi terasa lebih pede berkat secure lebih baik dari upper. sejak awal terasa rocker sepatu ini agresif dan kecepatan terasa semain mudah buat pick up pace. Overall sianya mirip degan evo SL original. Hanya ada beberapa hal menarik: saat di tikungan, badan terasa harus lebih membuang jika ingin menikung tajam dengan stabil. Feel sol sebenarnya tidak terlalu empuk, cenderung agak firm tp wobble saja saat landing di kondisi tertentu, dan catatan saat landing di jalan rusak ada resiko ankle sprain. Tester merasakan naik 1 pace lebih cepat dari kebiasaan rata rata di rute yg sama. Grip di pasir kurang oke. Belum ada issue durabilitas seperti outsole lepas, tidak ada robekan di sol dll. Jika pinya fatigue perlu berhati hati lebih. Paling ideal adalah lari di trek lurus/trek road terkontrol, saat naik pace heart rate juga naik tp tidak ugal ugalan. Sulit untuk menjaga pace rendah dengan sepatu ini, ada kecenderungan untuk pick up pace dengan cepat"
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "yes"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "229.7 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "49.2 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "101.1 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "82.4 mm"
-}
-],
 "sumber": [
-"Form baru: ADIDAS EVO SL WOVEN",
-"Form lama: ADIDAS EVO SL WOVEN"
-]
+"Form baru: ADIDAS_EVO SL WOVEN"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 8.5
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "TPU / plastik shank"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 2.6,
+"tebalToe": 2.4,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Midfoot strike",
+"pace": "8,0"
+},
+"pembuka": "Evo SL Woven adalah versi upper woven dari Evo SL dengan midsole yang sama-sama memantul. Rebound heel Lightstrike Pro-nya 56,4%, tertinggi di antara sepatu running yang kami tes, dan saat lari pantulannya responsif, toe-off terasa terbantu, dan enak dibawa ngebut. Upper woven-nya terasa lebih pas dan solid dibanding Evo SL, dan saat dremel hanya rusak tanpa bolong, sementara lining nylon-nya nyaris utuh. Sayangnya stabilitas masih jadi masalah: landing empuk tapi goyang, lari agak goyang, dan jalan terasa sedikit tidak stabil. Outsole Continental-nya tipis dan cepat terkikis (sisa 40%), dan overlay TPU-nya bolong di detik ke-6. Bobotnya 243,3 g, lebih berat 33 g dari Evo SL biasa. Dengan harga Rp2.500.000, Evo SL Woven cocok buat tempo dan interval, bukan untuk jalan."
 },
 "running-mills-hypercharge-8": {
 "dropHeel": {
@@ -1538,10 +1801,62 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Toe cap",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Vamp",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Quarter",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Enginereed mesh",
+"material": "Mills Hyperlite upper",
 "sebelum": 0.6,
 "hasil": "Bolong/sobek detik ke-2",
 "skor": 2.0,
@@ -1557,35 +1872,19 @@
 ],
 "lining": {
 "material": "Synthetic suede",
-"hasil": "Bolong/sobek detik ke-4"
+"hasil": "Bolong/sobek detik ke-4",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Enginereed mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Enginereed mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Enginereed mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Synthethic suede"
-},
-{
-"bagian": "Lining",
-"material": "Synthethic suede"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Mills (compound merek sendiri)",
 "sebelum": 0.9,
 "setelah": 0.0,
@@ -1596,22 +1895,16 @@
 "kualitas": "Fair"
 }
 ],
-"standar": "Karet standar",
-"kategori": "Soft"
+"standar": "Karet standar"
 },
 "midsole": {
+"material": [
+"Mills PBX Foam"
+],
 "heel": 8.0,
 "forefoot": 7.0,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Very Soft",
-"lain": [
-7.0,
-27.0,
-27.5
-],
-"transisi": "Bottoming out lokal",
-"plate": "Carbon Plate",
-"selisih": 1.0
+"kelasForefoot": "Very Soft"
 },
 "traction": [
 {
@@ -1622,16 +1915,6 @@
 {
 "kondisi": "basah",
 "hasil": "Low (licin)",
-"level": "Low"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "low",
 "level": "Low"
 }
 ],
@@ -1657,10 +1940,6 @@
 "hasil": "Carbon fiber plate (full length)"
 },
 {
-"label": "Shank / stability element",
-"hasil": "Lainnya"
-},
-{
 "label": "Rocker (lengkungan sole)",
 "hasil": "Agresif"
 },
@@ -1677,11 +1956,47 @@
 "hasil": "Semi-gusseted tongue"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Normal"
+},
+{
 "label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
 "hasil": "Ya"
 }
 ],
 "wear": [
+{
+"label": "Total durasi pemakaian",
+"hasil": "> 120 menit"
+},
 {
 "label": "Heel slip",
 "hasil": "Tumit bergerak"
@@ -1705,6 +2020,14 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 },
 {
 "label": "Berdiri diam lama",
@@ -1731,6 +2054,18 @@
 "hasil": "Tidak ada keluhan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "10-21 km"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
+},
+{
+"label": "Karakter cushioning",
+"hasil": "Firm / responsif"
+},
+{
 "label": "Landing / impact",
 "hasil": "Lembut & stabil"
 },
@@ -1755,6 +2090,18 @@
 "hasil": "Enak dipakai ngebut"
 },
 {
+"label": "Kondisi kaki setelah lari",
+"hasil": "Pegal ringan (betis/arch)"
+},
+{
+"label": "Area yang pegal (jalan / lari)",
+"hasil": "Achilles/betis"
+},
+{
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -1768,59 +2115,50 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Fair · COP: Medial Bias · kompensasi: Mild · risiko: medium]\nTester menceritakan tidak nyaman dipakai di tumit brlakang karena terasa amblas, dipakai jalan terasa bottoming out, dan kurang mengunci. Sedang dipakai lari untuk rearfoot landing sangat tidak stabil, hanya terasa cushionnya. Di midfoot terasa cushionnya dan bounce dari foam, sedang di forefoot terasa sangat keras dan kaku (hanya terasa platenya). Tubuh pelari terasa harus correctionn, dan saat berdiri atau lambat heel terasa masuk dan jatuh kedalam (posisi supinasi). Saat dipakai cepat diatas pace 7 terasa aman. Catatan sangat keras untuk yang belum kuat kakinya atau belum punya form lari yg bagus karena akan sangat kewalahan. Separu ini memaksa usernya cepat. Sepatu ini dari km 0-10 terasa sama saja. Untuk diatas 10 km masih aman. Strictly untuk pro saja. Belum seenak super shoes brand lokal lain. Terasa sangat ringan"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "yes"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "271.1 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "42.3 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "97.1 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "83.0 mm"
-}
-],
 "sumber": [
-"Form baru: Mills Hypercharge",
-"Form lama: Mills Hypercharge"
-]
+"Form baru: MILLS_HYPERCHARGE R26"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Collapse/penyok",
+"skor": 3.5
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 8.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Carbon fiber plate (full length)"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 1.7,
+"tebalToe": 1.7,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Ya"
+},
+"profilLari": {},
+"pembuka": "Hypercharge R26 adalah sepatu race dari Mills yang paling ringan di batch ini, dengan pantulan forefoot tertinggi. Bobotnya cuma 160,5 g, dan midsole PBX Foam-nya punya rebound forefoot 55,8%, tertinggi di antara sepatu running yang kami tes, dengan kekerasan sangat empuk (8 HA). Saat lari 10-21 km, pantulannya responsif, toe-off terbantu, dan enak dibawa ngebut. Tapi sepatu ini rapuh: upper Hyperlite bolong di detik ke-2 tes dremel, overlay di detik ke-3, dan outsole tipisnya habis tembus. Heel counter-nya collapse, tumit bergerak saat dipakai, dan tester merasakan tumit amblas dan tidak nyaman saat jalan. Grip-nya high di permukaan kering tapi low di permukaan basah. Dengan harga Rp2.499.000, Hypercharge R26 cuma pas untuk hari race di jalan kering, bukan untuk latihan harian."
 },
 "running-asics-novablast-6-9": {
 "dropHeel": {
@@ -1867,10 +2205,57 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
-"dremel": [
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered woven (recycled polyester)"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered woven (recycled polyester)"
+},
 {
 "bagian": "Vamp",
-"material": "Jacquard mesh",
+"material": "Engineered woven (recycled polyester)"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered woven (recycled polyester)"
+},
+{
+"bagian": "Tongue",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panelMaterial": "TPU",
+"dremel": [
+{
+"bagian": "Toe box",
+"material": "Engineered woven (recycled polyester)",
 "sebelum": 0.9,
 "setelah": 0.4,
 "terkikis": 0.5,
@@ -1881,39 +2266,20 @@
 ],
 "lining": {
 "material": "Tricot",
-"hasil": "Bolong/sobek detik ke-8"
+"hasil": "Bolong/sobek detik ke-8",
+"kualitas": "Fair"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "engineered woven/jacquard mesh"
-},
-{
-"bagian": "Vamp",
-"material": "engineered woven/jacquard mesh"
-},
-{
-"bagian": "Quarter",
-"material": "engineered woven/jacquard mesh"
-},
-{
-"bagian": "Lidah",
-"material": "sythethic fabric"
-},
-{
-"bagian": "Lining",
-"material": "knit tricot fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "tidak ada reinforcement TPU tapi dibuat extra tebal di meshnya"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "ASICSGRIP",
 "sebelum": 2.9,
 "setelah": 1.3,
 "aus": 1.6,
@@ -1921,17 +2287,28 @@
 "hasil": "Aus tapi tidak bolong/tembus",
 "skor": 8.0,
 "kualitas": "Very Good"
+},
+{
+"material": "AHAR LO"
 }
 ],
 "standar": "Karet standar",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
+"material": [
+"FF Blast Max",
+"FF Turbo / FF Turbo+"
+],
 "heel": 10.0,
 "forefoot": 10.3,
 "kelasHeel": "Soft",
-"kelasForefoot": "Soft",
-"selisih": 0.3
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -1942,16 +2319,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -1997,8 +2364,36 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
 }
 ],
 "wear": [
@@ -2031,6 +2426,14 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -2055,8 +2458,16 @@
 "hasil": "Tidak ada keluhan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "10-21 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "6,5"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -2095,6 +2506,10 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Breathability",
+"hasil": "Biasa"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -2108,59 +2523,54 @@
 "catatan": {
 "insight": "[Cocok untuk: Walking, Fast Walk, Running]\n[Support feel: Fair · COP: Lateral Bias · kompensasi: None · risiko: Low]\n[Overall fit: Excellent]\nArea diamond di ball of foot bawahjika diinjak terasa lebih pop of energy returnnya, turn out bagian ini menggakan FF Turbo 2, dan sisa bagian lainnya menggunakan FF blast Max seperti novablast 5 No break in needed. Anatomi sepatu dengan tebal di bagian heel. Di KM awalnpakai terasa enak sekali tapi setelah adaptasi berkurang enaknya. Dibanding novablast 5 lebih stabil, dan di midfoot terasa lebih bouncy dari novablast 5. Secara feel sepatu sejak km 0 hingga 50 tidak berubah. Ada indikasi tester sedang tidak fit dan ada fatigue di daerah heel/mata kaki atas kemudian di tes hari iji terasa ada tekanan. Ada possible karena ikat terlalu kencang vs kaki kiri heelstrike. Utk pace mulai dari pace pemula di 10 hingga kencang di pace 4 ini supportive sekali, dan masih enak sekali. Ga ada blister samasekali meski kaki tester kakinya lebar. First impression saat pakai tester yg punggung kakinya agak low nyaman dan tinggal dikencengin aja talinya. No shin split kumat. Tester kebetulan punya high mobility ankle dan tidak ada masalah ke anklenya. Namun tester lain (dimas dan kang rija) menemukan di novablast 6 ini membuat betis tertarik, indikasi pengaruh dari heel to toe drop yg agak tinggi."
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "295.7 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "44.0 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "103.0 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "93.4 mm"
-}
-],
 "sumber": [
-"Form baru: ASICS NovaBlast 6",
-"Form lama: ASICS NovaBlast 6"
-]
+"Form baru: ASICS_NOVABLAST 6"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 6.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh"
+},
+"profilLari": {
+"footStrike": "Midfoot strike",
+"pace": "6,5"
+},
+"pembuka": "Novablast 6 adalah daily trainer dari ASICS dengan bantalan tinggi dan fit yang lega. Stack-nya 44,6 mm di heel, tertinggi di batch ini, dan midsole FF Blast Max-nya empuk (10 HA di heel) dengan rebound forefoot 49,6%. Saat lari 10-21 km, toe-off terasa terbantu, pantulannya responsif, enak dibawa ngebut, dan kaki tidak ada keluhan setelahnya. Tapi landing-nya empuk tapi goyang, dan saat jalan midsole terasa terlalu ambles. Upper woven-nya nyaris tidak rusak setelah dremel, dan lining tricot baru bolong di detik ke-8. Forefoot-nya 103 mm dan toe box 93,4 mm, termasuk lebar, dengan instep rendah. Dengan harga Rp2.499.000, Novablast 6 cocok buat daily run sampai tempo, terutama untuk kaki lebar."
 },
 "running-nike-vomero-18-10": {
 "dropHeel": {
@@ -3289,11 +3699,65 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Engineered Mesh + cardboard/fiberboard"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
 "material": "mesh",
 "sebelum": 1.0,
+"setelah": 0.0,
+"terkikis": 1.0,
 "hasil": "Jebol sedikit (lubang kecil di akhir tes)",
 "skor": 6.5,
 "kualitas": "Fair"
@@ -3307,40 +3771,20 @@
 }
 ],
 "lining": {
-"material": "Nylon",
-"hasil": "Hampir tidak rusak"
+"material": "Textile / kain",
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "mesh"
-},
-{
-"bagian": "Vamp",
-"material": "mesh"
-},
-{
-"bagian": "Quarter",
-"material": "mesh"
-},
-{
-"bagian": "Lidah",
-"material": "unknown"
-},
-{
-"bagian": "Lining",
-"material": "nylon"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU logo adidas"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Continental Rubber (road)",
 "sebelum": 1.4,
 "setelah": 0.8,
@@ -3352,15 +3796,21 @@
 }
 ],
 "standar": "Karet high-abrasion",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
+"material": [
+"Lightstrike Pro"
+],
 "heel": 15.0,
 "forefoot": 15.0,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Balanced",
-"plate": "Plastic (shanks)",
-"selisih": 0.0
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -3371,16 +3821,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -3426,8 +3866,40 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -3537,59 +4009,57 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Fair · COP: Medial Bias · kompensasi: Pronounced · risiko: medium]\n[Overall fit: Adequate]\nTidak ada issue berarti namun sangat tidak stabil dipakai jalan dan cocoknynuntuk ngebut. Rocker samgat agresif dan karakter sepatu membuat user harus memacu di kecepatan tinggi terus"
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "270.8 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "56.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "99.1 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "80.5 mm"
-}
-],
 "sumber": [
-"Form baru: EVO SL Baru",
-"Form lama: EVO SL Baru"
-]
+"Form baru: ADIDAS_EVO SL"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 7.5
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "TPU / plastik shank"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 2.0,
+"tebalToe": 2.0,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Heel strike",
+"pace": "6,0"
+},
+"pembuka": "Evo SL adalah sepatu tempo dari Adidas yang ringan dan memantul, tapi kurang stabil. Bobotnya 210,4 g, lebih ringan dari sekitar 87% sepatu running yang kami tes, dan midsole Lightstrike Pro-nya punya rebound heel 56%, salah satu yang tertinggi. Saat lari, pantulannya responsif dan enak dibawa ngebut, cocok untuk tempo dan interval. Tapi saat jalan, sepatu ini terasa goyang dan tidak stabil, landing-nya empuk tapi goyang, dan transisi dari heel ke toe terasa terputus. Outsole Continental-nya awet untuk ketebalannya (sisa 57%) dan lining-nya nyaris tidak rusak, tapi overlay TPU-nya bolong di detik ke-6 dan mesh vamp jebol sedikit. Dengan harga Rp2.500.000, Evo SL pas buat pelari yang cari sepatu ringan untuk latihan cepat, bukan untuk jalan atau easy run."
 },
 "running-adidas-adizero-pacer-18": {
 "dropHeel": {
@@ -3636,11 +4106,65 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Textile/kain"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Engineered mesh",
 "sebelum": 1.2,
+"setelah": 0.0,
+"terkikis": 1.2,
 "hasil": "Bolong/sobek detik ke-9",
 "skor": 5.5,
 "kualitas": "Fair"
@@ -3655,38 +4179,19 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-10"
+"hasil": "Bolong/sobek detik ke-10",
+"kualitas": "Fair"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh padded"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Tpu film"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Ya"
 }
-]
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Adidas Adiwear",
 "sebelum": 2.4,
 "setelah": 1.7,
@@ -3698,17 +4203,21 @@
 }
 ],
 "standar": "Karet high-abrasion",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"Lightstrike"
 ],
 "heel": 20.5,
 "forefoot": 21.5,
 "kelasHeel": "Firm",
-"kelasForefoot": "Very Firm",
-"selisih": 1.0
+"kelasForefoot": "Very Firm"
 },
 "traction": [
 {
@@ -3719,16 +4228,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -3774,8 +4273,40 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -3808,12 +4339,28 @@
 "hasil": "Agak terbatas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
 {
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Tidak nyaman di tumit"
+},
+{
 "label": "Rasa saat jalan (gait)",
 "hasil": "Stabil"
+},
+{
+"label": "Rocker / gulingan saat jalan",
+"hasil": "Pasif (netral)"
 },
 {
 "label": "Respons midsole saat jalan",
@@ -3824,8 +4371,16 @@
 "hasil": "Sakit di titik tertentu"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "7,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -3864,66 +4419,74 @@
 "hasil": "Achilles/betis"
 },
 {
+"label": "Breathability",
+"hasil": "Biasa"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tidak direkomendasikan untuk lari"
+}
+],
+"bonding": [
+{
+"label": "Hasil tarik bonding (tangan)",
+"hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
 "catatan": {
 "insight": "[Cocok untuk: Walking]\n[Support feel: Good · COP: Neutral · kompensasi: Pronounced · risiko: medium]\n[Overall fit: Adequate]\nPemakaian untuk lari terasa sakit, di 3 km maksimal tester bisa bertahan. Setelah pemakaian 1 km, sakit di otot betis bawah dekat mata kaki, dibawa di pace 5 untuk 1km enak dan masih bisa ditoleransi, tapi lebih sakit di pace lebih lamvat (7 atau keatas). Terasa keras solnya dan berat, kemudian upper tebal namun tidak gerah. Sakit kemungkinan karena tidak meredam impact, telapak kaki tidak sakit tapi rasa sakit menjalar keatas area betis bawah (ujung otot mendekati ligamen bawah), tidak rekomen bagi pemula karena sakit di pace lambat namun seharusnya oke untuk jalan saja.  Tester bilang ada kemiripan karakter dengan ortuseight hyperglide namun jauh lebih enak hyperglide produk lokal yang harganya setengahnya, karena lebih menyerap impact dan terasa lebih empuk\nPerbandingan dengan evo SL: adizero pacer lebih berat dan upper lebih tebal, bouce dan rocker terasa jauh. Meski evo SL ada wobble dan kurang stabil karena super critical foam, tapi terasa menyerap impact lebih baik dari adizeronpacer ini, sama sama lebih enak di pace tinggi. Meski desain mirip tapi karakter terasa beda jauh. Dan ga semua orang akan suka karena firm ya. Impact ke body pun sangat berbeda, dimana resiko sama2 ada namun evo sl resikonyankarena wobble dan tidak stabil juga krn karakter midsole super critical foamnya yang liar, sedang pacer ini lebih ke sakit akibat tidak menyerap impact"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "277.5 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "66.3 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "100.4 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "88.9 mm"
-}
-],
 "sumber": [
-"Form baru: Adizero Pacer",
-"Form lama: Adizero Pacer"
-]
+"Form baru: ADIDAS_ADIZERO PACER"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Terlalu kaku",
+"skor": 7.0
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 6.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 6.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "Ortholite",
+"lepas": "Ya",
+"tebalHeel": 2.7,
+"tebalToe": 3.2,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Midfoot strike",
+"pace": "7,0"
+},
+"pembuka": "Adizero Pacer adalah sepatu running dari Adidas yang kokoh tapi keras dan kurang nyaman dipakai lari. Midsole Lightstrike-nya termasuk yang paling keras di antara sepatu running yang kami tes (20,5 HA di heel), dengan rebound forefoot cuma 35%. Saat lari, landing terasa stabil tapi keras, dan tester hanya kuat sekitar 3 km sebelum muncul nyeri di Achilles dan betis. Heel counter dan torsional-nya sangat kaku, dan drop-nya sangat tinggi (12,9 mm). Sisi positifnya ada di material: outsole Adiwear-nya awet (sisa 71% setelah dremel), overlay TPU-nya nyaris utuh, dan mesh vamp baru bolong di detik ke-9. Forefoot dan toe box-nya lebar (100,4 mm dan 88,9 mm). Dengan harga Rp1.500.000, Adizero Pacer lebih cocok dipakai jalan sehari-hari ketimbang lari."
 },
 "running-mills-dynaplate-19": {
 "dropHeel": {
@@ -3970,11 +4533,60 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mesh + Mills Aeromesh (polyester)"
+},
+{
+"bagian": "Toe cap",
+"material": "Mesh + Mills Aeromesh (polyester)"
+},
+{
+"bagian": "Vamp",
+"material": "Mesh + Mills Aeromesh (polyester)"
+},
+{
+"bagian": "Quarter",
+"material": "Mesh + Mills Aeromesh (polyester)"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Engineered mesh",
+"material": "Mills Aeromesh (polyester)",
 "sebelum": 0.5,
+"setelah": 0.0,
+"terkikis": 0.5,
 "hasil": "Bolong/sobek detik ke-4",
 "skor": 3.0,
 "kualitas": "Poor"
@@ -3988,12 +4600,20 @@
 }
 ],
 "lining": {
-"hasil": "Jebol sedikit (lubang kecil di akhir tes)"
+"material": "Textile / kain",
+"hasil": "Jebol sedikit (lubang kecil di akhir tes)",
+"kualitas": "Fair"
+},
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 0.6,
 "setelah": 0.0,
@@ -4005,18 +4625,21 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "balanced"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"Mills OP Foam / OP Foam Pro"
 ],
 "heel": 14.5,
 "forefoot": 24.0,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Very Firm",
-"plate": "Plastic (shanks)",
-"selisih": 9.5
+"kelasForefoot": "Very Firm"
 },
 "traction": [
 {
@@ -4027,16 +4650,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -4059,7 +4672,7 @@
 },
 {
 "label": "Plate",
-"hasil": "Tidak ada"
+"hasil": "Nylon plate"
 },
 {
 "label": "Shank / stability element",
@@ -4076,6 +4689,42 @@
 {
 "label": "Kerapian panel & lem",
 "hasil": "Rapi & simetris"
+},
+{
+"label": "Jenis tongue",
+"hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Flared (melengkung keluar)"
+},
+{
+"label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
 }
 ],
 "wear": [
@@ -4108,8 +4757,20 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Tekanan di forefoot"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -4120,12 +4781,24 @@
 "hasil": "Pasif (netral)"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terkontrol"
+},
+{
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Tidak ada keluhan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "10-21 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "7,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -4164,6 +4837,10 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -4177,59 +4854,56 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Good · COP: Neutral · kompensasi: Mild · risiko: Low]\n[Overall fit: Good]\nSetelah landing ga terlalu observed bounce, saat pertam pakai dipakai interval, ekspektasinya bakal responsif ternyata ngga. Effort yg dikeluarkan jntuk pace yg sama lebih banyak dibanding saat pakai sepatu tempo run lain. Ada sakit di bagian platar fascia saat setelah pemakaian, pengaruh dari lebar. Warning untuk yg platar fasciitis. Di kecepatan rendah (pace 7) kerasa enak; dan di pace 5-3 kerasa butuh effort lebih dan mungkin karena kurang responsifnya. Pace ideal 6-7, breathablility baik, pemakaian 45km, landing stabil, tidak terasa berat justru ringan banget,  untuk yg sudah biasa lari, bukan buat newbie. Untuk race bisa tp hingga 5-10km. Diatas 10km terasa tambah keras"
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "265.4 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "78.1 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "93.1 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "72.7 mm"
-}
-],
 "sumber": [
-"Form baru: Mills Dynaplate",
-"Form lama: Mills Dynaplate"
-]
+"Form baru: MILLS_DYNAPLATE RUSH M2"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Lembek tapi menahan",
+"skor": 5.5
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di midfoot (salah titik)",
+"skor": 4.5
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 7.5
+},
+{
+"label": "Plate",
+"hasil": "Nylon plate"
+},
+{
+"label": "Shank",
+"hasil": "TPU / plastik shank"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 3.6,
+"tebalToe": 3.6,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh"
+},
+"profilLari": {
+"footStrike": "Heel strike",
+"pace": "7,0"
+},
+"pembuka": "Dynaplate Rush M2 adalah sepatu tempo dari Mills yang ringan dan memantul dengan harga terjangkau. Bobotnya 189,5 g, lebih ringan dari 93% sepatu running yang kami tes, dan rebound-nya 51,6% di heel dan 50,8% di forefoot. Saat lari 10-21 km, landing lembut dan stabil, enak dibawa ngebut, dan kaki tidak ada keluhan setelahnya. Nylon plate-nya membantu dorongan, tapi titik tekuknya ada di midfoot, bukan di area ball. Kelemahannya ada di daya tahan: outsole karet tipisnya habis tembus setelah dremel, dan mesh vamp bolong di detik ke-4. Forefoot dan toe box-nya sempit (93,1 mm dan 72,7 mm) tapi instep tinggi, dan ada heel slip yang sedikit tapi konsisten. Dengan harga Rp649.000, Dynaplate Rush M2 pas buat kaki ramping yang cari sepatu tempo murah."
 },
 "running-geoff-max-mx-faster-v2-20": {
 "dropHeel": {
@@ -4276,10 +4950,62 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Ripstop + Gridstop Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Synthetic leather / PU + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Gridstop Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Synthetic/TPU + Gridstop Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Faux Leather"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Faux Leather"
+},
+{
+"bagian": "Eyelet",
+"material": "Webbing / nylon + Faux Leather"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & Synthetic leather"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU & Synthetic leather",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "mesh",
+"material": "meshGridstop Mesh",
 "sebelum": 0.3,
 "hasil": "Bolong/sobek detik ke-2",
 "skor": 2.0,
@@ -4301,39 +5027,20 @@
 }
 ],
 "lining": {
-"material": "Tricot",
-"hasil": "Bolong/sobek detik ke-4"
+"material": "Textile / kain",
+"hasil": "Bolong/sobek detik ke-4",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "mesh and synthethic leather"
-},
-{
-"bagian": "Vamp",
-"material": "mesh"
-},
-{
-"bagian": "Quarter",
-"material": "mesh"
-},
-{
-"bagian": "Lidah",
-"material": "synthethic layer layered with mesh"
-},
-{
-"bagian": "Lining",
-"material": "tricot fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "tpu film"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Ya"
 }
-]
 },
 "outsole": {
 "dremel": [
 {
+"area": "Heel",
 "material": "Karet solid (solid rubber)",
 "sebelum": 6.3,
 "setelah": 3.8,
@@ -4345,14 +5052,25 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "balanced"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+},
+{
+"label": "Kedalaman lug",
+"hasil": "3 mm"
+}
+]
 },
 "midsole": {
+"material": [
+"IMEVA / Phylon (injection EVA)"
+],
 "heel": 12.0,
 "forefoot": 17.0,
 "kelasHeel": "Soft",
-"kelasForefoot": "Firm",
-"selisih": 5.0
+"kelasForefoot": "Firm"
 },
 "traction": [
 {
@@ -4366,14 +5084,14 @@
 "level": "Low"
 },
 {
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
+"kondisi": "batu basah berlumut (trail)",
+"hasil": "Low (licin)",
+"level": "Low"
 },
 {
-"kondisi": "basah setelah dremel",
-"hasil": "low",
-"level": "Low"
+"kondisi": "tanah basah / berlumpur (trail)",
+"hasil": "High (nge-grip)",
+"level": "High"
 }
 ],
 "tangan": [
@@ -4412,6 +5130,42 @@
 {
 "label": "Kerapian panel & lem",
 "hasil": "Rapi & simetris"
+},
+{
+"label": "Jenis tongue",
+"hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Flared (melengkung keluar)"
+},
+{
+"label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
 }
 ],
 "wear": [
@@ -4444,6 +5198,14 @@
 "hasil": "Terjepit"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -4466,6 +5228,14 @@
 {
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Pegal ringan"
+},
+{
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Trail / tanah"
 },
 {
 "label": "Karakter cushioning",
@@ -4500,6 +5270,14 @@
 "hasil": "Tidak ada keluhan"
 },
 {
+"label": "Area yang pegal (jalan / lari)",
+"hasil": "Achilles/betis"
+},
+{
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Trail"
 }
@@ -4513,59 +5291,55 @@
 "catatan": {
 "insight": "[Cocok untuk: Standing in long time, Walking, Fast Walk, Running]\n[Support feel: Good · COP: Neutral · kompensasi: Mild · risiko: Low]\n[Overall fit: Adequate]\nupper terasa ringkih, namun breathability terasa baik sekali.  pas di air, tembusnya cepat.  saat turunan di tanah kering grip sekali, di permukaan licin sangat licin.  saat dipakai lari tumit bawah terasa sakit dan tumit di area atas tergesek2, vs toe boxnya lebih pas, artinya dari versi sebelumnya diperbaiki fitnya menjadi lebih pas, namun resikonya dalah fit yang lebih ketat seperti ini.  sedang dipakai lari, dan uphill, bagian dalam kaki tidak bergesekan.  insole terasa panjang, stabiliaty terasa bagus di bagian heel.  midsole terasa empuk, ketemy batu batu sangat teraedam impactnya, hanya saja ketika ada batu tajam tetap terasa. tidak kerasa mantul mantul.  turunan trek batu terasa licin vs trek pasir dan tanah sangat ngegrip.  selama pemakaian tidak ada pegal"
 },
-"tractionRetensi": "Fair",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "267.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "49.7 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "95.2 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "82.4 mm"
-}
-],
 "sumber": [
-"Form baru: Geoff MX Faster V2",
-"Form lama: Geoff MX Faster V2"
-]
+"Form baru: GEOFF MAX_MX FASTER V2"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Terlalu kaku",
+"skor": 7.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Lentur",
+"skor": 6.5
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 6.6,
+"tebalToe": 2.9,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh"
+},
+"profilLari": {
+"footStrike": "Heel strike"
+},
+"pembuka": "MX Faster V2 adalah sepatu trail dari Geoff Max yang terjangkau, dengan outsole awet tapi upper yang ringkih. Outsole karet solidnya terkikis 2,5 mm dari 6,3 mm (sisa 60%), dan grip-nya high di permukaan kering, tapi low di permukaan basah. Upper gridstop mesh-nya bolong di detik ke-2 tes dremel, tercepat di batch ini, dan lining-nya bolong di detik ke-4. Midsole-nya empuk (12 HA di heel) tapi pantulannya biasa, dan saat lari landing empuk tapi goyang dan toe-off terasa berat. Drop-nya sangat tinggi (14,1 mm), heel counter terlalu kaku, dan ruang jari terasa terjepit. Upper-nya sejuk dan kaki tidak ada keluhan setelah lari 5-10 km di trail. Dengan harga Rp599.000, MX Faster V2 cocok buat trail santai dengan budget terbatas, bukan untuk medan basah."
 },
 "running-geoff-max-mx-faster-v1-21": {
 "dropHeel": {
@@ -4952,10 +5726,62 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "mesh",
+"material": "Engineered mesh",
 "sebelum": 1.2,
 "setelah": 0.6,
 "terkikis": 0.6,
@@ -4973,39 +5799,20 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "mesh"
-},
-{
-"bagian": "Vamp",
-"material": "mesh"
-},
-{
-"bagian": "Quarter",
-"material": "mesh"
-},
-{
-"bagian": "Lidah",
-"material": "combination material mesh with padding"
-},
-{
-"bagian": "Lining",
-"material": "fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU film"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Ya"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "ASICS Hybrid ASICSGRIP (trail)",
 "sebelum": 4.8,
 "setelah": 3.6,
 "aus": 1.2,
@@ -5016,14 +5823,25 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "balanced"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+},
+{
+"label": "Kedalaman lug",
+"hasil": "2,9 mm"
+}
+]
 },
 "midsole": {
+"material": [
+"FF Blast Max"
+],
 "heel": 12.0,
 "forefoot": 13.5,
 "kelasHeel": "Soft",
-"kelasForefoot": "Balanced",
-"selisih": 1.5
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -5034,16 +5852,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -5089,8 +5897,40 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Normal"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -5196,59 +6036,56 @@
 "catatan": {
 "insight": "[Cocok untuk: Standing in long time, Walking, Fast Walk, Running]\n[Support feel: Excellent · COP: Neutral · kompensasi: Mild · risiko: Low]\n[Overall fit: Excellent]\nTrabuco 14 menawarkan upper yang lebih solid dan strong dibanding pendahulunya trabuco 13 yang sobek samping.  upper ini juga cepat kering, terhitung kurang dari 24 jam sudah teramati kering hanya dengan diangin anginkan di luar ruangan.  buka upper anti air tetapi sangat cukup, sirkulasi saat keluar masuk air baik dan tidak ada air terjebak berlebihan di dalam.  di tnegah hari terasa adem karena sirkulasi udara juga baik.  karakter midsole ff blast max yang berbahan polyelofin elastomer (POE) sedikit banyak mirip dengan Novablast 5, tetapi somehow terasa stabil ga semantul-mantul dan seliar di novablast 5, padahal bahan midsolenya sama.  justru kerasa banget midsole ini meredam impact dengan baik sambil memberikan sedikit pantulan, dan digabung dengan geometri sepatunya, dia menawarkan kestabilan di level yang sama dengan kayano 31.  beberapa kali tester mendarat dengan posisi kaki tidak lurus, atau mengahntam keras yang impactnya seharusnya terasa ke ankle (trek sama dicoba dengan nike zegama 2 dan terasa sekali impact ke ankle), di sepatu ini justru sangat diminimalisir, terbukti dengan fatigue yang sangat minimal setelah pemakaian dan di esok hari sudah tidak terasa impactnya, juga posisi miring tadi yang seharusnya mungkin menghasilkan ankle sprain di sepatu biasa, justru aman sekali tanpa ada resiko berarti = terbukti mencegah ankle sprain di medan yang tidak bersahabat.  geometeri sepatu dan karakter misolenya ini juga supportive sekali jika digunakan hanya berjalan / hiking.  Grip di permukaan lumpur, pasir, tanah, makadam, sangat bagus, bahkan di permukaan basah dan licin mendekati kekuatan grip vibram.  permukaan daun juga dpat dilibas dengan baik.  overall ini terasa seperti sepatu yang rata kanan statnya secara excellent dan berfokus pada safety, tapi bukan sepatu yang super agresif"
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "283.3 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "73.5 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "101.9 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "87.8 mm"
-}
-],
 "sumber": [
-"Form baru: Asics Trabuco 14",
-"Form lama: Asics Trabuco 14"
-]
+"Form baru: ASICS_GEL-TRABUCO 14"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 4.2,
+"tebalToe": 4.7,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Midfoot strike"
+},
+"pembuka": "Gel-Trabuco 14 adalah sepatu trail dari ASICS dengan material paling tahan banting di batch ini. Upper engineered mesh, overlay TPU, dan lining-nya nyaris tidak rusak setelah dremel, dan outsole ASICSGRIP-nya cuma terkikis 1,2 mm dari 4,8 mm (sisa 75%). Midsole FF Blast Max-nya memantul 50% di heel dan forefoot, lebih tinggi dari sekitar 70% sepatu running yang kami tes. Saat dipakai, jalan terasa stabil tanpa keluhan, landing lembut, dan enak dibawa ngebut, walau saat lari terasa agak goyang. Forefoot dan toe box-nya lebar (101,9 mm dan 87,8 mm) dengan instep tinggi, jadi jari bisa melebar bebas. Bobotnya 280 g, sedikit di atas rata-rata. Dengan harga Rp2.199.000, Trabuco 14 pas buat pelari trail yang butuh sepatu awet dan nyaman untuk jarak jauh."
 },
 "running-gumi-vega-23": {
 "dropHeel": {
@@ -5295,10 +6132,57 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Double Jacquard Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Double Jacquard Mesh"
+},
+{
+"bagian": "Vamp",
+"material": "Double Jacquard Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Double Jacquard Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Jacquard mesh",
 "sebelum": 1.3,
 "setelah": 0.6,
 "terkikis": 0.7,
@@ -5309,35 +6193,19 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-3"
+"hasil": "Bolong/sobek detik ke-3",
+"kualitas": "Very Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 2.3,
 "setelah": 1.4,
@@ -5349,7 +6217,12 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "balanced"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
 "material": [
@@ -5359,13 +6232,7 @@
 "heel": 15.0,
 "forefoot": 13.5,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Balanced",
-"lain": [
-8.5,
-11.5
-],
-"transisi": "Satu zona dominan, ganggu gait",
-"selisih": 1.5
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -5376,16 +6243,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -5431,8 +6288,40 @@
 "hasil": "Gusseted tongue (full)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -5449,6 +6338,10 @@
 "hasil": "Stabil"
 },
 {
+"label": "Torsional saat jalan / belok",
+"hasil": "Natural"
+},
+{
 "label": "Fit toe box",
 "hasil": "Lega"
 },
@@ -5459,6 +6352,14 @@
 {
 "label": "Ruang jari (toe splay)",
 "hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 },
 {
 "label": "Berdiri diam lama",
@@ -5485,8 +6386,16 @@
 "hasil": "Pegal ringan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "9,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -5525,6 +6434,10 @@
 "hasil": "Lutut"
 },
 {
+"label": "Breathability",
+"hasil": "Biasa"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Easy run"
 }
@@ -5538,59 +6451,57 @@
 "catatan": {
 "insight": "[Cocok untuk: Walking, Fast Walk, Running]\n[Support feel: Fair · COP: Neutral · kompensasi: Mild · risiko: Low]\n[Overall fit: Good]\nSepatu terasa lebar dan spacious, toe splay dimungkinkan, dan fittingnya benar benar lebar, namun ini berdampak pada fitting di ball of foot yang agak lebar sedikit, dan di collar yang cenderung lebar, sehingga jika tidak diikat dengan tepat dan menggunakan runner's knot ada masalah sedikit slip namun tidak lepas. Solusi wajib pakai runner's knot, tali ganti denan yang lebih panjang.  Terasa lebih enak di pace 7 atau lebih kecil, ketimbang pace 8 atau lebih besar. Geomteri sepatu seperti ngajak atau mempermudah lari cepat, faktor rocker/toe spring. Sol terasa memberikan sedikit energy return meski tidak snappy. Saat berjalan di permukaan tidak rata, kadang bisa menjaga kaki stabil, namun dalam tes 10K terjadi 3x kaki mendarat tidak lurus dan hampir menuju ankle sprain sampai kemudian diluruskan lagi sehingga terbilang aman. Ketika di jalan jelek, feedback dan impact terasa sekali di telapak kaki bagian metatarsal dan platar fascia, dampaknya terasa sekita 90% impactnya terasa, mirip dengan lari dengan sol minimal. After lari fatigue dan pain dari impact ini masih terasa dalam 24 jam.  Memacu speed dengan sepatu ini tidak membuat heart rate lambat naiknya, normal saja. Ketika dipakai jalan; otot calf terasa menstabilkan posisi kaki, berbeda saat lari otot calf tidsk terasa kerja keras namun load ke lutut yang terasa lebih besar. Getaran saat impact di kaki juga terus terasa sampai lutut dan otot glutes"
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "yes"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "277.3 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "44.2 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "98.9 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "77.0 mm"
-}
-],
 "sumber": [
-"Form baru: GUMI Vega",
-"Form lama: GUMI Vega"
-]
+"Form baru: GUMI_VEGA"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 5.2,
+"tebalToe": 5.2,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Midfoot strike",
+"pace": "9,0"
+},
+"pembuka": "Vega adalah daily trainer dari GUMI yang murah dan lega, tapi berat dan kurang nyaman dibawa lari. Bobotnya 347 g, lebih berat dari 93% sepatu running yang kami tes, dan rebound heel-nya cuma 39,2% walau midsole-nya berbahan eTPU. Saat lari, landing terasa keras dan goyang, dan tester merasakan beban di lutut setelah lari 5-10 km. Toe box-nya lega dan jari bisa melebar bebas, tapi ada heel slip yang sedikit tapi konsisten. Upper jacquard mesh-nya nyaris tidak rusak setelah dremel, tapi lining kainnya bolong di detik ke-3. Outsole karetnya cukup awet (sisa 61%) dan grip-nya high di permukaan kering maupun basah. Dengan harga Rp499.900, Vega lebih cocok untuk jalan dan easy run pendek ketimbang latihan rutin."
 },
 "running-ortus-hyperblast-3-0-24": {
 "dropHeel": {
@@ -5974,24 +6885,14 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
-"dremel": [
-{
-"bagian": "Vamp",
-"material": "Mesh",
-"sebelum": 0.7,
-"hasil": "Bolong/sobek detik ke-8",
-"skor": 5.0,
-"kualitas": "Fair"
-}
-],
-"lining": {
-"material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-6"
-},
 "bagian": [
 {
 "bagian": "Toe box",
 "material": "Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Mesh + Synthetic/TPU"
 },
 {
 "bagian": "Vamp",
@@ -6002,19 +6903,68 @@
 "material": "Mesh"
 },
 {
-"bagian": "Lidah",
-"material": "Synthetic fabric"
+"bagian": "Tongue",
+"material": "Textile/kain"
 },
 {
-"bagian": "Lining",
-"material": "Synthetic fabric"
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Mesh"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Stitched Overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
 }
 ],
-"burn": "No Leather"
+"panel": "Stitched Overlay",
+"panelMaterial": "TPU",
+"dremel": [
+{
+"bagian": "Vamp",
+"material": "Monofilament mesh",
+"sebelum": 0.7,
+"setelah": 0.0,
+"terkikis": 0.7,
+"hasil": "Bolong/sobek detik ke-8",
+"skor": 5.0,
+"kualitas": "Fair"
+}
+],
+"lining": {
+"material": "Textile / kain",
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
+},
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
+}
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Ardiles (compound merek sendiri)",
 "sebelum": 1.7,
 "setelah": 0.3,
 "aus": 1.4,
@@ -6024,7 +6974,13 @@
 "kualitas": "Fair"
 }
 ],
-"standar": "Karet standar"
+"standar": "Karet standar",
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
 "material": [
@@ -6033,9 +6989,7 @@
 "heel": 14.0,
 "forefoot": 12.5,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Soft",
-"plate": "Carbon Plate",
-"selisih": 1.5
+"kelasForefoot": "Soft"
 },
 "traction": [
 {
@@ -6046,16 +7000,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -6082,7 +7026,7 @@
 },
 {
 "label": "Shank / stability element",
-"hasil": "Lainnya"
+"hasil": "Tidak ada"
 },
 {
 "label": "Rocker (lengkungan sole)",
@@ -6101,8 +7045,40 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -6135,8 +7111,20 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Beban terasa seimbang"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -6153,6 +7141,18 @@
 {
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Pegal ringan"
+},
+{
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
+},
+{
+"label": "Karakter cushioning",
+"hasil": "Firm / responsif"
 },
 {
 "label": "Landing / impact",
@@ -6187,6 +7187,10 @@
 "hasil": "Achilles/betis"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -6200,59 +7204,54 @@
 "catatan": {
 "insight": "[Support feel: Good · COP: Neutral · kompensasi: Mild · risiko: medium]\n[Overall fit: Excellent]\nTerasa ringan saat pemakaian, dibawa speed kerasa lebih ringan.  Saat landing terasa stabil, fitting cukup spacious tetapi tidak longgar. Saran true to size, sangat bouncy. Easy pace di pace 7 masih terasa nyaman, namun ideal di pace 3-4. Pantulannya cukup ramah bagi banyak user dan yang baru mulai pakai plat karbon. Note TECHNOLOGY\nHYPERSkin\n* Upper menggunakan advanced mesh technology dengan material ringan dan breathable.\n* Memiliki mikro pori untuk sirkulasi udara maksimal, menjaga kaki tetap sejuk dan nyaman saat aktivitas intens.\nEVOBLAST PRO\n• Insole anatomis yang mengikuti kontur alami kaki.\n* Membantu distribusi tekanan lebih merata serta meredam benturan untuk mengurangi fatigue.\nPOWERSHOCK+\nCompound insole eksklusit yang dirancang untuk etisiensi energi\n* Membantu mengubah impact saat pijakan menjadi dorongan ke depan yang lebih responsit.\nPOWER FLY PLATE\n\" Full-length carbon fiber plate di bagian midsole.\n*Bertungsi seperti pegas yang menyimpan energi saat landing dan melepasnya saat toe-oft.\n* Memberikan sensasi propulsion lebih eksplosif.\nNF ELITE\nMidsole berbahan supercritical foam bertekanan tinggi CO2\nSangat ringan, empuk, responsif, dan mendukung lari jarak jauh maupun pace tinggi\nULTRAGRIP+\nOutsole berbahan CPU rubber dengan daya tahan tinggi\n* Memberikan grip maksimal di berbagai permukaan dan durabilitas lebih lama."
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "yes"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "270.1 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "63.0 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "95.9 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "90.8 mm"
-}
-],
 "sumber": [
-"Form baru: Ardiles RunnerGIze",
-"Form lama: Ardiles RunnerGIze"
-]
+"Form baru: ARDILES_RUNNERGIZE"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 8.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 6.5
+},
+{
+"label": "Plate",
+"hasil": "Carbon fiber plate (full length)"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVO BLAST PRO + POWER SHOCK+",
+"lepas": "Ya",
+"tebalHeel": 3.6,
+"tebalToe": 3.4,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {},
+"pembuka": "RunnerGize adalah sepatu race dari Ardiles dengan carbon plate full-length dan bobot ringan. Bobotnya 221,5 g, lebih ringan dari sekitar 83% sepatu running yang kami tes, dan midsole supercritical EVA-nya punya rebound heel 48,6%. Saat lari, pantulannya responsif, landing stabil, dan enak dibawa ngebut, jadi pas untuk tempo dan interval. Torsional-nya sangat kaku dan rocker-nya agresif, dengan drop sangat tinggi (15,4 mm). Toe box-nya lebar (90,8 mm) dan jari bisa melebar bebas, tapi tester merasakan pegal ringan di Achilles dan betis setelah lari. Kelemahan terbesarnya di daya tahan: outsole-nya terkikis sampai tinggal 18% setelah dremel, mesh vamp bolong di detik ke-8, dan lining di detik ke-6. Dengan harga Rp2.699.000, RunnerGize cocok buat sesi cepat dan race, bukan untuk mileage harian."
 },
 "running-910-aurorun-stride-27": {
 "dropHeel": {
@@ -6299,10 +7298,62 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mesh + Jacquard Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Mesh + Synthetic/TPU + Jacquard Mesh"
+},
+{
+"bagian": "Vamp",
+"material": "Mesh + Jacquard Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Mesh + Synthetic/TPU + Jacquard Mesh"
+},
+{
+"bagian": "Tongue",
+"material": "Textile/kain + Synthetic/TPU"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Synthetic/TPU + Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic leather / PU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU & PU Leather"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU & PU Leather",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Jacquard mesh",
 "sebelum": 0.7,
 "hasil": "Bolong/sobek detik ke-6",
 "skor": 4.0,
@@ -6311,35 +7362,20 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Synthethic layer"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Karet solid (solid rubber)",
 "sebelum": 2.6,
 "setelah": 0.9,
 "aus": 1.7,
@@ -6349,17 +7385,22 @@
 "kualitas": "Fair"
 }
 ],
-"standar": "Karet standar"
+"standar": "Karet standar",
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"910 Rapid Foam+"
 ],
 "heel": 19.0,
 "forefoot": 18.0,
 "kelasHeel": "Firm",
-"kelasForefoot": "Firm",
-"selisih": 1.0
+"kelasForefoot": "Firm"
 },
 "traction": [
 {
@@ -6370,16 +7411,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -6425,8 +7456,40 @@
 "hasil": "Semi-gusseted tongue"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -6532,59 +7595,52 @@
 "catatan": {
 "insight": "[Cocok untuk: Fast Walk, Running]\n[Support feel: Fair · COP: Neutral · kompensasi: None · risiko: Low]\n[Overall fit: Good]\nUpper\n- memeluk dengan sangat baik, true to size\n- Ada sedikit ganjel di jari manis kaki\n- Heel counter bagus di jalanan ga rata\n- Ga panas buat easy run\nMidsole\n- pace 7 kebawah baru kerasa midsolenya, pace 7-10 kerasa keras ga ada cushion tapi bouncy\n- saran terbaik form lari adalah heel strike, mid strike ga akan kerasa apa apa, forefoot strike masih oke\n- Rocker ga kerasa, ga da tambahan speed apapun di pace 6, cuma lebih kerasa cushion dan bouncy aja untuk form heel strike\n- Stabilitas cukup bagus\nOutsole\n- grip bagus pisan di jalan aspal bahkan sedikit berpasir"
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "262.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "57.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "93.7 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "81.3 mm"
-}
-],
 "sumber": [
-"Form baru: 910 AURORUN STRIDE",
-"Form lama: 910 AURORUN STRIDE"
-]
+"Form baru: 910_AURORUN STRIDE"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "910 Pulse / Impulse Foam",
+"lepas": "Ya",
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {},
+"pembuka": "Aurorun Stride adalah daily trainer dari 910 yang ringan dan stabil, tapi bukan sepatu yang memantul. Bobotnya 221,6 g, lebih ringan dari sekitar 80% sepatu running yang kami tes. Midsole Rapid Foam+-nya cenderung keras (19 HA di heel) dengan rebound cuma 40,6%, jadi landing terasa lembut dan stabil tapi pantulannya biasa saja. Heel counter-nya kokoh, transisi dari heel ke toe mulus, dan kaki tidak ada keluhan setelah jalan maupun lari. Kelemahannya ada di daya tahan: mesh vamp dan lining sama-sama bolong di detik ke-6 tes dremel, dan outsole karetnya aus sampai tinggal 35%. Forefoot-nya sempit (93,7 mm) dan instep rendah, sampai jari terasa terjepit. Dengan harga Rp729.900, Aurorun Stride pas buat kaki ramping yang cari sepatu ringan untuk jalan cepat dan lari santai."
 },
 "running-ortus-solar-2-0-28": {
 "dropHeel": {
@@ -6973,11 +8029,65 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Woven engineered upper"
+},
+{
+"bagian": "Toe cap",
+"material": "Woven engineered upper"
+},
+{
+"bagian": "Vamp",
+"material": "Woven engineered upper"
+},
+{
+"bagian": "Quarter",
+"material": "Woven engineered upper"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Woven engineered upper",
 "sebelum": 10.0,
+"setelah": 0.0,
+"terkikis": 10.0,
 "hasil": "Bolong/sobek detik ke-10",
 "skor": 6.0,
 "kualitas": "Fair"
@@ -6985,39 +8095,20 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "Tpu layer bentuk logo"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Mills (compound merek sendiri)",
 "sebelum": 1.4,
 "setelah": 0.1,
 "aus": 1.3,
@@ -7027,15 +8118,22 @@
 "kualitas": "Poor"
 }
 ],
-"standar": "Karet standar"
+"standar": "Karet standar",
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
+"material": [
+"Mills PBX Foam"
+],
 "heel": 15.5,
 "forefoot": 13.0,
 "kelasHeel": "Balanced",
-"kelasForefoot": "Balanced",
-"plate": "Carbon Plate",
-"selisih": 2.5
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -7046,16 +8144,6 @@
 {
 "kondisi": "basah",
 "hasil": "Medium (daya grip berkurang)",
-"level": "Medium"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "medium",
-"level": "Medium"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
 "level": "Medium"
 }
 ],
@@ -7081,10 +8169,6 @@
 "hasil": "Carbon fiber plate (full length)"
 },
 {
-"label": "Shank / stability element",
-"hasil": "Lainnya"
-},
-{
 "label": "Rocker (lengkungan sole)",
 "hasil": "Agresif"
 },
@@ -7101,7 +8185,35 @@
 "hasil": "Non-gusseted tongue (lepas)"
 },
 {
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
+},
+{
 "label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
 "hasil": "Ya"
 }
 ],
@@ -7135,8 +8247,20 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Pegal di arch"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -7155,8 +8279,16 @@
 "hasil": "Pegal ringan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "10-21 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "7,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -7195,6 +8327,10 @@
 "hasil": "Achilles/betis"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -7208,61 +8344,53 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Good · COP: Lateral Bias · kompensasi: Mild · risiko: Low]\n[Overall fit: Good]\nUpper ada beberapa bagian tpu layer yang mengganggu. Insole kepanjangan 2cm tetapi tidak mempengaruhi gait dan feel. Jangan diikat terlalu keras agar tidak menjadi hotspot di bagian atas.  Ideal untuk jarak marathon, untuk tempo dan race. Secara test plat karbon tidak terlalu terasa, lebih terasa midsolenya. Ada kemungkinan butuh pace lebih kecil dari 5 agar plat karbon lebih terasa."
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "291.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "51.3 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "102.3 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "88.5 mm"
-}
-],
 "sumber": [
-"Form baru: MILLS Enercharge M 1",
-"Form baru (tab tambahan): Mills Enercharge M1",
-"Form lama: MILLS Enercharge M 1",
-"Form lama: Mills Enercharge M1"
-]
+"Form baru: MILLS_ENERCHARGE M1"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Sangat kaku",
+"skor": 8.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Carbon fiber plate (full length)"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 3.9,
+"tebalToe": 3.9,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Ya"
+},
+"profilLari": {
+"footStrike": "Forefoot strike",
+"pace": "7,0"
+},
+"pembuka": "Enercharge M1 adalah sepatu race dari Mills dengan carbon plate yang stabil dan responsif, tapi berat untuk kelasnya. Bobotnya 293,4 g, lebih berat dari 83% sepatu running yang kami tes. Midsole PBX Foam-nya memantul 49,6% di forefoot, dan saat lari 10-21 km landing terasa lembut dan stabil, toe-off terbantu, dan enak dibawa ngebut. Upper woven-nya baru bolong di detik ke-10 tes dremel dan lining-nya nyaris utuh. Kelemahan terbesarnya di outsole: karetnya terkikis sampai tinggal 7% setelah dremel, dan grip-nya cuma medium di permukaan kering maupun basah. Forefoot-nya lebar (102,3 mm), tapi tester merasa beberapa lapisan TPU di upper mengganggu dan ada pegal ringan di betis setelah lari. Dengan harga Rp1.799.000, Enercharge M1 cocok buat long run dan tempo bagi pelari kaki lebar."
 },
 "running-mills-enercharge-m2-32": {
 "dropHeel": {
@@ -7309,11 +8437,65 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Toe cap",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Vamp",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Quarter",
+"material": "Mills Hyperlite upper"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Synthetic/TPU + Internal heel counter (TPU)"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Mills Hyperlite upper",
 "sebelum": 0.3,
+"setelah": 0.0,
+"terkikis": 0.3,
 "hasil": "Bolong/sobek detik ke-6",
 "skor": 4.0,
 "kualitas": "Poor"
@@ -7321,39 +8503,20 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Hampir tidak rusak"
+"hasil": "Hampir tidak rusak",
+"kualitas": "Excellent"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
-},
-{
-"bagian": "Penguat (reinforcement)",
-"material": "TPU FILM"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-],
-"burn": "No Leather"
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "Mills (compound merek sendiri)",
 "sebelum": 1.0,
 "setelah": 0.7,
 "aus": 0.3,
@@ -7363,15 +8526,22 @@
 "kualitas": "Excellent"
 }
 ],
-"standar": "Karet standar"
+"standar": "Karet standar",
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
+"material": [
+"Mills PBX Foam"
+],
 "heel": 12.5,
 "forefoot": 13.5,
 "kelasHeel": "Soft",
-"kelasForefoot": "Balanced",
-"plate": "Carbon Plate",
-"selisih": 1.0
+"kelasForefoot": "Balanced"
 },
 "traction": [
 {
@@ -7382,16 +8552,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -7417,10 +8577,6 @@
 "hasil": "Carbon fiber plate (full length)"
 },
 {
-"label": "Shank / stability element",
-"hasil": "Lainnya"
-},
-{
 "label": "Rocker (lengkungan sole)",
 "hasil": "Agresif"
 },
@@ -7434,10 +8590,42 @@
 },
 {
 "label": "Jenis tongue",
-"hasil": "Non-gusseted tongue (lepas)"
+"hasil": "Burrito tongue (nyambung 1 sisi)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
 },
 {
 "label": "Padding di collar?",
+"hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
 "hasil": "Ya"
 }
 ],
@@ -7471,6 +8659,14 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -7495,8 +8691,16 @@
 "hasil": "Sakit di titik tertentu"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "6,5"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -7535,6 +8739,10 @@
 "hasil": "Achilles/betis"
 },
 {
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Tempo / interval"
 }
@@ -7548,59 +8756,53 @@
 "catatan": {
 "insight": "[Cocok untuk: Running]\n[Support feel: Fair · COP: None · kompensasi: Pronounced · risiko: medium]\n[Overall fit: Adequate]\nLebih enak pake cadence, platnya karskternya lebih kerasa dan harus di pace tinggi (dibawah 7). Di jalan rusak bikin sakit kaki dan terasa ke ankle, shock absorbtion kurang. Karakter midsole tidak berubah sepanjang 21 km. Cukup supportive dan prediksi bisa untuk 42 km. Insole lebih panjang 2cm. Tapi tidak disarankan downsize.  Pantulan dan energy return terasa 5-10% lebih memantul dibading M1 (versi sebelumnya). Secara test plat karbon tidak terlalu terasa, lebih terasa midsolenya. Ada kemungkinan butuh pace lebih kecil dari 5 agar plat karbon lebih terasa.  Secara subjektif upper lebih nyaman daripada versi M1"
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "295.7 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "54.5 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "102.4 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "75.2 mm"
-}
-],
 "sumber": [
-"Form baru: MILLS ENERCHARGE M2",
-"Form lama: MILLS ENERCHARGE M2"
-]
+"Form baru: MILLS_ENERCHARGE M2"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Kaku",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Carbon fiber plate (full length)"
+},
+{
+"label": "Rocker",
+"hasil": "Agresif"
+}
+],
+"insole": {
+"material": "EVA insole biasa",
+"lepas": "Ya",
+"tebalHeel": 4.1,
+"tebalToe": 4.1,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Ya"
+},
+"profilLari": {
+"footStrike": "Forefoot strike",
+"pace": "6,5"
+},
+"pembuka": "Enercharge M2 adalah sepatu race dari Mills yang paling seimbang di keluarga Mills yang kami tes. Rebound forefoot-nya 54,2%, lebih tinggi dari 90% sepatu running yang kami tes, dan stack-nya tinggi (43,4 mm di heel) dengan midsole PBX Foam yang empuk (12,5 HA). Saat lari, landing lembut dan stabil, toe-off terbantu, dan enak dibawa ngebut, terutama dengan cadence tinggi. Outsole-nya awet untuk ketebalannya (sisa 70% setelah dremel) dengan grip high di permukaan kering dan basah, dan lining-nya nyaris tidak rusak. Kelemahannya ada di upper Hyperlite yang bolong di detik ke-6, dan tester merasakan pegal ringan di betis setelah lari. Bobotnya 271,3 g, lebih ringan 22 g dari Enercharge M1. Dengan harga Rp1.799.000, Enercharge M2 pas buat tempo sampai race dengan sepatu carbon yang stabil."
 },
 "running-akross-traxion-moa-33": {
 "dropHeel": {
@@ -14560,6 +15762,58 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Eyelet",
+"material": "Webbing / nylon"
+},
+{
+"bagian": "Shoe laces",
+"material": "Textile/kain"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "Printed overlay"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "Printed overlay",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
@@ -14567,41 +15821,27 @@
 "sebelum": 0.8,
 "setelah": 0.3,
 "terkikis": 0.5,
-"hasil": "Sedikit rusak",
-"skor": 8.0,
-"kualitas": "Very Good"
+"hasil": "Rusak tapi tidak bolong/sobek",
+"skor": 7.0,
+"kualitas": "Good"
 }
 ],
 "lining": {
-"material": "Textile/kain",
-"hasil": "Bolong/sobek detik ke-6"
+"material": "Textile / kain",
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh dan tpu film"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Padded mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
+"air": {
+"proteksi": "Water-repellent (coating DWR)",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-]
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
+"material": "910 (compound merek sendiri)",
 "sebelum": 5.3,
 "setelah": 3.5,
 "aus": 1.8,
@@ -14612,17 +15852,21 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "Firm"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Sebagian / zonal"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"910 Airflex"
 ],
 "heel": 20.0,
 "forefoot": 17.5,
-"kelasHeel": "Balanced",
-"kelasForefoot": "Soft",
-"selisih": 2.5
+"kelasHeel": "Firm",
+"kelasForefoot": "Firm"
 },
 "traction": [
 {
@@ -14636,14 +15880,14 @@
 "level": "Medium"
 },
 {
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
+"kondisi": "batu basah berlumut (trail)",
+"hasil": "Medium (daya grip berkurang)",
+"level": "Medium"
 },
 {
-"kondisi": "basah setelah dremel",
-"hasil": "medium",
-"level": "Medium"
+"kondisi": "tanah basah / berlumpur (trail)",
+"hasil": "High (nge-grip)",
+"level": "High"
 }
 ],
 "tangan": [
@@ -14660,6 +15904,22 @@
 "hasil": "Di area ball (natural)"
 },
 {
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang"
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank / stability element",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker (lengkungan sole)",
+"hasil": "Ringan"
+},
+{
 "label": "Kualitas jahitan",
 "hasil": "Rapi"
 },
@@ -14668,16 +15928,44 @@
 "hasil": "Rapi & simetris"
 },
 {
-"label": "Shank",
-"hasil": "Tidak ada"
+"label": "Jenis tongue",
+"hasil": "Non-gusseted tongue (lepas)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Quick lace / speed lace (cord + toggle)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Elastis"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Normal"
 },
 {
 "label": "Padding di collar?",
 "hasil": "Ya"
 },
 {
-"label": "Jenis tongue",
-"hasil": "Non-gusseted tongue (lepas)"
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Contoured (heel cup + arch ringan)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -14690,7 +15978,7 @@
 "hasil": "Tidak ada"
 },
 {
-"label": "Stabilitas lateral (jalan cepat + berhenti mendadak)",
+"label": "Stabilitas lateral (jalan cepat + belok)",
 "hasil": "Stabil"
 },
 {
@@ -14698,16 +15986,32 @@
 "hasil": "Natural"
 },
 {
-"label": "Transisi heel ke toe",
-"hasil": "Mulus"
+"label": "Fit toe box",
+"hasil": "Lega"
 },
 {
-"label": "Karakter cushioning",
-"hasil": "Seimbang"
+"label": "Tekanan di instep",
+"hasil": "Tidak menekan"
+},
+{
+"label": "Ruang jari (toe splay)",
+"hasil": "Jari bisa melebar bebas"
+},
+{
+"label": "Tongue geser saat dipakai",
+"hasil": "Sedikit"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
 },
 {
 "label": "Berdiri diam lama",
 "hasil": "Mulai pegal"
+},
+{
+"label": "Sensasi dominan saat berdiri",
+"hasil": "Tidak nyaman di tumit"
 },
 {
 "label": "Rasa saat jalan (gait)",
@@ -14722,78 +16026,123 @@
 "hasil": "Terkontrol"
 },
 {
-"label": "Kondisi kaki setelah dipakai",
+"label": "Kondisi kaki setelah jalan",
 "hasil": "Pegal ringan"
 },
 {
-"label": "Fit toe box",
-"hasil": "Lega"
+"label": "Jarak sesi lari",
+"hasil": "< 5 km"
 },
 {
-"label": "Tekanan di instep",
-"hasil": "Tidak menekan"
+"label": "Pace rata-rata sesi",
+"hasil": "8"
 },
 {
-"label": "Ruang jari (toe splay)",
-"hasil": "Jari bisa melebar bebas"
+"label": "Permukaan lari",
+"hasil": "Trail / tanah"
+},
+{
+"label": "Karakter cushioning",
+"hasil": "Seimbang"
+},
+{
+"label": "Landing / impact",
+"hasil": "Lembut & stabil"
+},
+{
+"label": "Rasa rebound saat lari",
+"hasil": "Responsif / memantul"
+},
+{
+"label": "Transisi heel ke toe",
+"hasil": "Mulus"
+},
+{
+"label": "Toe-off",
+"hasil": "Lancar / terbantu"
+},
+{
+"label": "Stabilitas saat lari",
+"hasil": "Stabil"
+},
+{
+"label": "Saat pace cepat (strides / interval)",
+"hasil": "Bisa, tapi bukan keahliannya"
+},
+{
+"label": "Kondisi kaki setelah lari",
+"hasil": "Pegal ringan (betis/arch)"
+},
+{
+"label": "Area yang pegal (jalan / lari)",
+"hasil": "Heel"
+},
+{
+"label": "Breathability",
+"hasil": "Sejuk"
+},
+{
+"label": "Rekomendasi pemakaian",
+"hasil": "Trail"
+}
+],
+"bonding": [
+{
+"label": "Hasil tarik bonding (tangan)",
+"hasil": "Tidak terlepas (sudah ditarik kuat)"
 }
 ],
 "catatan": {
 "insight": "[Tipe asli: running shoes · Trail running]\n[Cocok untuk: Walking, Fast Walk, Running]\n[Support feel: Excellent · COP: Neutral · kompensasi: Mild · risiko: Low]\nPelan dan cepat berbeda, di pelan sol terasa lebih memantul, lari terasa lebih cepet. Terasa sangat enak dipakai nanjak berkat gripnya yang sangat pakem dan kokok di pasir merah kering, tanah dan batu. Di batu yg lumpur basah licin dan terjadi slip. Dicoba di tanjakan curam (kurang dari 45 derajat). Sepatu terasa adem, air dengan intensitas tidak terlalu tinggi air tidak menyerap ke upper. Fitting untuk jalan pas, locking dengan baik di collar, instep, alas hingga toe box, bahkan masih bisa bergerak jarinya. Tapi ketika dipakai downhill, jari terasa menabrak ke bagian depan sepatu. Analisa karena lacing system terlalu elastis, saran diganti yg non elastis. Untuk berdiri lama terasa pegal di telapak kaki hingga ke betis, lebih dari 60 menit terasanya, terasa amblas di 60 menit keatas. Tpu fim untuk pelindung di depan dan samping ketinggiannya pas mencegah air masuk. Pull tab membantu pas masukin kaki. Heel cup keras tapi tidak kerasa kaku, supportive dan nyaman. Sol menyerap impact dari ground dengan baik dan batu batu saat terinjak tidak terasa menyakiti telapak. Tes di rumput sangat pakem. Note hanya perlu diwaspadai. Di lumpur basah yang ketemu batu"
 },
-"tractionRetensi": "Good",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "feels asisted"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "260.0 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "53.9 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "93.7 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "79.9 mm"
-}
-],
 "sumber": [
-"Form baru: 910 MARS JEZERO",
-"Form lama: 910 MARS JEZERO"
-]
+"Form baru: 910_YUZA MARS JEZERO"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 7.5
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "910 Pulse / Impulse Foam",
+"lepas": "Ya",
+"tebalHeel": 3.0,
+"tebalToe": 3.0,
+"bentuk": "Contoured (heel cup + arch ringan)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {},
+"pembuka": "Yuza Mars Jezero adalah sepatu trail dari 910 yang unggul di outsole dan stabilitas. Outsole compound 910-nya hanya terkikis 1,8 mm dari 5,3 mm setelah dremel (sisa 66%), dan grip-nya high di permukaan kering. Saat lari di trail, landing terasa lembut dan stabil, pantulannya responsif, dan toe-off terasa terbantu. Midsole Airflex-nya justru keras (20 HA di heel) dengan rebound heel 37,6%, terendah di antara sepatu running yang kami tes, dan drop-nya sangat tinggi (15,2 mm). Mesh vamp-nya rusak tapi tidak bolong, sementara lining kainnya bolong di detik ke-6. Bobotnya 292,3 g, termasuk berat, dan tester merasakan pegal di tumit setelah berdiri lama dan pegal ringan di betis setelah lari. Dengan harga Rp729.900, Mars Jezero pas buat pemula trail yang cari sepatu awet dan stabil dengan harga terjangkau."
 },
 "sneakers-starstruck-starstruk-aldy-taher-22": {
 "dropHeel": {
@@ -22671,11 +24020,65 @@
 },
 "dropToeLabel": "Toe",
 "upper": {
+"bagian": [
+{
+"bagian": "Toe box",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Toe cap",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Vamp",
+"material": "Engineered Mesh"
+},
+{
+"bagian": "Quarter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Tongue",
+"material": "Mesh + Textile/kain"
+},
+{
+"bagian": "Collar",
+"material": "Textile/kain"
+},
+{
+"bagian": "Heel counter",
+"material": "Engineered Mesh + Synthetic/TPU"
+},
+{
+"bagian": "Heel tab",
+"material": "Textile/kain"
+},
+{
+"bagian": "Eyelet",
+"material": "Synthetic/TPU"
+},
+{
+"bagian": "Shoe laces",
+"material": "Polyester"
+},
+{
+"bagian": "Panel reinforcement",
+"material": "No-sew / welded film"
+},
+{
+"bagian": "Panel reinforcement material",
+"material": "TPU"
+}
+],
+"panel": "No-sew / welded film",
+"panelMaterial": "TPU",
 "dremel": [
 {
 "bagian": "Vamp",
-"material": "Mesh",
+"material": "Engineered mesh",
 "sebelum": 1.2,
+"setelah": 0.0,
+"terkikis": 1.2,
 "hasil": "Bolong/sobek detik ke-3",
 "skor": 2.5,
 "kualitas": "Very Poor"
@@ -22690,34 +24093,19 @@
 ],
 "lining": {
 "material": "Textile / kain",
-"hasil": "Bolong/sobek detik ke-6"
+"hasil": "Bolong/sobek detik ke-6",
+"kualitas": "Poor"
 },
-"bagian": [
-{
-"bagian": "Toe box",
-"material": "Mesh"
-},
-{
-"bagian": "Vamp",
-"material": "Mesh"
-},
-{
-"bagian": "Quarter",
-"material": "Mesh"
-},
-{
-"bagian": "Lidah",
-"material": "Mesh"
-},
-{
-"bagian": "Lining",
-"material": "Fabric"
+"air": {
+"proteksi": "Tidak ada proteksi air",
+"membran": "Tidak ada",
+"quickDry": "Tidak"
 }
-]
 },
 "outsole": {
 "dremel": [
 {
+"area": "Forefoot",
 "material": "Karet solid (solid rubber)",
 "sebelum": 2.8,
 "setelah": 1.3,
@@ -22729,17 +24117,21 @@
 }
 ],
 "standar": "Karet standar",
-"kategori": "balanced"
+"info": [
+{
+"label": "Coverage karet",
+"hasil": "Full rubber"
+}
+]
 },
 "midsole": {
 "material": [
-"EVA"
+"Anta Nitrogen / C202"
 ],
 "heel": 6.0,
 "forefoot": 7.0,
 "kelasHeel": "Very Soft",
-"kelasForefoot": "Very Soft",
-"selisih": 1.0
+"kelasForefoot": "Very Soft"
 },
 "traction": [
 {
@@ -22750,16 +24142,6 @@
 {
 "kondisi": "basah",
 "hasil": "High (nge-grip)",
-"level": "High"
-},
-{
-"kondisi": "kering setelah dremel",
-"hasil": "high",
-"level": "High"
-},
-{
-"kondisi": "basah setelah dremel",
-"hasil": "high",
 "level": "High"
 }
 ],
@@ -22781,6 +24163,10 @@
 "hasil": "Sedang"
 },
 {
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
 "label": "Shank / stability element",
 "hasil": "Tidak ada"
 },
@@ -22798,11 +24184,43 @@
 },
 {
 "label": "Jenis tongue",
-"hasil": "Non-gusseted tongue (lepas)"
+"hasil": "Gusseted tongue (full)"
+},
+{
+"label": "Sistem lacing",
+"hasil": "Tali biasa (ikat manual)"
+},
+{
+"label": "Bentuk tali",
+"hasil": "Flat (pipih)"
+},
+{
+"label": "Ada lubang heel lock (eyelet ekstra)?",
+"hasil": "Ya"
+},
+{
+"label": "Heel tab",
+"hasil": "Pull tab / loop"
 },
 {
 "label": "Padding di collar?",
 "hasil": "Ya"
+},
+{
+"label": "Insole bisa dilepas?",
+"hasil": "Ya"
+},
+{
+"label": "Bentuk insole",
+"hasil": "Flat (rata)"
+},
+{
+"label": "Lapisan atas (top cover)",
+"hasil": "Kain / mesh"
+},
+{
+"label": "Ada perforasi / lubang ventilasi?",
+"hasil": "Tidak"
 }
 ],
 "wear": [
@@ -22835,6 +24253,14 @@
 "hasil": "Jari bisa melebar bebas"
 },
 {
+"label": "Tongue geser saat dipakai",
+"hasil": "Tidak"
+},
+{
+"label": "Sizing",
+"hasil": "True to size"
+},
+{
 "label": "Berdiri diam lama",
 "hasil": "Nyaman"
 },
@@ -22851,12 +24277,24 @@
 "hasil": "Pasif (netral)"
 },
 {
+"label": "Respons midsole saat jalan",
+"hasil": "Terlalu empuk / ambles"
+},
+{
 "label": "Kondisi kaki setelah jalan",
 "hasil": "Tidak ada keluhan"
 },
 {
+"label": "Jarak sesi lari",
+"hasil": "5-10 km"
+},
+{
 "label": "Pace rata-rata sesi",
 "hasil": "9,0"
+},
+{
+"label": "Permukaan lari",
+"hasil": "Aspal / jalan"
 },
 {
 "label": "Karakter cushioning",
@@ -22895,6 +24333,10 @@
 "hasil": "Tidak ada"
 },
 {
+"label": "Breathability",
+"hasil": "Biasa"
+},
+{
 "label": "Rekomendasi pemakaian",
 "hasil": "Daily trainer"
 }
@@ -22908,59 +24350,57 @@
 "catatan": {
 "insight": "[Cocok untuk: Standing in long time, Walking, Fast Walk, Running]\n[Support feel: Good · COP: Medial Bias · kompensasi: Mild · risiko: Low]\n[Overall fit: Good]\nAnta PG 7 travel 2 ini sangat empuk untuk standar cushion. Tapi hal menarik adalah sebagai sepatu cushion, dia terasa lebih solid dan sol tidak lembek, meski empuk sekali, dan cocok dipakai untuk jalan. Kaki tester yang fatigue merasa nyaman karena impact saat kaki kontak ke ground berhasil teredam dengan baik. Belum dicoba untuk jarak 21 km plus tapi untuk jarak 10-15km terasa ideal tanpa ada fatigue berarti, malah kondisi fatigue tester tidak lebih terbebani saat lari dengan sepatu ini. Ini bukan sepatu adem, tapi ngga panas juga. Ada sedikit badan ngebuang keluar saat membelok dengan sepatu ini di kecepatan tinggi (sekitar pace 6) tapi tidak sampai khawatir jatuh. Untuk jalan terasa lebih wobble midsolenya. Terasa ringan saat dipakai meski bobot size 46 di 300gr lebih (terasa seperti sepatu 200an gram).  Rocker visible tapi tidak terasa sangat membantu, toe off justru terasa natural.  Paling enak untuk heelstrike meski jenis strike lain pun enak. Fitting terasa wide (lebar upper vs kaki tester yg 114mm) berkat bentuk toe box dan bantuan material yg fleksibel. Untuk yang overweight pakai dengan caution, meski recomended karena mengurangi impact ke kaki dan kemudian ke anggota gerak atas (betis, lutut, pinggul dll) ada case by case yg mungkin tidak cocok dengan kondisi sol terlalu empuk. Cek juga impactnya\nExtra notes: Peak Gravity (PG) is a performance metric created by ANTA that measures the impact absorption of a running shoe's midsole during ground contact. Unlike physical gravity, this index represents the force absorbed by the shoe when your foot strikes the ground, with lower numbers indicating better cushioning.  efinisi : PG merupakan Metrik pengukur gaya benturan puncak (peak force) saat kaki menghantam\ntanah. Metriks yang ANTA pakai untuk mengukur tingkat cushioning dari sebuah Midsole\nTerobosan : ANTA melalui teknologi PG7 berhasil menekan angka PG hingga ke level\n7.6–7.8 (rata-rata sepatu lari biasa berada di angka 8–10).\nComfort-Driven Runners siapa pun yang prioritasnya adalah mengurangi impact & tetap nyaman, regardless\nof experience level.\n\nTravel 2 2026 Menggunakan PG7 Generation\n2, yang memiliki efek rebound semakin\nsmooth sehingga semakin cocok untuk\njogging dan easy run. Shock absorption G-value: 7.6,\nmelampaui batas tertinggi G-Value"
 },
-"tractionRetensi": "excelent",
-"midsoleRasa": [
-{
-"label": "Zona midsole jelas",
-"hasil": "clear"
-},
-{
-"label": "Transisi",
-"hasil": "smooth"
-},
-{
-"label": "Pengaruh ke langkah",
-"hasil": "not affected"
-},
-{
-"label": "Terasa ada undakan",
-"hasil": "no"
-},
-{
-"label": "Toe-off",
-"hasil": "natural"
-},
-{
-"label": "Ada zona dominan",
-"hasil": "no"
-},
-{
-"label": "Bottoming out",
-"hasil": "no"
-}
-],
-"ukur": [
-{
-"label": "Panjang insole",
-"hasil": "298.5 mm"
-},
-{
-"label": "Tinggi instep",
-"hasil": "55.8 mm"
-},
-{
-"label": "Lebar di ball",
-"hasil": "102.2 mm"
-},
-{
-"label": "Lebar toe box",
-"hasil": "97.2 mm"
-}
-],
 "sumber": [
-"Form baru: ANTA PG7 Travel",
-"Form lama: ANTA PG7 Travel"
-]
+"Form baru: ANTA_PG7 TRAVEL 2"
+],
+"struktur": [
+{
+"label": "Heel counter",
+"hasil": "Kokoh & terkontrol",
+"skor": 8.0
+},
+{
+"label": "Torsional",
+"hasil": "Terkontrol",
+"skor": 8.0
+},
+{
+"label": "Titik tekuk",
+"hasil": "Di area ball (natural)",
+"skor": 8.0
+},
+{
+"label": "Kekakuan tekuk forefoot",
+"hasil": "Sedang",
+"skor": 8.0
+},
+{
+"label": "Plate",
+"hasil": "Tidak ada"
+},
+{
+"label": "Shank",
+"hasil": "Tidak ada"
+},
+{
+"label": "Rocker",
+"hasil": "Ringan"
+}
+],
+"insole": {
+"material": "BASF-Developed Foam Insole",
+"lepas": "Ya",
+"tebalHeel": 6.2,
+"tebalToe": 4.5,
+"bentuk": "Flat (rata)",
+"topCover": "Kain / mesh",
+"perforasi": "Tidak"
+},
+"profilLari": {
+"footStrike": "Midfoot strike",
+"pace": "9,0"
+},
+"pembuka": "PG7 Travel 2 adalah sepatu max cushion dari Anta dengan midsole paling empuk di antara sepatu running yang kami tes. Kekerasan heel-nya cuma 6 HA dan stack-nya tinggi (43 mm di heel), jadi saat berdiri dan jalan terasa sangat empuk, bahkan sampai ambles. Tapi rebound-nya rendah (38,4% di heel), dan bobotnya 343,9 g, lebih berat dari 90% sepatu running yang kami tes. Saat lari, landing empuk tapi goyang dan stabilitasnya kurang. Toe box-nya extra wide (97,2 mm) dan forefoot-nya lebar, sesuai klaim wide fit 2E, jadi jari bisa melebar bebas. Upper-nya lemah: mesh vamp bolong di detik ke-3 tes dremel, overlay di detik ke-5, dan lining di detik ke-6. Dengan harga Rp1.299.000, PG7 Travel 2 paling cocok buat kaki lebar yang banyak berdiri dan jalan, atau lari santai pelan."
 },
 "court-anta-kai-3-6": {
 "dropHeel": {

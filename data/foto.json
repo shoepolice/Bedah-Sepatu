@@ -878,5 +878,702 @@
       "platform": "assets/foto/court-ballerbro-x-beast-3/18.webp?v=1",
       "platformHeel": "assets/foto/court-ballerbro-x-beast-3/19.webp?v=1"
     }
+  },
+  "running-910-aurorun-stride-27": {
+    "utama": "assets/foto/running-910-aurorun-stride-27/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-910-aurorun-stride-27/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-910-aurorun-stride-27/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-910-aurorun-stride-27/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-910-aurorun-stride-27/01.webp?v=1",
+      "assets/foto/running-910-aurorun-stride-27/02.webp?v=1",
+      "assets/foto/running-910-aurorun-stride-27/03.webp?v=1",
+      "assets/foto/running-910-aurorun-stride-27/04.webp?v=1",
+      "assets/foto/running-910-aurorun-stride-27/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-910-aurorun-stride-27/06.webp?v=1",
+      "stackHeel": "assets/foto/running-910-aurorun-stride-27/12.webp?v=1",
+      "stackToe": "assets/foto/running-910-aurorun-stride-27/13.webp?v=1",
+      "duroHeel": "assets/foto/running-910-aurorun-stride-27/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-910-aurorun-stride-27/11.webp?v=1",
+      "instep": "assets/foto/running-910-aurorun-stride-27/14.webp?v=1",
+      "lebarBall": "assets/foto/running-910-aurorun-stride-27/15.webp?v=1",
+      "lebarToe": "assets/foto/running-910-aurorun-stride-27/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-910-aurorun-stride-27/17.webp?v=1",
+      "platform": "assets/foto/running-910-aurorun-stride-27/18.webp?v=1",
+      "platformHeel": "assets/foto/running-910-aurorun-stride-27/19.webp?v=1"
+    }
+  },
+  "running-910-yuza-manglayang-4": {
+    "utama": "assets/foto/running-910-yuza-manglayang-4/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-910-yuza-manglayang-4/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-910-yuza-manglayang-4/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-910-yuza-manglayang-4/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-910-yuza-manglayang-4/01.webp?v=1",
+      "assets/foto/running-910-yuza-manglayang-4/02.webp?v=1",
+      "assets/foto/running-910-yuza-manglayang-4/03.webp?v=1",
+      "assets/foto/running-910-yuza-manglayang-4/04.webp?v=1",
+      "assets/foto/running-910-yuza-manglayang-4/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-910-yuza-manglayang-4/06.webp?v=1",
+      "stackHeel": "assets/foto/running-910-yuza-manglayang-4/12.webp?v=1",
+      "stackToe": "assets/foto/running-910-yuza-manglayang-4/13.webp?v=1",
+      "duroHeel": "assets/foto/running-910-yuza-manglayang-4/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-910-yuza-manglayang-4/11.webp?v=1",
+      "instep": "assets/foto/running-910-yuza-manglayang-4/14.webp?v=1",
+      "lebarBall": "assets/foto/running-910-yuza-manglayang-4/15.webp?v=1",
+      "lebarToe": "assets/foto/running-910-yuza-manglayang-4/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-910-yuza-manglayang-4/17.webp?v=1",
+      "platform": "assets/foto/running-910-yuza-manglayang-4/18.webp?v=1",
+      "platformHeel": "assets/foto/running-910-yuza-manglayang-4/19.webp?v=1"
+    }
+  },
+  "sneakers-910-mars-jezero-21": {
+    "utama": "assets/foto/sneakers-910-mars-jezero-21/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/sneakers-910-mars-jezero-21/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-910-mars-jezero-21/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/sneakers-910-mars-jezero-21/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/sneakers-910-mars-jezero-21/01.webp?v=1",
+      "assets/foto/sneakers-910-mars-jezero-21/02.webp?v=1",
+      "assets/foto/sneakers-910-mars-jezero-21/03.webp?v=1",
+      "assets/foto/sneakers-910-mars-jezero-21/04.webp?v=1",
+      "assets/foto/sneakers-910-mars-jezero-21/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/sneakers-910-mars-jezero-21/06.webp?v=1",
+      "stackHeel": "assets/foto/sneakers-910-mars-jezero-21/12.webp?v=1",
+      "stackToe": "assets/foto/sneakers-910-mars-jezero-21/13.webp?v=1",
+      "duroHeel": "assets/foto/sneakers-910-mars-jezero-21/10.webp?v=1",
+      "duroForefoot": "assets/foto/sneakers-910-mars-jezero-21/11.webp?v=1",
+      "instep": "assets/foto/sneakers-910-mars-jezero-21/14.webp?v=1",
+      "lebarBall": "assets/foto/sneakers-910-mars-jezero-21/15.webp?v=1",
+      "lebarToe": "assets/foto/sneakers-910-mars-jezero-21/16.webp?v=1",
+      "lebarHeel": "assets/foto/sneakers-910-mars-jezero-21/17.webp?v=1",
+      "platform": "assets/foto/sneakers-910-mars-jezero-21/18.webp?v=1",
+      "platformHeel": "assets/foto/sneakers-910-mars-jezero-21/19.webp?v=1"
+    }
+  },
+  "running-adidas-adizero-pacer-18": {
+    "utama": "assets/foto/running-adidas-adizero-pacer-18/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-adidas-adizero-pacer-18/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-adizero-pacer-18/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-adizero-pacer-18/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-adidas-adizero-pacer-18/01.webp?v=1",
+      "assets/foto/running-adidas-adizero-pacer-18/02.webp?v=1",
+      "assets/foto/running-adidas-adizero-pacer-18/03.webp?v=1",
+      "assets/foto/running-adidas-adizero-pacer-18/04.webp?v=1",
+      "assets/foto/running-adidas-adizero-pacer-18/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-adidas-adizero-pacer-18/06.webp?v=1",
+      "stackHeel": "assets/foto/running-adidas-adizero-pacer-18/12.webp?v=1",
+      "stackToe": "assets/foto/running-adidas-adizero-pacer-18/13.webp?v=1",
+      "duroHeel": "assets/foto/running-adidas-adizero-pacer-18/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-adidas-adizero-pacer-18/11.webp?v=1",
+      "instep": "assets/foto/running-adidas-adizero-pacer-18/14.webp?v=1",
+      "lebarBall": "assets/foto/running-adidas-adizero-pacer-18/15.webp?v=1",
+      "lebarToe": "assets/foto/running-adidas-adizero-pacer-18/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-adidas-adizero-pacer-18/17.webp?v=1",
+      "platform": "assets/foto/running-adidas-adizero-pacer-18/18.webp?v=1",
+      "platformHeel": "assets/foto/running-adidas-adizero-pacer-18/19.webp?v=1"
+    }
+  },
+  "running-adidas-evo-sl-17": {
+    "utama": "assets/foto/running-adidas-evo-sl-17/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-adidas-evo-sl-17/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-evo-sl-17/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-evo-sl-17/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-adidas-evo-sl-17/01.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-17/02.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-17/03.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-17/04.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-17/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-adidas-evo-sl-17/06.webp?v=1",
+      "stackHeel": "assets/foto/running-adidas-evo-sl-17/12.webp?v=1",
+      "stackToe": "assets/foto/running-adidas-evo-sl-17/13.webp?v=1",
+      "duroHeel": "assets/foto/running-adidas-evo-sl-17/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-adidas-evo-sl-17/11.webp?v=1",
+      "instep": "assets/foto/running-adidas-evo-sl-17/14.webp?v=1",
+      "lebarBall": "assets/foto/running-adidas-evo-sl-17/15.webp?v=1",
+      "lebarToe": "assets/foto/running-adidas-evo-sl-17/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-adidas-evo-sl-17/17.webp?v=1",
+      "platform": "assets/foto/running-adidas-evo-sl-17/18.webp?v=1",
+      "platformHeel": "assets/foto/running-adidas-evo-sl-17/19.webp?v=1"
+    }
+  },
+  "running-adidas-evo-sl-woven-7": {
+    "utama": "assets/foto/running-adidas-evo-sl-woven-7/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-adidas-evo-sl-woven-7/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-evo-sl-woven-7/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-evo-sl-woven-7/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-adidas-evo-sl-woven-7/01.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-woven-7/02.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-woven-7/03.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-woven-7/04.webp?v=1",
+      "assets/foto/running-adidas-evo-sl-woven-7/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-adidas-evo-sl-woven-7/06.webp?v=1",
+      "stackHeel": "assets/foto/running-adidas-evo-sl-woven-7/12.webp?v=1",
+      "stackToe": "assets/foto/running-adidas-evo-sl-woven-7/13.webp?v=1",
+      "duroHeel": "assets/foto/running-adidas-evo-sl-woven-7/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-adidas-evo-sl-woven-7/11.webp?v=1",
+      "instep": "assets/foto/running-adidas-evo-sl-woven-7/14.webp?v=1",
+      "lebarBall": "assets/foto/running-adidas-evo-sl-woven-7/15.webp?v=1",
+      "lebarToe": "assets/foto/running-adidas-evo-sl-woven-7/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-adidas-evo-sl-woven-7/17.webp?v=1",
+      "platform": "assets/foto/running-adidas-evo-sl-woven-7/18.webp?v=1",
+      "platformHeel": "assets/foto/running-adidas-evo-sl-woven-7/19.webp?v=1"
+    }
+  },
+  "running-adidas-hyperboost-run-6": {
+    "utama": "assets/foto/running-adidas-hyperboost-run-6/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-adidas-hyperboost-run-6/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-hyperboost-run-6/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-adidas-hyperboost-run-6/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-adidas-hyperboost-run-6/01.webp?v=1",
+      "assets/foto/running-adidas-hyperboost-run-6/02.webp?v=1",
+      "assets/foto/running-adidas-hyperboost-run-6/03.webp?v=1",
+      "assets/foto/running-adidas-hyperboost-run-6/04.webp?v=1",
+      "assets/foto/running-adidas-hyperboost-run-6/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-adidas-hyperboost-run-6/06.webp?v=1",
+      "stackHeel": "assets/foto/running-adidas-hyperboost-run-6/12.webp?v=1",
+      "stackToe": "assets/foto/running-adidas-hyperboost-run-6/13.webp?v=1",
+      "duroHeel": "assets/foto/running-adidas-hyperboost-run-6/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-adidas-hyperboost-run-6/11.webp?v=1",
+      "instep": "assets/foto/running-adidas-hyperboost-run-6/14.webp?v=1",
+      "lebarBall": "assets/foto/running-adidas-hyperboost-run-6/15.webp?v=1",
+      "lebarToe": "assets/foto/running-adidas-hyperboost-run-6/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-adidas-hyperboost-run-6/17.webp?v=1",
+      "platform": "assets/foto/running-adidas-hyperboost-run-6/18.webp?v=1",
+      "platformHeel": "assets/foto/running-adidas-hyperboost-run-6/19.webp?v=1"
+    }
+  },
+  "running-anta-pg7-travel-25": {
+    "utama": "assets/foto/running-anta-pg7-travel-25/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-anta-pg7-travel-25/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-anta-pg7-travel-25/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-anta-pg7-travel-25/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-anta-pg7-travel-25/01.webp?v=1",
+      "assets/foto/running-anta-pg7-travel-25/02.webp?v=1",
+      "assets/foto/running-anta-pg7-travel-25/03.webp?v=1",
+      "assets/foto/running-anta-pg7-travel-25/04.webp?v=1",
+      "assets/foto/running-anta-pg7-travel-25/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-anta-pg7-travel-25/06.webp?v=1",
+      "stackHeel": "assets/foto/running-anta-pg7-travel-25/12.webp?v=1",
+      "stackToe": "assets/foto/running-anta-pg7-travel-25/13.webp?v=1",
+      "duroHeel": "assets/foto/running-anta-pg7-travel-25/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-anta-pg7-travel-25/11.webp?v=1",
+      "instep": "assets/foto/running-anta-pg7-travel-25/14.webp?v=1",
+      "lebarBall": "assets/foto/running-anta-pg7-travel-25/15.webp?v=1",
+      "lebarToe": "assets/foto/running-anta-pg7-travel-25/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-anta-pg7-travel-25/17.webp?v=1",
+      "platform": "assets/foto/running-anta-pg7-travel-25/18.webp?v=1",
+      "platformHeel": "assets/foto/running-anta-pg7-travel-25/19.webp?v=1"
+    }
+  },
+  "running-ardiles-runnergize-26": {
+    "utama": "assets/foto/running-ardiles-runnergize-26/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-ardiles-runnergize-26/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-ardiles-runnergize-26/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-ardiles-runnergize-26/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-ardiles-runnergize-26/01.webp?v=1",
+      "assets/foto/running-ardiles-runnergize-26/02.webp?v=1",
+      "assets/foto/running-ardiles-runnergize-26/03.webp?v=1",
+      "assets/foto/running-ardiles-runnergize-26/04.webp?v=1",
+      "assets/foto/running-ardiles-runnergize-26/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-ardiles-runnergize-26/06.webp?v=1",
+      "stackHeel": "assets/foto/running-ardiles-runnergize-26/12.webp?v=1",
+      "stackToe": "assets/foto/running-ardiles-runnergize-26/13.webp?v=1",
+      "duroHeel": "assets/foto/running-ardiles-runnergize-26/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-ardiles-runnergize-26/11.webp?v=1",
+      "instep": "assets/foto/running-ardiles-runnergize-26/14.webp?v=1",
+      "lebarBall": "assets/foto/running-ardiles-runnergize-26/15.webp?v=1",
+      "lebarToe": "assets/foto/running-ardiles-runnergize-26/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-ardiles-runnergize-26/17.webp?v=1",
+      "platform": "assets/foto/running-ardiles-runnergize-26/18.webp?v=1",
+      "platformHeel": "assets/foto/running-ardiles-runnergize-26/19.webp?v=1"
+    }
+  },
+  "running-asics-trabuco-14-22": {
+    "utama": "assets/foto/running-asics-trabuco-14-22/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-asics-trabuco-14-22/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-asics-trabuco-14-22/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-asics-trabuco-14-22/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-asics-trabuco-14-22/01.webp?v=1",
+      "assets/foto/running-asics-trabuco-14-22/02.webp?v=1",
+      "assets/foto/running-asics-trabuco-14-22/03.webp?v=1",
+      "assets/foto/running-asics-trabuco-14-22/04.webp?v=1",
+      "assets/foto/running-asics-trabuco-14-22/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-asics-trabuco-14-22/06.webp?v=1",
+      "stackHeel": "assets/foto/running-asics-trabuco-14-22/12.webp?v=1",
+      "stackToe": "assets/foto/running-asics-trabuco-14-22/13.webp?v=1",
+      "duroHeel": "assets/foto/running-asics-trabuco-14-22/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-asics-trabuco-14-22/11.webp?v=1",
+      "instep": "assets/foto/running-asics-trabuco-14-22/14.webp?v=1",
+      "lebarBall": "assets/foto/running-asics-trabuco-14-22/15.webp?v=1",
+      "lebarToe": "assets/foto/running-asics-trabuco-14-22/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-asics-trabuco-14-22/17.webp?v=1",
+      "platform": "assets/foto/running-asics-trabuco-14-22/18.webp?v=1",
+      "platformHeel": "assets/foto/running-asics-trabuco-14-22/19.webp?v=1"
+    }
+  },
+  "running-asics-novablast-6-9": {
+    "utama": "assets/foto/running-asics-novablast-6-9/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-asics-novablast-6-9/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Toe box setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-asics-novablast-6-9/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-asics-novablast-6-9/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-asics-novablast-6-9/01.webp?v=1",
+      "assets/foto/running-asics-novablast-6-9/02.webp?v=1",
+      "assets/foto/running-asics-novablast-6-9/03.webp?v=1",
+      "assets/foto/running-asics-novablast-6-9/04.webp?v=1",
+      "assets/foto/running-asics-novablast-6-9/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-asics-novablast-6-9/06.webp?v=1",
+      "stackHeel": "assets/foto/running-asics-novablast-6-9/12.webp?v=1",
+      "stackToe": "assets/foto/running-asics-novablast-6-9/13.webp?v=1",
+      "duroHeel": "assets/foto/running-asics-novablast-6-9/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-asics-novablast-6-9/11.webp?v=1",
+      "instep": "assets/foto/running-asics-novablast-6-9/14.webp?v=1",
+      "lebarBall": "assets/foto/running-asics-novablast-6-9/15.webp?v=1",
+      "lebarToe": "assets/foto/running-asics-novablast-6-9/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-asics-novablast-6-9/17.webp?v=1",
+      "platform": "assets/foto/running-asics-novablast-6-9/18.webp?v=1",
+      "platformHeel": "assets/foto/running-asics-novablast-6-9/19.webp?v=1"
+    }
+  },
+  "running-geoff-max-mx-faster-v2-20": {
+    "utama": "assets/foto/running-geoff-max-mx-faster-v2-20/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-geoff-max-mx-faster-v2-20/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-geoff-max-mx-faster-v2-20/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-geoff-max-mx-faster-v2-20/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole heel setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-geoff-max-mx-faster-v2-20/01.webp?v=1",
+      "assets/foto/running-geoff-max-mx-faster-v2-20/02.webp?v=1",
+      "assets/foto/running-geoff-max-mx-faster-v2-20/03.webp?v=1",
+      "assets/foto/running-geoff-max-mx-faster-v2-20/04.webp?v=1",
+      "assets/foto/running-geoff-max-mx-faster-v2-20/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-geoff-max-mx-faster-v2-20/06.webp?v=1",
+      "stackHeel": "assets/foto/running-geoff-max-mx-faster-v2-20/12.webp?v=1",
+      "stackToe": "assets/foto/running-geoff-max-mx-faster-v2-20/13.webp?v=1",
+      "duroHeel": "assets/foto/running-geoff-max-mx-faster-v2-20/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-geoff-max-mx-faster-v2-20/11.webp?v=1",
+      "instep": "assets/foto/running-geoff-max-mx-faster-v2-20/14.webp?v=1",
+      "lebarBall": "assets/foto/running-geoff-max-mx-faster-v2-20/15.webp?v=1",
+      "lebarToe": "assets/foto/running-geoff-max-mx-faster-v2-20/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-geoff-max-mx-faster-v2-20/17.webp?v=1",
+      "platform": "assets/foto/running-geoff-max-mx-faster-v2-20/18.webp?v=1",
+      "platformHeel": "assets/foto/running-geoff-max-mx-faster-v2-20/19.webp?v=1"
+    }
+  },
+  "running-gumi-vega-23": {
+    "utama": "assets/foto/running-gumi-vega-23/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-gumi-vega-23/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-gumi-vega-23/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-gumi-vega-23/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-gumi-vega-23/01.webp?v=1",
+      "assets/foto/running-gumi-vega-23/02.webp?v=1",
+      "assets/foto/running-gumi-vega-23/03.webp?v=1",
+      "assets/foto/running-gumi-vega-23/04.webp?v=1",
+      "assets/foto/running-gumi-vega-23/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-gumi-vega-23/06.webp?v=1",
+      "stackHeel": "assets/foto/running-gumi-vega-23/12.webp?v=1",
+      "stackToe": "assets/foto/running-gumi-vega-23/13.webp?v=1",
+      "duroHeel": "assets/foto/running-gumi-vega-23/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-gumi-vega-23/11.webp?v=1",
+      "instep": "assets/foto/running-gumi-vega-23/14.webp?v=1",
+      "lebarBall": "assets/foto/running-gumi-vega-23/15.webp?v=1",
+      "lebarToe": "assets/foto/running-gumi-vega-23/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-gumi-vega-23/17.webp?v=1",
+      "platform": "assets/foto/running-gumi-vega-23/18.webp?v=1",
+      "platformHeel": "assets/foto/running-gumi-vega-23/19.webp?v=1"
+    }
+  },
+  "running-mills-hypercharge-8": {
+    "utama": "assets/foto/running-mills-hypercharge-8/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-mills-hypercharge-8/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-hypercharge-8/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-hypercharge-8/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-mills-hypercharge-8/01.webp?v=1",
+      "assets/foto/running-mills-hypercharge-8/02.webp?v=1",
+      "assets/foto/running-mills-hypercharge-8/03.webp?v=1",
+      "assets/foto/running-mills-hypercharge-8/04.webp?v=1",
+      "assets/foto/running-mills-hypercharge-8/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-mills-hypercharge-8/06.webp?v=1",
+      "stackHeel": "assets/foto/running-mills-hypercharge-8/12.webp?v=1",
+      "stackToe": "assets/foto/running-mills-hypercharge-8/13.webp?v=1",
+      "duroHeel": "assets/foto/running-mills-hypercharge-8/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-mills-hypercharge-8/11.webp?v=1",
+      "instep": "assets/foto/running-mills-hypercharge-8/14.webp?v=1",
+      "lebarBall": "assets/foto/running-mills-hypercharge-8/15.webp?v=1",
+      "lebarToe": "assets/foto/running-mills-hypercharge-8/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-mills-hypercharge-8/17.webp?v=1",
+      "platform": "assets/foto/running-mills-hypercharge-8/18.webp?v=1",
+      "platformHeel": "assets/foto/running-mills-hypercharge-8/19.webp?v=1"
+    }
+  },
+  "running-mills-dynaplate-19": {
+    "utama": "assets/foto/running-mills-dynaplate-19/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-mills-dynaplate-19/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp & Overlay/reinforcement setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-dynaplate-19/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-dynaplate-19/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-mills-dynaplate-19/01.webp?v=1",
+      "assets/foto/running-mills-dynaplate-19/02.webp?v=1",
+      "assets/foto/running-mills-dynaplate-19/03.webp?v=1",
+      "assets/foto/running-mills-dynaplate-19/04.webp?v=1",
+      "assets/foto/running-mills-dynaplate-19/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-mills-dynaplate-19/06.webp?v=1",
+      "stackHeel": "assets/foto/running-mills-dynaplate-19/12.webp?v=1",
+      "stackToe": "assets/foto/running-mills-dynaplate-19/13.webp?v=1",
+      "duroHeel": "assets/foto/running-mills-dynaplate-19/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-mills-dynaplate-19/11.webp?v=1",
+      "instep": "assets/foto/running-mills-dynaplate-19/14.webp?v=1",
+      "lebarBall": "assets/foto/running-mills-dynaplate-19/15.webp?v=1",
+      "lebarToe": "assets/foto/running-mills-dynaplate-19/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-mills-dynaplate-19/17.webp?v=1",
+      "platform": "assets/foto/running-mills-dynaplate-19/18.webp?v=1",
+      "platformHeel": "assets/foto/running-mills-dynaplate-19/19.webp?v=1"
+    }
+  },
+  "running-mills-enercharge-m1-29": {
+    "utama": "assets/foto/running-mills-enercharge-m1-29/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-mills-enercharge-m1-29/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-enercharge-m1-29/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-enercharge-m1-29/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-mills-enercharge-m1-29/01.webp?v=1",
+      "assets/foto/running-mills-enercharge-m1-29/02.webp?v=1",
+      "assets/foto/running-mills-enercharge-m1-29/03.webp?v=1",
+      "assets/foto/running-mills-enercharge-m1-29/04.webp?v=1",
+      "assets/foto/running-mills-enercharge-m1-29/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-mills-enercharge-m1-29/06.webp?v=1",
+      "stackHeel": "assets/foto/running-mills-enercharge-m1-29/12.webp?v=1",
+      "stackToe": "assets/foto/running-mills-enercharge-m1-29/13.webp?v=1",
+      "duroHeel": "assets/foto/running-mills-enercharge-m1-29/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-mills-enercharge-m1-29/11.webp?v=1",
+      "instep": "assets/foto/running-mills-enercharge-m1-29/14.webp?v=1",
+      "lebarBall": "assets/foto/running-mills-enercharge-m1-29/15.webp?v=1",
+      "lebarToe": "assets/foto/running-mills-enercharge-m1-29/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-mills-enercharge-m1-29/17.webp?v=1",
+      "platform": "assets/foto/running-mills-enercharge-m1-29/18.webp?v=1",
+      "platformHeel": "assets/foto/running-mills-enercharge-m1-29/19.webp?v=1"
+    }
+  },
+  "running-mills-enercharge-m2-32": {
+    "utama": "assets/foto/running-mills-enercharge-m2-32/01.webp?v=1",
+    "galeri": [
+      {
+        "src": "assets/foto/running-mills-enercharge-m2-32/07.webp?v=1",
+        "bagian": "upper-setelah",
+        "ket": "Vamp setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-enercharge-m2-32/09.webp?v=1",
+        "bagian": "lining-setelah",
+        "ket": "Lining setelah didremel"
+      },
+      {
+        "src": "assets/foto/running-mills-enercharge-m2-32/08.webp?v=1",
+        "bagian": "outsole-setelah",
+        "ket": "Outsole forefoot setelah didremel"
+      }
+    ],
+    "latar": "#000",
+    "slide": [
+      "assets/foto/running-mills-enercharge-m2-32/01.webp?v=1",
+      "assets/foto/running-mills-enercharge-m2-32/02.webp?v=1",
+      "assets/foto/running-mills-enercharge-m2-32/03.webp?v=1",
+      "assets/foto/running-mills-enercharge-m2-32/04.webp?v=1",
+      "assets/foto/running-mills-enercharge-m2-32/05.webp?v=1"
+    ],
+    "lab": {
+      "berat": "assets/foto/running-mills-enercharge-m2-32/06.webp?v=1",
+      "stackHeel": "assets/foto/running-mills-enercharge-m2-32/12.webp?v=1",
+      "stackToe": "assets/foto/running-mills-enercharge-m2-32/13.webp?v=1",
+      "duroHeel": "assets/foto/running-mills-enercharge-m2-32/10.webp?v=1",
+      "duroForefoot": "assets/foto/running-mills-enercharge-m2-32/11.webp?v=1",
+      "instep": "assets/foto/running-mills-enercharge-m2-32/14.webp?v=1",
+      "lebarBall": "assets/foto/running-mills-enercharge-m2-32/15.webp?v=1",
+      "lebarToe": "assets/foto/running-mills-enercharge-m2-32/16.webp?v=1",
+      "lebarHeel": "assets/foto/running-mills-enercharge-m2-32/17.webp?v=1",
+      "platform": "assets/foto/running-mills-enercharge-m2-32/18.webp?v=1",
+      "platformHeel": "assets/foto/running-mills-enercharge-m2-32/19.webp?v=1"
+    }
   }
 }

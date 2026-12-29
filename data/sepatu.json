@@ -75,16 +75,16 @@
   },
   {
    "id": "running-910-yuza-manglayang-4",
-   "tab": "910 Yuza Manglayang",
+   "tab": "910_YUZA MANGLAYANG",
    "kategori": "Running",
    "brand": "910",
    "model": "Yuza Manglayang",
    "subtipe": "Trail",
    "size": "43",
-   "harga": "",
+   "harga": "Rp1.799.900",
    "tanggal": "",
    "tester": "Taofik Hidayat",
-   "skor": 8.3,
+   "skor": 8.2,
    "verdict": "Very Good",
    "layer": [
     {
@@ -96,7 +96,7 @@
     {
      "nama": "Konstruksi",
      "kelas": "Very Good",
-     "skor": 8.2,
+     "skor": 8.1,
      "bobot": "15%"
     },
     {
@@ -107,8 +107,8 @@
     },
     {
      "nama": "Jalan",
-     "kelas": "Very Good",
-     "skor": 8.5,
+     "kelas": "Good",
+     "skor": 7.2,
      "bobot": "5%"
     },
     {
@@ -126,23 +126,36 @@
     "reboundToe": 29.6,
     "midsoleHeel": 10.0,
     "midsoleForefoot": 12.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Vibram SLE (Super Light EVA)",
     "stackHeel": 33.5,
     "stackToe": 24.8,
     "drop": 8.7,
     "upperSkor": 6.1,
     "outsoleSkor": 10.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Vibram Megagrip Litebase",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 278.7,
+    "instep": 69.4,
+    "kelasInstep": "Regular",
+    "lebarBall": 100.0,
+    "lebarToe": 80.4,
+    "platform": 115.5,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 75.0,
+    "platformHeel": 91.8,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Vibram Litebase Megagrip + upper Matryx (Kevlar): ringan, grip & awet untuk trail hingga 42K",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=aA5pjV1TZTs",
    "_urut": 1,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-unerd-montrex-5",
@@ -217,16 +230,16 @@
   },
   {
    "id": "running-adidas-hyperboost-run-6",
-   "tab": "Adidas Hyperboost Run",
+   "tab": "ADIDAS_HYPERBOOST RUN",
    "kategori": "Running",
    "brand": "Adidas",
    "model": "Hyperboost Run",
-   "subtipe": "",
+   "subtipe": "Daily trainer",
    "size": "43 1/3",
-   "harga": "",
+   "harga": "Rp2.800.000",
    "tanggal": "",
    "tester": "Evan",
-   "skor": 7.5,
+   "skor": 7.6,
    "verdict": "Good",
    "layer": [
     {
@@ -256,7 +269,7 @@
     {
      "nama": "Lari",
      "kelas": "Good",
-     "skor": 7.1,
+     "skor": 7.4,
      "bobot": "40%"
     }
    ],
@@ -268,7 +281,7 @@
     "reboundToe": 52.2,
     "midsoleHeel": 9.5,
     "midsoleForefoot": 15.0,
-    "materialMidsole": "",
+    "materialMidsole": "Lainnya",
     "stackHeel": 32.6,
     "stackToe": 25.6,
     "drop": 7.0,
@@ -277,24 +290,37 @@
     "outsoleMaterial": "Continental Rubber (road)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 284.9,
+    "instep": 80.5,
+    "kelasInstep": "High",
+    "lebarBall": 102.4,
+    "lebarToe": 75.9,
+    "platform": 119.2,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 71.6,
+    "platformHeel": 93.7,
+    "kelasDrop": "Medium",
+    "kelasLebar": "Wide",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Hyperboost Pro foam: bantalan tinggi & energy return tinggi",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=SlgURTtPb4w",
    "_urut": 3,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-adidas-evo-sl-woven-7",
-   "tab": "ADIDAS EVO SL WOVEN",
+   "tab": "ADIDAS_EVO SL WOVEN",
    "kategori": "Running",
-   "brand": "ADIDAS",
-   "model": "EVO SL WOVEN",
+   "brand": "Adidas",
+   "model": "Evo SL Woven",
    "subtipe": "Tempo / super trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.500.000",
    "tanggal": "",
    "tester": "Dimas",
    "skor": 7.5,
@@ -321,13 +347,13 @@
     {
      "nama": "Jalan",
      "kelas": "Good",
-     "skor": 7.2,
+     "skor": 7.3,
      "bobot": "5%"
     },
     {
      "nama": "Lari",
      "kelas": "Good",
-     "skor": 7.2,
+     "skor": 7.3,
      "bobot": "50%"
     }
    ],
@@ -339,7 +365,7 @@
     "reboundToe": 47.8,
     "midsoleHeel": 20.0,
     "midsoleForefoot": 16.5,
-    "materialMidsole": "Supercritical EVA (nitrogen-infused)",
+    "materialMidsole": "Lightstrike Pro",
     "stackHeel": 33.2,
     "stackToe": 24.2,
     "drop": 9.0,
@@ -348,27 +374,39 @@
     "outsoleMaterial": "Continental Rubber (road)",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "insole": 229.7,
+    "instep": 49.2,
+    "kelasInstep": "Low",
+    "lebarBall": 101.1,
+    "lebarToe": 82.4,
+    "platform": 116.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.1,
+    "platformHeel": 85.6,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Lightstrike Pro + upper woven: trainer ringan & responsif",
    "klaimHasil": "",
    "masalah": "Bukan untuk jalan, semua karakter geometrinya di optimize untuk lari",
    "video": "https://www.youtube.com/watch?v=XdDW09e9xZA",
    "_urut": 4,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-mills-hypercharge-8",
-   "tab": "Mills Hypercharge",
+   "tab": "MILLS_HYPERCHARGE R26",
    "kategori": "Running",
    "brand": "Mills",
-   "model": "Hypercharge",
+   "model": "Hypercharge R26",
    "subtipe": "Race (plate)",
    "size": "42",
-   "harga": "",
+   "harga": "Rp2.499.000",
    "tanggal": "",
    "tester": "Kang Rija",
-   "skor": 7.4,
+   "skor": 7.3,
    "verdict": "Good",
    "layer": [
     {
@@ -385,8 +423,8 @@
     },
     {
      "nama": "Fit & stabilitas",
-     "kelas": "Fair",
-     "skor": 6.0,
+     "kelas": "Below Average",
+     "skor": 5.9,
      "bobot": "15%"
     },
     {
@@ -397,8 +435,8 @@
     },
     {
      "nama": "Lari",
-     "kelas": "Very Good",
-     "skor": 8.0,
+     "kelas": "Good",
+     "skor": 7.9,
      "bobot": "55%"
     }
    ],
@@ -410,7 +448,7 @@
     "reboundToe": 55.8,
     "midsoleHeel": 8.0,
     "midsoleForefoot": 7.0,
-    "materialMidsole": "",
+    "materialMidsole": "Mills PBX Foam",
     "stackHeel": 31.3,
     "stackToe": 26.1,
     "drop": 5.2,
@@ -419,27 +457,40 @@
     "outsoleMaterial": "Mills (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "Low",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 271.1,
+    "instep": 42.3,
+    "kelasInstep": "Low",
+    "lebarBall": 97.1,
+    "lebarToe": 83.0,
+    "platform": 110.8,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 67.6,
+    "platformHeel": 76.4,
+    "kelasDrop": "Low",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "PBX Foam Turbo+ & Carbon ASX: energy return maksimal, bobot ±150 g",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=Knp_6ikvkJc",
    "_urut": 5,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-asics-novablast-6-9",
-   "tab": "ASICS NovaBlast 6",
+   "tab": "ASICS_NOVABLAST 6",
    "kategori": "Running",
    "brand": "ASICS",
    "model": "Novablast 6",
    "subtipe": "Daily trainer",
-   "size": "42",
-   "harga": "",
+   "size": "46",
+   "harga": "Rp2.499.000",
    "tanggal": "",
    "tester": "Dhea",
-   "skor": 7.8,
+   "skor": 7.7,
    "verdict": "Good",
    "layer": [
     {
@@ -469,7 +520,7 @@
     {
      "nama": "Lari",
      "kelas": "Good",
-     "skor": 7.3,
+     "skor": 7.1,
      "bobot": "40%"
     }
    ],
@@ -481,23 +532,36 @@
     "reboundToe": 49.6,
     "midsoleHeel": 10.0,
     "midsoleForefoot": 10.3,
-    "materialMidsole": "",
+    "materialMidsole": "FF Blast Max",
     "stackHeel": 44.6,
     "stackToe": 34.3,
     "drop": 10.3,
     "upperSkor": 7.8,
     "outsoleSkor": 8.5,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "ASICSGRIP",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 295.7,
+    "instep": 44.0,
+    "kelasInstep": "Low",
+    "lebarBall": 103.0,
+    "lebarToe": 93.4,
+    "platform": 119.4,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 85.0,
+    "platformHeel": 98.5,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "FF Blast Max + FF Turbo² pod: pendaratan lebih empuk & toe-off lebih bertenaga",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=hBw3dqSC9vg",
    "_urut": 6,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-nike-vomero-18-10",
@@ -856,13 +920,13 @@
   },
   {
    "id": "running-adidas-evo-sl-17",
-   "tab": "EVO SL Baru",
+   "tab": "ADIDAS_EVO SL",
    "kategori": "Running",
    "brand": "Adidas",
    "model": "Evo SL",
    "subtipe": "Tempo / super trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.500.000",
    "tanggal": "",
    "tester": "Evan",
    "skor": 7.4,
@@ -907,7 +971,7 @@
     "reboundToe": 47.6,
     "midsoleHeel": 15.0,
     "midsoleForefoot": 15.0,
-    "materialMidsole": "",
+    "materialMidsole": "Lightstrike Pro",
     "stackHeel": 37.8,
     "stackToe": 28.9,
     "drop": 8.9,
@@ -916,24 +980,36 @@
     "outsoleMaterial": "Continental Rubber (road)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "insole": 270.8,
+    "instep": 56.9,
+    "kelasInstep": "Low",
+    "lebarBall": 99.1,
+    "lebarToe": 80.5,
+    "platform": 113.5,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 71.1,
+    "platformHeel": 84.5,
+    "kelasDrop": "High",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Lightstrike Pro full-length: ringan & responsif untuk tempo dan daily run",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 12,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-adidas-adizero-pacer-18",
-   "tab": "Adizero Pacer",
+   "tab": "ADIDAS_ADIZERO PACER",
    "kategori": "Running",
    "brand": "Adidas",
    "model": "Adizero Pacer",
    "subtipe": "Daily trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp1.500.000",
    "tanggal": "",
    "tester": "172",
    "skor": 7.3,
@@ -948,7 +1024,7 @@
     {
      "nama": "Konstruksi",
      "kelas": "Good",
-     "skor": 7.5,
+     "skor": 7.7,
      "bobot": "15%"
     },
     {
@@ -959,14 +1035,14 @@
     },
     {
      "nama": "Jalan",
-     "kelas": "Fair",
-     "skor": 6.3,
+     "kelas": "Below Average",
+     "skor": 5.8,
      "bobot": "10%"
     },
     {
      "nama": "Lari",
      "kelas": "Fair",
-     "skor": 6.8,
+     "skor": 6.9,
      "bobot": "40%"
     }
    ],
@@ -978,7 +1054,7 @@
     "reboundToe": 35.0,
     "midsoleHeel": 20.5,
     "midsoleForefoot": 21.5,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Lightstrike",
     "stackHeel": 40.8,
     "stackToe": 27.9,
     "drop": 12.9,
@@ -987,27 +1063,40 @@
     "outsoleMaterial": "Adidas Adiwear",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 277.5,
+    "instep": 66.3,
+    "kelasInstep": "Regular",
+    "lebarBall": 100.4,
+    "lebarToe": 88.9,
+    "platform": 115.5,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 70.0,
+    "platformHeel": 82.9,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "Lightstrike full-length + outsole Adiwear: ringan, responsif & grip andal",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=zJKuAl9rr2Q",
    "_urut": 13,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-mills-dynaplate-19",
-   "tab": "Mills Dynaplate",
+   "tab": "MILLS_DYNAPLATE RUSH M2",
    "kategori": "Running",
    "brand": "Mills",
-   "model": "Dynaplate",
-   "subtipe": "",
-   "size": "NONE",
-   "harga": "",
+   "model": "Dynaplate Rush M2",
+   "subtipe": "Tempo / super trainer",
+   "size": "40",
+   "harga": "Rp649.000",
    "tanggal": "",
    "tester": "Dhea",
-   "skor": 7.8,
+   "skor": 7.7,
    "verdict": "Good",
    "layer": [
     {
@@ -1019,26 +1108,26 @@
     {
      "nama": "Konstruksi",
      "kelas": "Good",
-     "skor": 7.5,
+     "skor": 7.4,
      "bobot": "15%"
     },
     {
      "nama": "Fit & stabilitas",
      "kelas": "Good",
      "skor": 7.8,
-     "bobot": "20%"
+     "bobot": "15%"
     },
     {
      "nama": "Jalan",
-     "kelas": "Very Good",
-     "skor": 8.3,
-     "bobot": "10%"
+     "kelas": "Good",
+     "skor": 8.0,
+     "bobot": "5%"
     },
     {
      "nama": "Lari",
      "kelas": "Very Good",
-     "skor": 8.2,
-     "bobot": "40%"
+     "skor": 8.1,
+     "bobot": "50%"
     }
    ],
    "foto": "",
@@ -1049,7 +1138,7 @@
     "reboundToe": 50.8,
     "midsoleHeel": 14.5,
     "midsoleForefoot": 24.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Mills OP Foam / OP Foam Pro",
     "stackHeel": 32.8,
     "stackToe": 24.5,
     "drop": 8.3,
@@ -1058,33 +1147,46 @@
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 265.4,
+    "instep": 78.1,
+    "kelasInstep": "High",
+    "lebarBall": 93.1,
+    "lebarToe": 72.7,
+    "platform": 110.8,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 63.4,
+    "platformHeel": 80.2,
+    "kelasDrop": "High",
+    "kelasLebar": "Narrow",
+    "kelasToe": "Narrow"
    },
-   "klaim": "",
+   "klaim": "Aero Plate + OP Foam Pro: responsif dari latihan harian sampai race",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=Pjv_8mxE5tg",
    "_urut": 14,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-geoff-max-mx-faster-v2-20",
-   "tab": "Geoff MX Faster V2",
+   "tab": "GEOFF MAX_MX FASTER V2",
    "kategori": "Running",
    "brand": "Geoff Max",
    "model": "MX Faster V2",
    "subtipe": "Trail",
    "size": "42",
-   "harga": "",
+   "harga": "Rp599.000",
    "tanggal": "",
    "tester": "Karyo",
-   "skor": 7.4,
+   "skor": 7.3,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Fair",
-     "skor": 6.3,
+     "skor": 6.2,
      "bobot": "20%"
     },
     {
@@ -1120,23 +1222,36 @@
     "reboundToe": 40.6,
     "midsoleHeel": 12.0,
     "midsoleForefoot": 17.0,
-    "materialMidsole": "",
+    "materialMidsole": "IMEVA / Phylon (injection EVA)",
     "stackHeel": 30.2,
     "stackToe": 16.1,
     "drop": 14.1,
     "upperSkor": 3.9,
-    "outsoleSkor": 7.0,
+    "outsoleSkor": 6.5,
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "Low",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 267.0,
+    "instep": 49.7,
+    "kelasInstep": "Low",
+    "lebarBall": 95.2,
+    "lebarToe": 82.4,
+    "platform": 107.7,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.8,
+    "platformHeel": 89.1,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Upper gridstop mesh tanpa jahitan + sol Phylon-rubber: traksi kuat, ringan & quick dry untuk mixed terrain",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 15,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-geoff-max-mx-faster-v1-21",
@@ -1211,13 +1326,13 @@
   },
   {
    "id": "running-asics-trabuco-14-22",
-   "tab": "Asics Trabuco 14",
+   "tab": "ASICS_GEL-TRABUCO 14",
    "kategori": "Running",
-   "brand": "Asics",
-   "model": "Trabuco 14",
+   "brand": "ASICS",
+   "model": "Gel-Trabuco 14",
    "subtipe": "Trail",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.199.000",
    "tanggal": "",
    "tester": "Dimas",
    "skor": 8.2,
@@ -1262,37 +1377,49 @@
     "reboundToe": 50.0,
     "midsoleHeel": 12.0,
     "midsoleForefoot": 13.5,
-    "materialMidsole": "",
+    "materialMidsole": "FF Blast Max",
     "stackHeel": 35.5,
     "stackToe": 24.9,
     "drop": 10.6,
     "upperSkor": 9.0,
     "outsoleSkor": 10.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "ASICS Hybrid ASICSGRIP (trail)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "insole": 283.3,
+    "instep": 73.5,
+    "kelasInstep": "High",
+    "lebarBall": 101.9,
+    "lebarToe": 87.8,
+    "platform": 117.7,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 80.8,
+    "platformHeel": 96.6,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "FF Blast Max (lebih tebal 2 mm) + outsole ASICSGRIP: traksi off-road, fit trail lebih lega di forefoot",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=gEWcOl1ZVkY",
    "_urut": 17,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-gumi-vega-23",
-   "tab": "GUMI Vega",
+   "tab": "GUMI_VEGA",
    "kategori": "Running",
    "brand": "GUMI",
    "model": "Vega",
    "subtipe": "Daily trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp499.900",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 6.8,
-   "verdict": "Fair",
+   "skor": 7.1,
+   "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
@@ -1309,7 +1436,7 @@
     {
      "nama": "Fit & stabilitas",
      "kelas": "Good",
-     "skor": 7.6,
+     "skor": 7.8,
      "bobot": "20%"
     },
     {
@@ -1320,8 +1447,8 @@
     },
     {
      "nama": "Lari",
-     "kelas": "Below Average",
-     "skor": 5.6,
+     "kelas": "Fair",
+     "skor": 6.1,
      "bobot": "40%"
     }
    ],
@@ -1342,14 +1469,27 @@
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 277.3,
+    "instep": 44.2,
+    "kelasInstep": "Low",
+    "lebarBall": 98.9,
+    "lebarToe": 77.0,
+    "platform": 122.2,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.6,
+    "platformHeel": 95.4,
+    "kelasDrop": "High",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Max Cushion Midsole + Responsive RE-X Foam, wide fit (ID-Fit)",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=oOA12XeSnJQ",
    "_urut": 18,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-ortus-hyperblast-3-0-24",
@@ -1424,16 +1564,16 @@
   },
   {
    "id": "running-ardiles-runnergize-26",
-   "tab": "Ardiles RunnerGIze",
+   "tab": "ARDILES_RUNNERGIZE",
    "kategori": "Running",
    "brand": "Ardiles",
    "model": "RunnerGize",
    "subtipe": "Race (plate)",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.699.000",
    "tanggal": "",
    "tester": "Kang Rija",
-   "skor": 7.8,
+   "skor": 7.9,
    "verdict": "Good",
    "layer": [
     {
@@ -1451,7 +1591,7 @@
     {
      "nama": "Fit & stabilitas",
      "kelas": "Good",
-     "skor": 7.5,
+     "skor": 7.3,
      "bobot": "15%"
     },
     {
@@ -1463,7 +1603,7 @@
     {
      "nama": "Lari",
      "kelas": "Very Good",
-     "skor": 8.1,
+     "skor": 8.2,
      "bobot": "55%"
     }
    ],
@@ -1481,27 +1621,40 @@
     "drop": 15.4,
     "upperSkor": 4.7,
     "outsoleSkor": 6.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Ardiles (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 270.1,
+    "instep": 63.0,
+    "kelasInstep": "Regular",
+    "lebarBall": 95.9,
+    "lebarToe": 90.8,
+    "platform": 116.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 69.5,
+    "platformHeel": 83.9,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Regular",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "Supercritical foam + carbon plate: power shock absorption & carbon propulsion",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=_5l85XODSGs",
    "_urut": 20,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-910-aurorun-stride-27",
-   "tab": "910 AURORUN STRIDE",
+   "tab": "910_AURORUN STRIDE",
    "kategori": "Running",
    "brand": "910",
-   "model": "AURORUN STRIDE",
+   "model": "Aurorun Stride",
    "subtipe": "Daily trainer",
    "size": "40",
-   "harga": "",
+   "harga": "Rp729.900",
    "tanggal": "",
    "tester": "Oky",
    "skor": 7.8,
@@ -1546,23 +1699,35 @@
     "reboundToe": 37.6,
     "midsoleHeel": 19.0,
     "midsoleForefoot": 18.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "910 Rapid Foam+",
     "stackHeel": 33.0,
     "stackToe": 19.6,
     "drop": 13.4,
     "upperSkor": 4.0,
     "outsoleSkor": 6.5,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "insole": 262.0,
+    "instep": 57.9,
+    "kelasInstep": "Low",
+    "lebarBall": 93.7,
+    "lebarToe": 81.3,
+    "platform": 107.3,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.7,
+    "platformHeel": 88.8,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Narrow",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Rapid Foam+ ringan & responsif, upper Jacquard Mesh breathable, insole Impulse Foam",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=ysbWZdLel_E",
    "_urut": 21,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-ortus-solar-2-0-28",
@@ -1637,13 +1802,13 @@
   },
   {
    "id": "running-mills-enercharge-m1-29",
-   "tab": "MILLS Enercharge M 1",
+   "tab": "MILLS_ENERCHARGE M1",
    "kategori": "Running",
    "brand": "Mills",
    "model": "Enercharge M1",
    "subtipe": "Race (plate)",
    "size": "45",
-   "harga": "",
+   "harga": "Rp1.799.000",
    "tanggal": "",
    "tester": "Evan",
    "skor": 8.0,
@@ -1670,13 +1835,13 @@
     {
      "nama": "Jalan",
      "kelas": "Good",
-     "skor": 7.7,
+     "skor": 7.2,
      "bobot": "5%"
     },
     {
      "nama": "Lari",
      "kelas": "Very Good",
-     "skor": 8.3,
+     "skor": 8.4,
      "bobot": "55%"
     }
    ],
@@ -1688,67 +1853,80 @@
     "reboundToe": 49.6,
     "midsoleHeel": 15.5,
     "midsoleForefoot": 13.0,
-    "materialMidsole": "",
+    "materialMidsole": "Mills PBX Foam",
     "stackHeel": 35.7,
     "stackToe": 26.4,
     "drop": 9.3,
     "upperSkor": 6.9,
     "outsoleSkor": 4.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Mills (compound merek sendiri)",
     "gripKering": "Medium",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 291.0,
+    "instep": 51.3,
+    "kelasInstep": "Low",
+    "lebarBall": 102.3,
+    "lebarToe": 88.5,
+    "platform": 118.3,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 74.3,
+    "platformHeel": 87.7,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "PBX Foam + Carbon ASX plate + upper woven engineered: responsif, daya dorong untuk long run & marathon",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 23,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-mills-enercharge-m2-32",
-   "tab": "MILLS ENERCHARGE M2",
+   "tab": "MILLS_ENERCHARGE M2",
    "kategori": "Running",
-   "brand": "MILLS",
-   "model": "ENERCHARGE M2",
-   "subtipe": "",
+   "brand": "Mills",
+   "model": "Enercharge M2",
+   "subtipe": "Race (plate)",
    "size": "45",
-   "harga": "",
+   "harga": "Rp1.799.000",
    "tanggal": "",
    "tester": "Evan",
-   "skor": 7.9,
-   "verdict": "Good",
+   "skor": 8.2,
+   "verdict": "Very Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Very Good",
      "skor": 8.6,
-     "bobot": "15%"
+     "bobot": "10%"
     },
     {
      "nama": "Konstruksi",
-     "kelas": "Good",
-     "skor": 8.0,
+     "kelas": "Very Good",
+     "skor": 8.1,
      "bobot": "15%"
     },
     {
      "nama": "Fit & stabilitas",
      "kelas": "Very Good",
      "skor": 8.2,
-     "bobot": "20%"
+     "bobot": "15%"
     },
     {
      "nama": "Jalan",
      "kelas": "Fair",
      "skor": 6.8,
-     "bobot": "10%"
+     "bobot": "5%"
     },
     {
      "nama": "Lari",
-     "kelas": "Good",
-     "skor": 7.9,
-     "bobot": "40%"
+     "kelas": "Very Good",
+     "skor": 8.4,
+     "bobot": "55%"
     }
    ],
    "foto": "",
@@ -1759,23 +1937,36 @@
     "reboundToe": 54.2,
     "midsoleHeel": 12.5,
     "midsoleForefoot": 13.5,
-    "materialMidsole": "",
+    "materialMidsole": "Mills PBX Foam",
     "stackHeel": 43.4,
     "stackToe": 32.1,
     "drop": 11.3,
     "upperSkor": 5.5,
     "outsoleSkor": 10.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Mills (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 295.7,
+    "instep": 54.5,
+    "kelasInstep": "Low",
+    "lebarBall": 102.4,
+    "lebarToe": 75.2,
+    "platform": 120.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.8,
+    "platformHeel": 87.8,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "PBX Foam + Carbon ASX + Hyperlite upper: ringan, responsif, stabil",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=v34-Gyalk4A",
    "_urut": 24,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-akross-traxion-moa-33",
@@ -3338,13 +3529,13 @@
   },
   {
    "id": "sneakers-910-mars-jezero-21",
-   "tab": "910 MARS JEZERO",
-   "kategori": "Sneakers",
+   "tab": "910_YUZA MARS JEZERO",
+   "kategori": "Running",
    "brand": "910",
-   "model": "MARS JEZERO",
-   "subtipe": "Lifestyle",
+   "model": "Yuza Mars Jezero",
+   "subtipe": "Trail",
    "size": "40",
-   "harga": "",
+   "harga": "Rp729.900",
    "tanggal": "",
    "tester": "",
    "skor": 8.1,
@@ -3352,27 +3543,33 @@
    "layer": [
     {
      "nama": "Material",
+     "kelas": "Good",
+     "skor": 7.9,
+     "bobot": "20%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Very Good",
+     "skor": 8.1,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Fit & stabilitas",
      "kelas": "Very Good",
      "skor": 8.5,
      "bobot": "25%"
     },
     {
-     "nama": "Konstruksi",
-     "kelas": "Very Good",
-     "skor": 8.4,
-     "bobot": "25%"
-    },
-    {
-     "nama": "Fungsi",
-     "kelas": "Very Good",
-     "skor": 8.6,
-     "bobot": "20%"
-    },
-    {
      "nama": "Jalan",
-     "kelas": "Good",
-     "skor": 7.1,
-     "bobot": "30%"
+     "kelas": "Fair",
+     "skor": 6.7,
+     "bobot": "5%"
+    },
+    {
+     "nama": "Lari",
+     "kelas": "Very Good",
+     "skor": 8.1,
+     "bobot": "35%"
     }
    ],
    "foto": "",
@@ -3383,23 +3580,36 @@
     "reboundToe": 40.8,
     "midsoleHeel": 20.0,
     "midsoleForefoot": 17.5,
-    "materialMidsole": "EVA",
+    "materialMidsole": "910 Airflex",
     "stackHeel": 33.4,
     "stackToe": 18.2,
     "drop": 15.2,
-    "upperSkor": 6.8,
+    "upperSkor": 6.1,
     "outsoleSkor": 9.5,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "910 (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 260.0,
+    "instep": 53.9,
+    "kelasInstep": "Low",
+    "lebarBall": 93.7,
+    "lebarToe": 79.9,
+    "platform": 112.1,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 73.0,
+    "platformHeel": 94.5,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Narrow",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Maxi Breathe upper + Hyperweb + Quick Lace System: nyaman untuk daily trail run",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=7JZmSaNJGLg",
    "_urut": 47,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "sneakers-starstruck-starstruk-aldy-taher-22",
@@ -5324,16 +5534,16 @@
   },
   {
    "id": "running-anta-pg7-travel-25",
-   "tab": "ANTA PG7 Travel",
+   "tab": "ANTA_PG7 TRAVEL 2",
    "kategori": "Running",
-   "brand": "ANTA",
-   "model": "PG7 Travel",
+   "brand": "Anta",
+   "model": "PG7 Travel 2",
    "subtipe": "Max cushion",
    "size": "46",
-   "harga": "",
+   "harga": "Rp1.299.000",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 7.2,
+   "skor": 7.1,
    "verdict": "Good",
    "layer": [
     {
@@ -5357,13 +5567,13 @@
     {
      "nama": "Jalan",
      "kelas": "Good",
-     "skor": 7.8,
+     "skor": 7.7,
      "bobot": "15%"
     },
     {
      "nama": "Lari",
      "kelas": "Fair",
-     "skor": 6.5,
+     "skor": 6.3,
      "bobot": "40%"
     }
    ],
@@ -5375,7 +5585,7 @@
     "reboundToe": 40.0,
     "midsoleHeel": 6.0,
     "midsoleForefoot": 7.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Anta Nitrogen / C202",
     "stackHeel": 43.0,
     "stackToe": 29.2,
     "drop": 13.8,
@@ -5384,14 +5594,27 @@
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 298.5,
+    "instep": 55.8,
+    "kelasInstep": "Low",
+    "lebarBall": 102.2,
+    "lebarToe": 97.2,
+    "platform": 122.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 75.5,
+    "platformHeel": 94.4,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Wide",
+    "kelasToe": "Extra Wide"
    },
-   "klaim": "",
+   "klaim": "Midsole PG7 (Peak Gravity < 8): bantalan max comfort, wide fit 2E",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 75,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "court-anta-kai-3-6",
