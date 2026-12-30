@@ -1894,3 +1894,11 @@ html[data-tema=gelap] .rt-skor.hi{color:#7fdca0}html[data-tema=gelap] .rt-skor.m
   .g-bawah .banding-cek{font-size:.68rem}
 }
 .g-foto img,.g-foto img.foto-asli{border-radius:0!important;background:#000!important}
+
+/* label sepatu yang diuji tanpa bedah */
+.lbl-uji{display:inline-block;background:#fff4d6;color:#7a5a00;border:1px solid #f0d98c;border-radius:999px;font-size:.72rem;font-weight:700;padding:3px 10px;margin-bottom:8px;letter-spacing:.01em}
+.g-uji{position:absolute;left:10px;bottom:10px;margin:0;font-size:.66rem}
+.g-foto.g-kosong{background:var(--abu)}
+@media(max-width:640px){.g-uji{left:7px;bottom:7px;font-size:.58rem;padding:2px 7px}}
+html.gelap .lbl-uji,[data-tema="gelap"] .lbl-uji{background:#3a3220;color:#f3d98a;border-color:#5c4a1c}
+.foto-menyusul{position:absolute;left:50%;bottom:18px;transform:translateX(-50%);font-size:.75rem;color:var(--redup);background:var(--putih);border-radius:999px;padding:4px 12px}

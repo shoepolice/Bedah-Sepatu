@@ -29,9 +29,9 @@ const SP = {
       (this.data.sepatu || []).forEach(s => { const x = f[s.id] || f[s.tab]; if (!x) return;
         if (!s.foto && x.utama) s.foto = x.utama; if (!s.galeri && x.galeri) s.galeri = x.galeri;
         if (x.latar) s.fotoLatar = x.latar; if (x.slide) s.slide = x.slide; if (x.lab) s.fotoLab = x.lab; if (x.sizing) s.fotoSizing = x.sizing; }); } catch (e) {}
-    // sembunyikan data bedah yang belum lengkap atau belum punya foto
+    // sembunyikan data bedah yang belum lengkap atau belum punya foto (sepatu 'diuji tanpa bedah' boleh tampil walau foto menyusul)
     try { const f = await (await fetch('data/foto.json', { cache: 'no-cache' })).json();
-      this.data.sepatu = (this.data.sepatu || []).filter(s => !s.sembunyi && s.lengkap !== false && (f[s.id] || f[s.tab])?.utama); } catch (e) {}
+      this.data.sepatu = (this.data.sepatu || []).filter(s => !s.sembunyi && s.lengkap !== false && ((f[s.id] || f[s.tab])?.utama || s.metode === 'uji')); } catch (e) {}
     (this.data.sepatu || []).forEach((s, i) => { s._urut = s._urut ?? i; s.tag = s.tag || []; });
     // buang sepatu di daftar banding yang sudah tidak ada di database (misal id berubah setelah data diperbarui)
     const ada = new Set((this.data.sepatu || []).map(s => s.id));
@@ -82,7 +82,8 @@ const SP = {
     const grup = this.pembanding(semua, s);
     const kat = grup === semua ? 'lain' : s.kategori.toLowerCase();
     const plus = [], minus = [];
-    this.METRIK.filter(m => m.arah && typeof s.angka?.[m.k] === 'number').forEach(m => {
+    // sepatu yang diuji tanpa bedah tidak dibandingkan lewat angka lab/dremel
+    this.METRIK.filter(m => m.arah && s.metode !== 'uji' && typeof s.angka?.[m.k] === 'number').forEach(m => {
       const p = this.persentil(this.statistik(grup, m.k), s.angka[m.k], m.arah);
       if (m.k.endsWith('Skor')) {
         const x = s.angka[m.k];
