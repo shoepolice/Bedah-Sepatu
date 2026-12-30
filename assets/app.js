@@ -29,6 +29,9 @@ const SP = {
       (this.data.sepatu || []).forEach(s => { const x = f[s.id] || f[s.tab]; if (!x) return;
         if (!s.foto && x.utama) s.foto = x.utama; if (!s.galeri && x.galeri) s.galeri = x.galeri;
         if (x.latar) s.fotoLatar = x.latar; if (x.slide) s.slide = x.slide; if (x.lab) s.fotoLab = x.lab; if (x.sizing) s.fotoSizing = x.sizing; }); } catch (e) {}
+    // sembunyikan data bedah yang belum lengkap atau belum punya foto
+    try { const f = await (await fetch('data/foto.json', { cache: 'no-cache' })).json();
+      this.data.sepatu = (this.data.sepatu || []).filter(s => !s.sembunyi && s.lengkap !== false && (f[s.id] || f[s.tab])?.utama); } catch (e) {}
     (this.data.sepatu || []).forEach((s, i) => { s._urut = s._urut ?? i; s.tag = s.tag || []; });
     // buang sepatu di daftar banding yang sudah tidak ada di database (misal id berubah setelah data diperbarui)
     const ada = new Set((this.data.sepatu || []).map(s => s.id));

@@ -159,13 +159,13 @@
   },
   {
    "id": "running-unerd-montrex-5",
-   "tab": "Unerd Montrex",
+   "tab": "UNERD_MONTREX",
    "kategori": "Running",
    "brand": "Unerd",
    "model": "Montrex",
    "subtipe": "Trail",
    "size": "43",
-   "harga": "",
+   "harga": "Rp649.000",
    "tanggal": "",
    "tester": "Oky",
    "skor": 8.1,
@@ -174,7 +174,7 @@
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.6,
+     "skor": 7.4,
      "bobot": "20%"
     },
     {
@@ -215,18 +215,31 @@
     "stackToe": 18.5,
     "drop": 10.7,
     "upperSkor": 4.3,
-    "outsoleSkor": 10.0,
-    "outsoleMaterial": "",
+    "outsoleSkor": 9.5,
+    "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 284.5,
+    "instep": 80.7,
+    "kelasInstep": "High",
+    "lebarBall": 96.1,
+    "lebarToe": 73.1,
+    "platform": 113.8,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 74.7,
+    "platformHeel": 88.5,
+    "kelasDrop": "High",
+    "kelasLebar": "Regular",
+    "kelasToe": "Narrow"
    },
-   "klaim": "",
-   "klaimHasil": "",
+   "klaim": "EVA ringan + outsole full rubber pola lug untuk trail",
+   "klaimHasil": "Terbukti",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=D2X4RI-tWxg",
    "_urut": 2,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-adidas-hyperboost-run-6",
@@ -565,22 +578,22 @@
   },
   {
    "id": "running-nike-vomero-18-10",
-   "tab": "Nike Vomero 18",
+   "tab": "NIKE_VOMERO 18",
    "kategori": "Running",
    "brand": "Nike",
    "model": "Vomero 18",
    "subtipe": "Daily trainer",
    "size": "40,5",
-   "harga": "",
+   "harga": "Rp2.249.000",
    "tanggal": "",
    "tester": "Dhea",
-   "skor": 7.8,
+   "skor": 7.6,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Very Good",
-     "skor": 9.0,
+     "skor": 8.4,
      "bobot": "15%"
     },
     {
@@ -592,7 +605,7 @@
     {
      "nama": "Fit & stabilitas",
      "kelas": "Good",
-     "skor": 7.4,
+     "skor": 7.6,
      "bobot": "20%"
     },
     {
@@ -604,7 +617,7 @@
     {
      "nama": "Lari",
      "kelas": "Good",
-     "skor": 7.8,
+     "skor": 7.3,
      "bobot": "40%"
     }
    ],
@@ -616,42 +629,55 @@
     "reboundToe": 44.2,
     "midsoleHeel": 11.5,
     "midsoleForefoot": 12.0,
-    "materialMidsole": "PEBA / Pebax",
+    "materialMidsole": "ZoomX",
     "stackHeel": 32.9,
     "stackToe": 21.0,
     "drop": 11.9,
     "upperSkor": 7.8,
-    "outsoleSkor": 9.5,
-    "outsoleMaterial": "Karet solid (solid rubber)",
+    "outsoleSkor": 7.8,
+    "outsoleMaterial": "Karet daur ulang (recycled rubber)",
     "gripKering": "High",
     "gripBasah": "Medium",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 262.6,
+    "instep": 69.3,
+    "kelasInstep": "Regular",
+    "lebarBall": 95.7,
+    "lebarToe": 80.1,
+    "platform": 112.1,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 73.2,
+    "platformHeel": 94.8,
+    "kelasDrop": "High",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "ZoomX + ReactX double stack: cushioning paling empuk Nike",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=4jSdvoikNFc",
    "_urut": 7,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-puma-deviate-pure-11",
-   "tab": "Puma Deviate Pure",
+   "tab": "PUMA_DEVIATE PURE NITRO",
    "kategori": "Running",
    "brand": "Puma",
-   "model": "Deviate Pure",
+   "model": "Deviate Pure Nitro",
    "subtipe": "Tempo / super trainer",
    "size": "42",
-   "harga": "",
+   "harga": "Rp2.499.000",
    "tanggal": "",
    "tester": "Kang Rija",
-   "skor": 8.0,
-   "verdict": "Very Good",
+   "skor": 7.9,
+   "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
-     "kelas": "Very Good",
-     "skor": 8.0,
+     "kelas": "Good",
+     "skor": 7.4,
      "bobot": "15%"
     },
     {
@@ -668,8 +694,8 @@
     },
     {
      "nama": "Jalan",
-     "kelas": "Very Good",
-     "skor": 8.2,
+     "kelas": "Good",
+     "skor": 7.7,
      "bobot": "5%"
     },
     {
@@ -687,23 +713,36 @@
     "reboundToe": 54.8,
     "midsoleHeel": 13.5,
     "midsoleForefoot": 13.0,
-    "materialMidsole": "Supercritical EVA (nitrogen-infused)",
+    "materialMidsole": "Nitro",
     "stackHeel": 36.8,
     "stackToe": 28.4,
     "drop": 8.4,
     "upperSkor": 5.3,
-    "outsoleSkor": 8.5,
-    "outsoleMaterial": "",
+    "outsoleSkor": 6.5,
+    "outsoleMaterial": "PUMAGRIP",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 283.9,
+    "instep": 46.2,
+    "kelasInstep": "Low",
+    "lebarBall": 103.8,
+    "lebarToe": 91.3,
+    "platform": 116.3,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 72.1,
+    "platformHeel": 96.4,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "NITROFOAM tanpa plate: ringan, fleksibel, responsif untuk daily & speed run",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=3OYZoHBk1Yc",
    "_urut": 8,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-asics-novablast-5-12",
@@ -849,16 +888,16 @@
   },
   {
    "id": "running-nike-zegama-16",
-   "tab": "Nike Zegama",
+   "tab": "NIKE_ZOOMX ZEGAMA TRAIL 2",
    "kategori": "Running",
    "brand": "Nike",
-   "model": "Zegama",
+   "model": "ZoomX Zegama Trail 2",
    "subtipe": "Trail",
    "size": "46",
-   "harga": "",
+   "harga": "Rp2.849.000",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 7.8,
+   "skor": 7.7,
    "verdict": "Good",
    "layer": [
     {
@@ -882,7 +921,7 @@
     {
      "nama": "Jalan",
      "kelas": "Good",
-     "skor": 7.5,
+     "skor": 7.0,
      "bobot": "5%"
     },
     {
@@ -900,7 +939,7 @@
     "reboundToe": 50.8,
     "midsoleHeel": 13.0,
     "midsoleForefoot": 11.5,
-    "materialMidsole": "PEBA / Pebax",
+    "materialMidsole": "ZoomX",
     "stackHeel": 38.2,
     "stackToe": 27.1,
     "drop": 11.1,
@@ -909,14 +948,27 @@
     "outsoleMaterial": "Vibram Megagrip",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 297.7,
+    "instep": 49.6,
+    "kelasInstep": "Low",
+    "lebarBall": 108.2,
+    "lebarToe": 95.5,
+    "platform": 120.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 69.2,
+    "platformHeel": 98.6,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Extra Wide"
    },
-   "klaim": "",
+   "klaim": "ZoomX + Vibram Megagrip: bantalan & grip untuk trail teknikal",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=r3WnjJ1xNdI",
    "_urut": 11,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-adidas-evo-sl-17",
@@ -1493,22 +1545,22 @@
   },
   {
    "id": "running-ortus-hyperblast-3-0-24",
-   "tab": "Ortus Hyper Blast 3.0",
+   "tab": "ORTUSEIGHT_HYPERBLAST 3.0",
    "kategori": "Running",
-   "brand": "Ortus",
+   "brand": "Ortuseight",
    "model": "Hyperblast 3.0",
    "subtipe": "Daily trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp749.000",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 7.5,
+   "skor": 7.6,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.8,
+     "skor": 7.2,
      "bobot": "15%"
     },
     {
@@ -1520,7 +1572,7 @@
     {
      "nama": "Fit & stabilitas",
      "kelas": "Very Good",
-     "skor": 8.5,
+     "skor": 8.3,
      "bobot": "20%"
     },
     {
@@ -1531,8 +1583,8 @@
     },
     {
      "nama": "Lari",
-     "kelas": "Fair",
-     "skor": 6.7,
+     "kelas": "Good",
+     "skor": 7.3,
      "bobot": "40%"
     }
    ],
@@ -1544,23 +1596,36 @@
     "reboundToe": 35.8,
     "midsoleHeel": 12.0,
     "midsoleForefoot": 11.5,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Ortuseight CumulusFoam",
     "stackHeel": 30.1,
     "stackToe": 23.6,
     "drop": 6.5,
-    "upperSkor": 8.3,
+    "upperSkor": 5.8,
     "outsoleSkor": 7.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "Low",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 276.1,
+    "instep": 45.9,
+    "kelasInstep": "Low",
+    "lebarBall": 101.0,
+    "lebarToe": 87.5,
+    "platform": 127.0,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 54.2,
+    "platformHeel": 89.8,
+    "kelasDrop": "Medium",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "CumulusFoam: empuk & responsif, outsole full rubber",
    "klaimHasil": "",
    "masalah": "Sebagai sepatu jalan tidak ada issue yang berarti. Konsisten firmness solnya sejak km 0 hingga 22. Tetapi semakin cepat terobservasi extra bounce. Dan load di lutut (tester punya cedera lutut menahun) minimal hingga km 18. Mulai kumat tetapi tidak kumat parah dan berangsur berkurang dengan pengurangan kecepatan jalan. Untuk orang overweight terasa stabil",
    "video": "https://www.youtube.com/watch?v=bJc7Lom66jk",
    "_urut": 19,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-ardiles-runnergize-26",
@@ -1731,13 +1796,13 @@
   },
   {
    "id": "running-ortus-solar-2-0-28",
-   "tab": "Ortus Solar 2.0",
+   "tab": "ORTUSEIGHT_SOLAR 2.0",
    "kategori": "Running",
-   "brand": "Ortus",
+   "brand": "Ortuseight",
    "model": "Solar 2.0",
    "subtipe": "Race (plate)",
    "size": "47",
-   "harga": "",
+   "harga": "Rp2.399.000",
    "tanggal": "",
    "tester": "Kang Rija",
    "skor": 8.0,
@@ -1746,7 +1811,7 @@
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.1,
+     "skor": 7.0,
      "bobot": "10%"
     },
     {
@@ -1786,19 +1851,32 @@
     "stackHeel": 36.0,
     "stackToe": 22.5,
     "drop": 13.5,
-    "upperSkor": 4.0,
+    "upperSkor": 3.6,
     "outsoleSkor": 6.5,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Ortuseight (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 303.8,
+    "instep": 70.8,
+    "kelasInstep": "High",
+    "lebarBall": 103.5,
+    "lebarToe": 85.6,
+    "platform": 119.3,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 70.5,
+    "platformHeel": 90.9,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Wide",
+    "kelasToe": "Wide"
    },
-   "klaim": "",
+   "klaim": "Pebax Foam Cirrostratus+ + Kineticblade carbon plate + upper Jacquard Woven (Ortflow): ringan & propulsif untuk race",
    "klaimHasil": "",
    "masalah": "",
    "video": "https://www.youtube.com/watch?v=0YpbC_3O1pY",
    "_urut": 22,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-mills-enercharge-m1-29",
@@ -2042,16 +2120,16 @@
   },
   {
    "id": "running-on-cloudsurfer-34",
-   "tab": "On Cloudsurfer",
+   "tab": "ON_CLOUDSURFER NEXT",
    "kategori": "Running",
    "brand": "On",
-   "model": "Cloudsurfer",
+   "model": "Cloudsurfer Next",
    "subtipe": "Daily trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.500.000",
    "tanggal": "",
    "tester": "Dimas",
-   "skor": 6.8,
+   "skor": 6.7,
    "verdict": "Fair",
    "layer": [
     {
@@ -2081,7 +2159,7 @@
     {
      "nama": "Lari",
      "kelas": "Poor",
-     "skor": 4.9,
+     "skor": 4.8,
      "bobot": "40%"
     }
    ],
@@ -2093,7 +2171,7 @@
     "reboundToe": 45.8,
     "midsoleHeel": 22.5,
     "midsoleForefoot": 22.0,
-    "materialMidsole": "",
+    "materialMidsole": "On Helion / Helion HF",
     "stackHeel": 31.6,
     "stackToe": 27.0,
     "drop": 4.6,
@@ -2102,33 +2180,46 @@
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 279.4,
+    "instep": 68.2,
+    "kelasInstep": "Regular",
+    "lebarBall": 98.1,
+    "lebarToe": 68.4,
+    "platform": 98.1,
+    "platformVsUpper": "Align",
+    "lebarHeel": 70.4,
+    "platformHeel": 80.2,
+    "kelasDrop": "Low",
+    "kelasLebar": "Regular",
+    "kelasToe": "Narrow"
    },
-   "klaim": "",
+   "klaim": "Helion + CloudTec Phase: transisi heel-to-toe mulus, rocker forefoot",
    "klaimHasil": "",
    "masalah": "- dipake jalan jauh ga enak banget, mungkin karena medannya banyak turunan soalnya turun gunung ciwideykan\n- Kalau misal dipake 2-3 jam buat commute msh oke\n- Uppernya sedikit gerah, tapi ngejaga banget ga ada slip sama sekali\n- outsolenya bagus banget gripnya, terbaik dari semua sepatu jalaton\n- Ringannya ngebantu pas jalan jadi ga pegel even buat jalaton\n- Talinya bagus, walau diiket kenceng ga sakit di punggung kaki\n- Cuma heel pad yang belakang itu rada ganggu, sering nabrak tumit\n- Buat berdiri lama kayanya oke tapi ga cocok untuk bb berlebih\n- karakter midsolenya harus dipake buat lari itu mah, jadi energy return kalau buat jalan ga akan kerasa\n- liningnya bagus lembut nyaman banget\n- Minus paling kerasa cuma di colorway putih aja gampang banget kotor dan susah banget dibersihin",
    "video": "",
    "_urut": 26,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-ortuseight-hyperblast-2-35",
-   "tab": "Ortus Hyperblast 2",
+   "tab": "ORTUSEIGHT_HYPERBLAST 2.0",
    "kategori": "Running",
    "brand": "Ortuseight",
-   "model": "Hyperblast 2",
+   "model": "Hyperblast 2.0",
    "subtipe": "Daily trainer",
    "size": "40",
-   "harga": "",
+   "harga": "Rp699.000",
    "tanggal": "",
    "tester": "",
-   "skor": 7.8,
+   "skor": 7.6,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
-     "kelas": "Very Good",
-     "skor": 8.0,
+     "kelas": "Fair",
+     "skor": 6.4,
      "bobot": "15%"
     },
     {
@@ -2140,7 +2231,7 @@
     {
      "nama": "Fit & stabilitas",
      "kelas": "Good",
-     "skor": 7.3,
+     "skor": 7.9,
      "bobot": "20%"
     },
     {
@@ -2159,38 +2250,51 @@
    "foto": "",
    "tag": [],
    "angka": {
-    "berat": null,
+    "berat": 223.4,
     "reboundHeel": 47.4,
     "reboundToe": 30.8,
     "midsoleHeel": 10.0,
     "midsoleForefoot": 13.0,
-    "materialMidsole": "EVA",
+    "materialMidsole": "Ortuseight CumulusFoam",
     "stackHeel": 34.3,
     "stackToe": 23.2,
     "drop": 11.1,
-    "upperSkor": 8.0,
-    "outsoleSkor": 8.5,
+    "upperSkor": 3.9,
+    "outsoleSkor": 6.5,
     "outsoleMaterial": "Karet solid (solid rubber)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 259.4,
+    "instep": 57.9,
+    "kelasInstep": "Low",
+    "lebarBall": 90.4,
+    "lebarToe": 78.4,
+    "platform": 90.4,
+    "platformVsUpper": "Align",
+    "lebarHeel": 65.9,
+    "platformHeel": 99.4,
+    "kelasDrop": "High",
+    "kelasLebar": "Narrow",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "Cumulus Foam + Ortshox: redam benturan, upper Ortflow",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 27,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-unerd-beat-axis-36",
-   "tab": "Unerd Beat Axis",
+   "tab": "UNERD_BEAT AXIS",
    "kategori": "Running",
    "brand": "Unerd",
    "model": "Beat Axis",
    "subtipe": "Tempo / super trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp879.000",
    "tanggal": "",
    "tester": "Oky",
    "skor": 7.2,
@@ -2199,7 +2303,7 @@
     {
      "nama": "Material",
      "kelas": "Good",
-     "skor": 7.7,
+     "skor": 7.4,
      "bobot": "15%"
     },
     {
@@ -2239,38 +2343,50 @@
     "stackHeel": 41.7,
     "stackToe": 28.9,
     "drop": 12.8,
-    "upperSkor": 6.5,
+    "upperSkor": 5.3,
     "outsoleSkor": 10.0,
-    "outsoleMaterial": "",
+    "outsoleMaterial": "Brand lokal lain (compound merek sendiri)",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "insole": 253.6,
+    "instep": 58.5,
+    "kelasInstep": "Low",
+    "lebarBall": 99.4,
+    "lebarToe": 81.4,
+    "platform": 99.1,
+    "platformVsUpper": "Align",
+    "lebarHeel": 63.9,
+    "platformHeel": 82.9,
+    "kelasDrop": "Very high",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
    },
    "klaim": "Super trainer",
    "klaimHasil": "",
    "masalah": "",
    "video": "",
    "_urut": 28,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-puma-deviate-nitro-4-37",
-   "tab": "Deviate Nitro 4",
+   "tab": "PUMA_DEVIATE NITRO 4",
    "kategori": "Running",
    "brand": "Puma",
    "model": "Deviate Nitro 4",
    "subtipe": "Tempo / super trainer",
    "size": "43",
-   "harga": "",
+   "harga": "Rp2.699.000",
    "tanggal": "",
    "tester": "Evan",
-   "skor": 7.7,
+   "skor": 7.5,
    "verdict": "Good",
    "layer": [
     {
      "nama": "Material",
-     "kelas": "Good",
-     "skor": 7.4,
+     "kelas": "Fair",
+     "skor": 6.2,
      "bobot": "15%"
     },
     {
@@ -2294,7 +2410,7 @@
     {
      "nama": "Lari",
      "kelas": "Good",
-     "skor": 7.9,
+     "skor": 7.7,
      "bobot": "50%"
     }
    ],
@@ -2310,19 +2426,32 @@
     "stackHeel": 35.4,
     "stackToe": 25.9,
     "drop": 9.5,
-    "upperSkor": 7.5,
+    "upperSkor": 2.6,
     "outsoleSkor": 6.5,
     "outsoleMaterial": "PUMAGRIP",
     "gripKering": "High",
     "gripBasah": "High",
-    "sizing": ""
+    "sizing": "True to size",
+    "insole": 276.4,
+    "instep": 69.5,
+    "kelasInstep": "Regular",
+    "lebarBall": 103.5,
+    "lebarToe": 82.1,
+    "platform": 103.5,
+    "platformVsUpper": "Align",
+    "lebarHeel": 70.2,
+    "platformHeel": 81.8,
+    "kelasDrop": "High",
+    "kelasLebar": "Wide",
+    "kelasToe": "Regular"
    },
-   "klaim": "",
+   "klaim": "NITROFOAM + PWRPLATE karbon komposit + PUMAGRIP: responsif & daya dorong untuk tempo dan race",
    "klaimHasil": "",
    "masalah": "mild fatigue at ball of foot",
    "video": "",
    "_urut": 29,
-   "lengkap": true
+   "lengkap": true,
+   "tampilan": "lengkap"
   },
   {
    "id": "running-adidas-adizero-pro-evo-2-39",
@@ -5925,6 +6054,174 @@
    "masalah": "Insole nya kurang bouncy jadi waktu dipake pace 5 kurang membantu",
    "video": "",
    "_urut": 82,
+   "lengkap": true,
+   "tampilan": "lengkap"
+  },
+  {
+   "id": "running-nike-alphafly-3-40",
+   "tab": "NIKE_ALPHAFLY 3",
+   "kategori": "Running",
+   "brand": "Nike",
+   "model": "Alphafly 3",
+   "subtipe": "Race (plate)",
+   "size": "43",
+   "harga": "Rp4.089.000",
+   "tanggal": "",
+   "tester": "",
+   "skor": 7.4,
+   "verdict": "Good",
+   "layer": [
+    {
+     "nama": "Material",
+     "kelas": "Below Average",
+     "skor": 5.7,
+     "bobot": "10%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Very Good",
+     "skor": 8.3,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Fit & stabilitas",
+     "kelas": "Fair",
+     "skor": 6.5,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Jalan",
+     "kelas": "Below Average",
+     "skor": 5.8,
+     "bobot": "5%"
+    },
+    {
+     "nama": "Lari",
+     "kelas": "Good",
+     "skor": 7.8,
+     "bobot": "55%"
+    }
+   ],
+   "foto": "",
+   "tag": [],
+   "angka": {
+    "berat": 217.9,
+    "reboundHeel": 42.8,
+    "reboundToe": 50.8,
+    "midsoleHeel": 36.5,
+    "midsoleForefoot": 20.0,
+    "materialMidsole": "ZoomX",
+    "stackHeel": 33.1,
+    "stackToe": 25.3,
+    "drop": 7.8,
+    "upperSkor": 3.6,
+    "outsoleSkor": 4.8,
+    "outsoleMaterial": "Nike Waffle / rubber standar",
+    "gripKering": "High",
+    "gripBasah": "Medium",
+    "sizing": "True to size",
+    "insole": 270.4,
+    "instep": 56.2,
+    "kelasInstep": "Low",
+    "lebarBall": 95.3,
+    "lebarToe": 76.7,
+    "platform": 109.1,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 69.6,
+    "platformHeel": 78.5,
+    "kelasDrop": "Medium",
+    "kelasLebar": "Regular",
+    "kelasToe": "Regular"
+   },
+   "klaim": "ZoomX heel-to-toe + full-length carbon Flyplate + 2 Air Zoom forefoot, upper Atomknit 3.0",
+   "klaimHasil": "",
+   "masalah": "Busa ZoomX dan karet outsole cepat tergerus/sobek, muncul bunyi berdecit atau \"klok-klok\", entry awal sempit, serta sesekali gesekan di area arch.",
+   "video": "",
+   "_urut": 95,
+   "lengkap": true,
+   "tampilan": "lengkap"
+  },
+  {
+   "id": "running-nike-vaporfly-4-41",
+   "tab": "NIKE_VAPORFLY 4",
+   "kategori": "Running",
+   "brand": "Nike",
+   "model": "Vaporfly 4",
+   "subtipe": "Race (plate)",
+   "size": "43",
+   "harga": "Rp3.599.000",
+   "tanggal": "",
+   "tester": "",
+   "skor": 7.4,
+   "verdict": "Good",
+   "layer": [
+    {
+     "nama": "Material",
+     "kelas": "Fair",
+     "skor": 6.5,
+     "bobot": "10%"
+    },
+    {
+     "nama": "Konstruksi",
+     "kelas": "Good",
+     "skor": 7.9,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Fit & stabilitas",
+     "kelas": "Fair",
+     "skor": 6.4,
+     "bobot": "15%"
+    },
+    {
+     "nama": "Jalan",
+     "kelas": "Below Average",
+     "skor": 5.6,
+     "bobot": "5%"
+    },
+    {
+     "nama": "Lari",
+     "kelas": "Good",
+     "skor": 7.9,
+     "bobot": "55%"
+    }
+   ],
+   "foto": "",
+   "tag": [],
+   "angka": {
+    "berat": 180.0,
+    "reboundHeel": 50.0,
+    "reboundToe": 54.8,
+    "midsoleHeel": 28.0,
+    "midsoleForefoot": 23.0,
+    "materialMidsole": "ZoomX",
+    "stackHeel": 39.3,
+    "stackToe": 31.9,
+    "drop": 7.4,
+    "upperSkor": 5.0,
+    "outsoleSkor": 4.8,
+    "outsoleMaterial": "Nike Waffle / rubber standar",
+    "gripKering": "High",
+    "gripBasah": "Medium",
+    "sizing": "True to size",
+    "insole": 262.5,
+    "instep": 62.3,
+    "kelasInstep": "Regular",
+    "lebarBall": 94.1,
+    "lebarToe": 75.7,
+    "platform": 120.9,
+    "platformVsUpper": "Wider",
+    "lebarHeel": 67.9,
+    "platformHeel": 94.6,
+    "kelasDrop": "Medium",
+    "kelasLebar": "Narrow",
+    "kelasToe": "Regular"
+   },
+   "klaim": "ZoomX + full-length carbon Flyplate: race-day speed 10K hingga marathon",
+   "klaimHasil": "",
+   "masalah": "Karet outsole dan busa tumit cepat aus/mengelupas, ruang depan terasa sempit di lari jauh, dan bagian engkel terasa kurang mengunci jika tali tidak dikencangkan.",
+   "video": "",
+   "_urut": 96,
    "lengkap": true,
    "tampilan": "lengkap"
   }
