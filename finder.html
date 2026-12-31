@@ -9,7 +9,7 @@
 <link rel="apple-touch-icon" href="assets/logo/apple-touch-icon.png">
 <meta name="theme-color" content="#efefef">
 <script>try{var t=localStorage.getItem('sp-tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'gelap':'terang');document.documentElement.dataset.tema=t;if(t==='gelap')document.querySelector('meta[name=theme-color]').content='#131313'}catch(e){}</script>
-<link rel="stylesheet" href="assets/style.css?v=86">
+<link rel="stylesheet" href="assets/style.css?v=87">
 </head>
 <body data-hal="finder">
 <main class="wrap isi-hal fd">
@@ -24,8 +24,8 @@
   <section id="hasil" class="fd-hasil" hidden></section>
 </main>
 
-<script src="assets/app.js?v=86"></script>
-<script src="assets/i18n.js?v=86"></script>
+<script src="assets/app.js?v=87"></script>
+<script src="assets/i18n.js?v=87"></script>
 <script>
 {
   const $ = id => document.getElementById(id);
@@ -36,7 +36,7 @@
     { k: 'pakai', q: 'Sepatunya mau dipakai untuk apa?', opsi: [
       ['lari', 'Lari', 'Jogging, latihan, sampai lomba'],
       ['harian', 'Harian & nongkrong', 'Kuliah, kerja kantoran, jalan-jalan'],
-      ['court', 'Olahraga lapangan', 'Basket, futsal, badminton'],
+      ['court', 'Olahraga lapangan', 'Basket, futsal, voli, badminton, padel, tenis'],
       ['kerja', 'Kerja lapangan & safety', 'Proyek, pabrik, gudang'],
       ['santai', 'Santai & outdoor', 'Sandal, naik gunung ringan, recovery'],
       ['wanita', 'Sepatu wanita', 'Loafer, mules, flat']] },
@@ -87,8 +87,34 @@
       ['seimbang', 'Seimbang', 'Nyaman tapi tetap cantik'],
       ['tampilan', 'Tampilan dulu', 'Yang penting look-nya']] }
   ];
+  // jalur olahraga lapangan: cabang olahraga -> jenis lantai -> (posisi basket) -> kaki
+  const LANTAI = {
+    basket: [['indoor', 'Indoor', 'Parket kayu, vinyl, PU sintetis'], ['outdoor', 'Outdoor', 'Semen, aspal, lapangan terbuka']],
+    futsal: [['indoor', 'Indoor (IC)', 'Vinyl, interlock, parket'], ['turf', 'Rumput sintetis (TF)', 'Lapangan turf / rumput buatan'], ['outdoor', 'Outdoor / semen', 'Lapangan semen terbuka']],
+    voli: [['indoor', 'Indoor', 'Vinyl, parket, karpet'], ['outdoor', 'Outdoor / semen', 'Lapangan semen terbuka']],
+    badminton: [['indoor', 'Karpet / vinyl', 'GOR dengan karpet lapangan'], ['parket', 'Parket / semen halus', 'GOR tanpa karpet']],
+    padel: [['turf', 'Rumput sintetis berpasir', 'Lapangan padel standar'], ['hard', 'Hard court', 'Semen / beton halus']],
+    tenis: [['hard', 'Hard court', 'Semen / akrilik'], ['clay', 'Clay / tanah liat', 'Lapangan tanah merah'], ['turf', 'Rumput sintetis', 'Lapangan rumput buatan']]
+  };
+  const SOAL_COURT = [
+    SOAL_UMUM[0],
+    { k: 'olahraga', q: 'Olahraga apa yang kamu mainkan?', opsi: [
+      ['basket', 'Basket', 'Lompat, cutting, banyak benturan'],
+      ['futsal', 'Futsal', 'Sprint pendek & kontrol bola'],
+      ['voli', 'Voli', 'Lompat & mendarat berulang'],
+      ['badminton', 'Badminton', 'Gerak lateral & lunge cepat'],
+      ['padel', 'Padel', 'Gerak lateral di lapangan berpasir'],
+      ['tenis', 'Tenis', 'Lari lateral & stop mendadak']] },
+    { k: 'lantai', q: 'Biasanya main di lantai apa?', opsi: d => LANTAI[d.olahraga] || LANTAI.basket },
+    { k: 'posisi', hanya: d => d.olahraga === 'basket', q: 'Posisi mainmu di basket?', opsi: [
+      ['guard', 'Guard (PG / SG)', 'Cepat, banyak cutting & crossover'],
+      ['wing', 'Wing (SF)', 'Serba bisa, campuran lari & lompat'],
+      ['big', 'Big (PF / C)', 'Banyak benturan, rebound & post-up']] },
+    SOAL_UMUM[2],
+    SOAL_UMUM[5]
+  ];
   // daftar pertanyaan mengikuti jawaban pertama (jalur wanita lebih pendek & beda)
-  const SOAL_AKTIF = () => (jawab.pakai === 'wanita' ? SOAL_WANITA : SOAL_UMUM).filter(x => !x.hanya || x.hanya(jawab));
+  const SOAL_AKTIF = () => (jawab.pakai === 'wanita' ? SOAL_WANITA : jawab.pakai === 'court' ? SOAL_COURT : SOAL_UMUM).filter(x => !x.hanya || x.hanya(jawab));
 
   const KAT = { lari: ['Running'], harian: ['Sneakers'], court: ['Court'], kerja: ['Safety Shoe'], santai: ['Sandal'], wanita: ['Women'] };
   let jawab = {}, langkah = 0, semua = [], detail = {};
@@ -121,6 +147,7 @@
       jawab[s.k] = b.dataset.v;
       if (s.k === 'pakai' && lama !== b.dataset.v) jawab = { pakai: b.dataset.v };
       if (s.k === 'model' && jawab.model !== 'hak') delete jawab.tinggi;
+      if (s.k === 'olahraga' && lama !== b.dataset.v) { delete jawab.lantai; delete jawab.posisi; }
       SOAL = SOAL_AKTIF();
       setTimeout(maju, 180);
       $('kuis').querySelectorAll('.fd-opsi button').forEach(x => { x.classList.toggle('pilih', x === b); x.setAttribute('aria-checked', x === b); });
@@ -191,6 +218,17 @@
         if (tH >= r[0] && tH <= r[1]) { p += 10; why.push(`Tinggi hak sekitar ${SP.fmt(Math.round(tH) / 10)} cm, sesuai pilihanmu`); } else p -= 8;
       }
     }
+    // jalur olahraga lapangan
+    if (jawab.pakai === 'court') {
+      const POLA_LT = { indoor: /indoor|\bic\b|vinyl|parket|karpet/i, outdoor: /outdoor|semen|aspal/i, turf: /turf|\btf\b|rumput/i, parket: /indoor|parket|\bic\b/i, hard: /hard|semen|outdoor|all ?court/i, clay: /clay|tanah/i };
+      const NAMA_LT = { indoor: 'lantai indoor', outdoor: 'lapangan outdoor', turf: 'rumput sintetis', parket: 'parket / semen halus', hard: 'hard court', clay: 'clay' };
+      const permukaan = `${s.subtipe || ''} ${(s.tag || []).join(' ')} ${teksWear(s.id)}`;
+      if (POLA_LT[jawab.lantai]?.test(permukaan)) { p += 12; why.push(`Dirancang & dites untuk ${NAMA_LT[jawab.lantai]}`); }
+      else { p -= 12; why.push(`Catatan: dites di lantai lain, outsole bisa beda performa di ${NAMA_LT[jawab.lantai]}`); }
+      if (a.gripLapangan && /high/i.test(a.gripLapangan)) { p += 6; why.push('Grip di lapangan tinggi'); }
+      const pos = (detail[s.id]?.posisi || []).find(x => new RegExp({ guard: 'guard', wing: 'wing', big: 'big' }[jawab.posisi], 'i').test(x.posisi));
+      if (pos) { p += (pos.skor - 7) * 6; if (pos.skor >= 7.5) why.push(`Skor untuk posisi ${pos.posisi.split(' (')[0]}: ${SP.fmt(pos.skor)}`); }
+    }
     if (s.lengkap === false) p -= 4;
     if (!why.length) why.push(`Skor lab ${SP.fmt(s.skor)} dari 10`);
     return { s, p, why: [...new Set(why)].slice(0, 3) };
@@ -205,6 +243,9 @@
       const wanita = semua.filter(s => s.kategori === 'Women' && pola.test(`${s.subtipe} ${(s.tag || []).join(' ')}`));
       // sneakers wanita: pakai sneakers wanita kalau ada, kalau belum ada pakai sneakers umum (kebanyakan unisex)
       calon = jawab.model === 'sneakers' ? (wanita.length ? wanita : semua.filter(s => s.kategori === 'Sneakers')) : wanita;
+    } else if (jawab.pakai === 'court') {
+      const POLA_OR = { basket: /basket|basketball/i, futsal: /futsal/i, voli: /voli|volley/i, badminton: /badminton|bulu ?tangkis/i, padel: /padel/i, tenis: /tenis|tennis/i };
+      calon = semua.filter(s => s.kategori === 'Court' && POLA_OR[jawab.olahraga].test(`${s.subtipe} ${(s.tag || []).join(' ')}`));
     } else calon = semua.filter(s => (KAT[jawab.pakai] || []).includes(s.kategori));
     if (!calon.length) return kosong();
     const hasil = calon.map(skor).sort((a, b) => b.p - a.p);
@@ -240,13 +281,14 @@
   function kosong() {
     const NAMA = { lari: 'sepatu lari', harian: 'sepatu harian', court: 'sepatu olahraga lapangan', kerja: 'sepatu safety', santai: 'sandal & sepatu outdoor', wanita: 'sepatu wanita' };
     const MODEL = { loafer: 'loafers', mules: 'mules', flat: 'flat shoes', hak: 'sepatu hak', sneakers: 'sneakers wanita' };
-    const nama = jawab.pakai === 'wanita' ? MODEL[jawab.model] : NAMA[jawab.pakai];
+    const OR = { basket: 'sepatu basket', futsal: 'sepatu futsal', voli: 'sepatu voli', badminton: 'sepatu badminton', padel: 'sepatu padel', tenis: 'sepatu tenis' };
+    const nama = jawab.pakai === 'wanita' ? MODEL[jawab.model] : jawab.pakai === 'court' ? OR[jawab.olahraga] : NAMA[jawab.pakai];
     $('kuis').hidden = true; $('hasil').hidden = false;
     $('hasil').innerHTML = `
       <p class="fd-ke">Hasil pencocokan</p>
       <h2 class="fd-q">Belum ada ${e(nama)} yang sudah kami uji</h2>
       <p class="fd-bantu">Lagi kami siapin di lab. Kami nggak mau asal kasih rekomendasi dari kategori lain yang nggak nyambung sama kebutuhanmu.</p>
-      <div class="fd-nav"><button type="button" class="tombol garis" id="ulang">Ulangi dari awal</button>${jawab.pakai === 'wanita' && jawab.model !== 'sneakers' ? '<button type="button" class="tombol" id="ganti">Pilih model lain</button>' : '<a class="tombol" href="database.html">Lihat semua sepatu</a>'}</div>`;
+      <div class="fd-nav"><button type="button" class="tombol garis" id="ulang">Ulangi dari awal</button>${jawab.pakai === 'court' ? '<button type="button" class="tombol" id="ganti">Pilih olahraga lain</button>' : jawab.pakai === 'wanita' && jawab.model !== 'sneakers' ? '<button type="button" class="tombol" id="ganti">Pilih model lain</button>' : '<a class="tombol" href="database.html">Lihat semua sepatu</a>'}</div>`;
     $('ulang').onclick = () => { jawab = {}; langkah = 0; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); };
     if ($('ganti')) $('ganti').onclick = () => { const p = jawab.pakai; jawab = { pakai: p }; langkah = 1; tampilSoal(); scrollTo({ top: 0, behavior: 'smooth' }); };
     scrollTo({ top: 0, behavior: 'smooth' });
